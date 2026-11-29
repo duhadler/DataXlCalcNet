@@ -107,7 +107,6 @@ def DistPlotContinuous(**kwargs):
         gui.plot(fig, __file__, Title)
     else:
         FName = 'Temp'
-#        if OutputDir != 'Temp': FName = (Path(__file__).stem)
         if OutputDir != 'Temp': 
             if FileName == 'Temp': FName = (Path(__file__).stem)              
             else: FName = FileName
