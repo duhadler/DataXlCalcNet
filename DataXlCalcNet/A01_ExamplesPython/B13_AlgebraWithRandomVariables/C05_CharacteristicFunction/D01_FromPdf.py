@@ -28,6 +28,23 @@ def cf_from_pdf_chi2():
     res2 = dist.c_x(t)
     print('res2:', res2)
 
+
+
+def cf_from_pdf_kumaraswamy:
+    def f(x):
+        fx = dist.pdf(x) * mpm.exp(mpm.j*t*x)
+        #print('x:', x, 'f(x)',  fx)
+        return fx
+    a = mpm.t(5)
+    b = mpm.t(10)
+
+    dist = mpm.dist_kumaraswamy(a, b)
+    pdf = dist.pdf
+    t = mpm.t(0.5)
+    res1 = mpm.quad(lambda x: f(x), [0, 1])
+    print('res1:', res1)
+
+
 def cf_from_pdf_arcsine():
     def f(x):
         fx = dist.pdf(x) * mpm.exp(mpm.j*t*x)
