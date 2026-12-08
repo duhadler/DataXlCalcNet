@@ -135,7 +135,7 @@ def demo_manual_pdf():
     print('<H2 Title="demo_manual_pdf">')
     #from xlcalcnet import *
     lambda1 = 10; x = 0.6; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).pdf(x)))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).pdf(x)))
     print('</H2>')
 
 
@@ -143,7 +143,7 @@ def demo_manual_cdf():
     print('<H2 Title="demo_manual_cdf">')
     #from xlcalcnet import *
     lambda1 = 10; x = 0.6; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).cdf(x)))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).cdf(x)))
     print('</H2>')
 
 
@@ -151,7 +151,7 @@ def demo_manual_sf():
     print('<H2 Title="demo_manual_sf">')
     #from xlcalcnet import *
     lambda1 = 10; x = 0.6; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).sf(x)))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).sf(x)))
     print('</H2>')
 
 
@@ -159,7 +159,7 @@ def demo_manual_hf():
     print('<H2 Title="demo_manual_hf">')
     #from xlcalcnet import *
     lambda1 = 10; x = 0.6; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).hf(x)))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).hf(x)))
     print('</H2>')
 
 
@@ -167,7 +167,7 @@ def demo_manual_chf():
     print('<H2 Title="demo_manual_chf">')
     #from xlcalcnet import *
     lambda1 = 10; x = 0.6; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).chf(x)))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).chf(x)))
     print('</H2>')
 
 
@@ -177,7 +177,7 @@ def demo_manual_qtf():
     print('<H2 Title="demo_manual_qtf">')
     #from xlcalcnet import *
     lambda1 = 10; q = 0.9; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).qtf(q)))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).qtf(q)))
     print('</H2>')
 
 
@@ -185,7 +185,7 @@ def demo_manual_isf():
     print('<H2 Title="demo_manual_isf">')
     #from xlcalcnet import *
     lambda1 = 10; q = 0.9; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).isf(q)))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).isf(q)))
     print('</H2>')
 
 
@@ -194,7 +194,7 @@ def demo_manual_mode():
     print('<H2 Title="demo_manual_mode()">')
     #from xlcalcnet import *
     lambda1 = 10; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).mode()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).mode()))
     print('</H2>')
 
 
@@ -202,7 +202,7 @@ def demo_manual_median():
     print('<H2 Title="demo_manual_median()">')
     #from xlcalcnet import *
     lambda1 = 10; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).median()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).median()))
     print('</H2>')
 
 
@@ -210,7 +210,7 @@ def demo_manual_mean():
     print('<H2 Title="demo_manual_mean()">')
     #from xlcalcnet import *
     lambda1 = 10; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).mean()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).mean()))
     print('</H2>')
 
 
@@ -218,7 +218,7 @@ def demo_manual_variance():
     print('<H2 Title="demo_manual_variance()">')
     #from xlcalcnet import *
     lambda1 = 10; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).variance()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).variance()))
     print('</H2>')
 
 
@@ -226,7 +226,7 @@ def demo_manual_stdev():
     print('<H2 Title="demo_manual_stdev()">')
     #from xlcalcnet import *
     lambda1 = 10; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).stdev()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).stdev()))
     print('</H2>')
 
 
@@ -234,7 +234,7 @@ def demo_manual_skewness():
     print('<H2 Title="demo_manual_skewness()">')
     #from xlcalcnet import *
     lambda1 = 10; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).skewness()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).skewness()))
     print('</H2>')
 
 
@@ -242,7 +242,7 @@ def demo_manual_kurtosis():
     print('<H2 Title="demo_manual_kurtosis()">')
     #from xlcalcnet import *
     lambda1 = 10; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).kurtosis()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).kurtosis()))
     print('</H2>')
 
 
@@ -250,7 +250,7 @@ def demo_manual_kurtosis_excess():
     print('<H2 Title="demo_manual_kurtosis_excess()">')
     #from xlcalcnet import *
     lambda1 = 10; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).kurtosis_excess()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).kurtosis_excess()))
     print('</H2>')
 
 
@@ -258,7 +258,7 @@ def demo_manual_support_lower_endpoint():
     print('<H2 Title="demo_manual_support_lower_endpoint()">')
     #from xlcalcnet import *
     lambda1 = 10; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).support_lower_endpoint()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).support_lower_endpoint()))
     print('</H2>')
 
 
@@ -266,7 +266,7 @@ def demo_manual_support_upper_endpoint():
     print('<H2 Title="demo_manual_support_upper_endpoint()">')
     #from xlcalcnet import *
     lambda1 = 10; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).support_upper_endpoint()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).support_upper_endpoint()))
     print('</H2>')
 
 
@@ -274,7 +274,7 @@ def demo_manual_range_lower_endpoint():
     print('<H2 Title="demo_manual_range_lower_endpoint()">')
     #from xlcalcnet import *
     lambda1 = 10; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).range_lower_endpoint()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).range_lower_endpoint()))
     print('</H2>')
 
 
@@ -282,7 +282,7 @@ def demo_manual_range_upper_endpoint():
     print('<H2 Title="demo_manual_range_upper_endpoint()">')
     #from xlcalcnet import *
     lambda1 = 10; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).range_upper_endpoint()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).range_upper_endpoint()))
     print('</H2>')
 
 
@@ -462,7 +462,7 @@ def demo_full_pdf():
     for lambda1 in lambda1list:
         for x in xlist:
             print('<H3 Title="dist_exponential(lambda1).pdf(x); lambda1=' + str(lambda1) + ', x=' + str(x) + '">')
-            for ctx in gui.ctxlist_boost2_real:
+            for ctx in gui.ctxlist_dist:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).pdf(x)))
             print('</H3>')
             print()
@@ -477,7 +477,7 @@ def demo_full_cdf():
     for lambda1 in lambda1list:
         for x in xlist:
             print('<H3 Title="dist_exponential(lambda1).cdf(x); lambda1=' + str(lambda1) + ', x=' + str(x) + '">')
-            for ctx in gui.ctxlist_boost2_real:
+            for ctx in gui.ctxlist_dist:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).cdf(x)))
             print('</H3>')
             print()
@@ -492,7 +492,7 @@ def demo_full_sf():
     for lambda1 in lambda1list:
         for x in xlist:
             print('<H3 Title="dist_exponential(lambda1).sf(x); lambda1=' + str(lambda1) + ', x=' + str(x) + '">')
-            for ctx in gui.ctxlist_boost2_real:
+            for ctx in gui.ctxlist_dist:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).sf(x)))
             print('</H3>')
             print()
@@ -507,7 +507,7 @@ def demo_full_hf():
     for lambda1 in lambda1list:
         for x in xlist:
             print('<H3 Title="dist_exponential(lambda1).hf(x); lambda1=' + str(lambda1) + ', x=' + str(x) + '">')
-            for ctx in gui.ctxlist_boost2_real:
+            for ctx in gui.ctxlist_dist:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).hf(x)))
             print('</H3>')
             print()
@@ -522,7 +522,7 @@ def demo_full_chf():
     for lambda1 in lambda1list:
         for x in xlist:
             print('<H3 Title="dist_exponential(lambda1).chf(x); lambda1=' + str(lambda1) + ', x=' + str(x) + '">')
-            for ctx in gui.ctxlist_boost2_real:
+            for ctx in gui.ctxlist_dist:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).chf(x)))
             print('</H3>')
             print()
@@ -537,7 +537,7 @@ def demo_full_qtf():
     for lambda1 in lambda1list:
         for q in qlist:
             print('<H3 Title="dist_exponential(lambda1).qtf(x); lambda1=' + str(lambda1) + ', q=' + str(q) + '">')
-            for ctx in gui.ctxlist_boost2_real:
+            for ctx in gui.ctxlist_dist:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).qtf(q)))
             print('</H3>')
             print()
@@ -552,7 +552,7 @@ def demo_full_isf():
     for lambda1 in lambda1list:
         for q in qlist:
             print('<H3 Title="dist_exponential(lambda1).isf(x); lambda1=' + str(lambda1) + ', q=' + str(q) + '">')
-            for ctx in gui.ctxlist_boost2_real:
+            for ctx in gui.ctxlist_dist:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).isf(q)))
             print('</H3>')
             print()
@@ -565,7 +565,7 @@ def demo_full_mode():
     lambda1list = [3, 33]
     for lambda1 in lambda1list:
         print('<H3 Title="dist_exponential(lambda1).mode(); lambda1=' + str(lambda1) +  '">')
-        for ctx in gui.ctxlist_boost2_real:
+        for ctx in gui.ctxlist_dist:
             print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).mode()))
         print('</H3>')
         print()
@@ -578,7 +578,7 @@ def demo_full_median():
     lambda1list = [3, 33]
     for lambda1 in lambda1list:
         print('<H3 Title="dist_exponential(lambda1).median(); lambda1=' + str(lambda1) +  '">')
-        for ctx in gui.ctxlist_boost2_real:
+        for ctx in gui.ctxlist_dist:
             print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).median()))
         print('</H3>')
         print()
@@ -591,7 +591,7 @@ def demo_full_mean():
     lambda1list = [3, 33]
     for lambda1 in lambda1list:
         print('<H3 Title="dist_exponential(lambda1).mean(); lambda1=' + str(lambda1) +  '">')
-        for ctx in gui.ctxlist_boost2_real:
+        for ctx in gui.ctxlist_dist:
             print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).mean()))
         print('</H3>')
         print()
@@ -604,7 +604,7 @@ def demo_full_variance():
     lambda1list = [3, 33]
     for lambda1 in lambda1list:
         print('<H3 Title="dist_exponential(lambda1).variance(); lambda1=' + str(lambda1) +  '">')
-        for ctx in gui.ctxlist_boost2_real:
+        for ctx in gui.ctxlist_dist:
             print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).variance()))
         print('</H3>')
         print()
@@ -617,7 +617,7 @@ def demo_full_stdev():
     lambda1list = [3, 33]
     for lambda1 in lambda1list:
         print('<H3 Title="dist_exponential(lambda1).stdev(); lambda1=' + str(lambda1) +  '">')
-        for ctx in gui.ctxlist_boost2_real:
+        for ctx in gui.ctxlist_dist:
             print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).stdev()))
         print('</H3>')
         print()
@@ -630,7 +630,7 @@ def demo_full_skewness():
     lambda1list = [3, 33]
     for lambda1 in lambda1list:
         print('<H3 Title="dist_exponential(lambda1).skewness(); lambda1=' + str(lambda1) +  '">')
-        for ctx in gui.ctxlist_boost2_real:
+        for ctx in gui.ctxlist_dist:
             print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).skewness()))
         print('</H3>')
         print()
@@ -643,7 +643,7 @@ def demo_full_kurtosis():
     lambda1list = [3, 33]
     for lambda1 in lambda1list:
         print('<H3 Title="dist_exponential(lambda1).kurtosis(); lambda1=' + str(lambda1) +  '">')
-        for ctx in gui.ctxlist_boost2_real:
+        for ctx in gui.ctxlist_dist:
             print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).kurtosis()))
         print('</H3>')
         print()
@@ -656,7 +656,7 @@ def demo_full_kurtosis_excess():
     lambda1list = [3, 33]
     for lambda1 in lambda1list:
         print('<H3 Title="dist_exponential(lambda1).kurtosis_excess(); lambda1=' + str(lambda1) +  '">')
-        for ctx in gui.ctxlist_boost2_real:
+        for ctx in gui.ctxlist_dist:
             print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).kurtosis_excess()))
         print('</H3>')
         print()

@@ -1,6 +1,7 @@
 ﻿
 #region Usings
 using System;
+using System.Collections.Generic;
 using System.Numerics;
 using FixedPrecNet;
 #endregion
@@ -19,9 +20,26 @@ public static void MainTests()
 
 #region Math53Test0
 
+//
+//public void TestList(List<Double> alist, List<Double> blist)
+//{
+//    Console.WriteLine(alist);
+//    Console.WriteLine(blist);
+//}
+
+public static void TestList2()
+{
+    Double res = dreal.TestList(new List<Double> { 1,2,3}, new List<Double> { 11,22,33});
+}
+
+
+
 public static void Math53Test0()
 {
     Console.WriteLine("<H1 Title=" + "\"" + "Math53Test0"  + "\"" + ">");
+
+    Double res = dreal.TestList(new List<Double> { 1,2,3}, new List<Double> { 11,22,33});
+    Console.WriteLine("res: {0}", res);
 
     var a = math53.t(5.3);
     Console.WriteLine("a: {0}", a);

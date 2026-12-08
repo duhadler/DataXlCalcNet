@@ -133,7 +133,7 @@ def demo_manual_pdf():
     print('<H2 Title="demo_manual_pdf">')
     #from xlcalcnet import *
     a = 2.5; b = 12.1; x = 0.6; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).pdf(x)))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).pdf(x)))
     print('</H2>')
 
 
@@ -141,7 +141,7 @@ def demo_manual_cdf():
     print('<H2 Title="demo_manual_cdf">')
     #from xlcalcnet import *
     a = 2.5; b = 12.1; x = 0.6; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).cdf(x)))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).cdf(x)))
     print('</H2>')
 
 
@@ -149,7 +149,7 @@ def demo_manual_sf():
     print('<H2 Title="demo_manual_sf">')
     #from xlcalcnet import *
     a = 2.5; b = 12.1; x = 0.6; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).sf(x)))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).sf(x)))
     print('</H2>')
 
 
@@ -157,7 +157,7 @@ def demo_manual_hf():
     print('<H2 Title="demo_manual_hf">')
     #from xlcalcnet import *
     a = 2.5; b = 12.1; x = 0.6; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).hf(x)))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).hf(x)))
     print('</H2>')
 
 
@@ -165,7 +165,7 @@ def demo_manual_chf():
     print('<H2 Title="demo_manual_chf">')
     #from xlcalcnet import *
     a = 2.5; b = 12.1; x = 0.6; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).chf(x)))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).chf(x)))
     print('</H2>')
 
 
@@ -173,7 +173,7 @@ def demo_manual_qtf():
     print('<H2 Title="demo_manual_qtf">')
     #from xlcalcnet import *
     a = 2.5; b = 12.1; q = 0.9; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).qtf(q)))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).qtf(q)))
     print('</H2>')
 
 
@@ -181,7 +181,7 @@ def demo_manual_isf():
     print('<H2 Title="demo_manual_isf">')
     #from xlcalcnet import *
     a = 2.5; b = 12.1; q = 0.9; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).isf(q)))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).isf(q)))
     print('</H2>')
 
 
@@ -190,7 +190,7 @@ def demo_manual_mode():
     print('<H2 Title="demo_manual_mode()">')
     #from xlcalcnet import *
     a = 2.5; b = 12.1; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).mode()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).mode()))
     print('</H2>')
 
 
@@ -198,7 +198,7 @@ def demo_manual_median():
     print('<H2 Title="demo_manual_median()">')
     #from xlcalcnet import *
     a = 2.5; b = 12.1; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).median()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).median()))
     print('</H2>')
 
 
@@ -206,7 +206,7 @@ def demo_manual_mean():
     print('<H2 Title="demo_manual_mean()">')
     #from xlcalcnet import *
     a = 2.5; b = 12.1; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).mean()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).mean()))
     print('</H2>')
 
 
@@ -214,7 +214,7 @@ def demo_manual_variance():
     print('<H2 Title="demo_manual_variance()">')
     #from xlcalcnet import *
     a = 2.5; b = 12.1; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).variance()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).variance()))
     print('</H2>')
 
 
@@ -222,7 +222,7 @@ def demo_manual_stdev():
     print('<H2 Title="demo_manual_stdev()">')
     #from xlcalcnet import *
     a = 2.5; b = 12.1; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).stdev()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).stdev()))
     print('</H2>')
 
 
@@ -230,7 +230,7 @@ def demo_manual_skewness():
     print('<H2 Title="demo_manual_skewness()">')
     #from xlcalcnet import *
     a = 2.5; b = 12.1; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).skewness()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).skewness()))
     print('</H2>')
 
 
@@ -238,7 +238,7 @@ def demo_manual_kurtosis():
     print('<H2 Title="demo_manual_kurtosis()">')
     #from xlcalcnet import *
     a = 2.5; b = 12.1; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).kurtosis()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).kurtosis()))
     print('</H2>')
 
 
@@ -246,7 +246,7 @@ def demo_manual_kurtosis_excess():
     print('<H2 Title="demo_manual_kurtosis_excess()">')
     #from xlcalcnet import *
     a = 2.5; b = 12.1; gui.setdps(80)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).kurtosis_excess()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).kurtosis_excess()))
     print('</H2>')
 
 
@@ -254,7 +254,7 @@ def demo_manual_support_lower_endpoint():
     print('<H2 Title="demo_manual_support_lower_endpoint()">')
     #from xlcalcnet import *
     a = 2.5; b = 12.1; gui.setdps(60)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).support_lower_endpoint()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).support_lower_endpoint()))
     print('</H2>')
 
 
@@ -262,7 +262,7 @@ def demo_manual_support_upper_endpoint():
     print('<H2 Title="demo_manual_support_upper_endpoint()">')
     #from xlcalcnet import *
     a = 2.5; b = 12.1; gui.setdps(60)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).support_upper_endpoint()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).support_upper_endpoint()))
     print('</H2>')
 
 
@@ -270,7 +270,7 @@ def demo_manual_range_lower_endpoint():
     print('<H2 Title="demo_manual_range_lower_endpoint()">')
     #from xlcalcnet import *
     a = 2.5; b = 12.1; gui.setdps(60)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).range_lower_endpoint()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).range_lower_endpoint()))
     print('</H2>')
 
 
@@ -278,7 +278,7 @@ def demo_manual_range_upper_endpoint():
     print('<H2 Title="demo_manual_range_upper_endpoint()">')
     #from xlcalcnet import *
     a = 2.5; b = 12.1; gui.setdps(60)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).range_upper_endpoint()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).range_upper_endpoint()))
     print('</H2>')
 
 
@@ -449,7 +449,7 @@ def demo_full_pdf():
         for b in blist:
             for x in xlist:
                 print('<H3 Title="dist_kumaraswamy(a, b).pdf(x); a=' + str(a) + ', b=' + str(b) + ', x=' + str(x) + '">')
-                for ctx in gui.ctxlist_boost2_real:
+                for ctx in gui.ctxlist_dist:
                     print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).pdf(x)))
                 print('</H3>')
                 print()
@@ -466,7 +466,7 @@ def demo_full_cdf():
         for b in blist:
             for x in xlist:
                 print('<H3 Title="dist_kumaraswamy(a, b).cdf(x); a=' + str(a) + ', b=' + str(b) + ', x=' + str(x) + '">')
-                for ctx in gui.ctxlist_boost2_real:
+                for ctx in gui.ctxlist_dist:
                     print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).cdf(x)))
                 print('</H3>')
                 print()
@@ -483,7 +483,7 @@ def demo_full_sf():
         for b in blist:
             for x in xlist:
                 print('<H3 Title="dist_kumaraswamy(a, b).sf(x); a=' + str(a) + ', b=' + str(b) + ', x=' + str(x) + '">')
-                for ctx in gui.ctxlist_boost2_real:
+                for ctx in gui.ctxlist_dist:
                     print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).sf(x)))
                 print('</H3>')
                 print()
@@ -500,7 +500,7 @@ def demo_full_hf():
         for b in blist:
             for x in xlist:
                 print('<H3 Title="dist_kumaraswamy(a, b).hf(x); a=' + str(a) + ', b=' + str(b) + ', x=' + str(x) + '">')
-                for ctx in gui.ctxlist_boost2_real:
+                for ctx in gui.ctxlist_dist:
                     print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).hf(x)))
                 print('</H3>')
                 print()
@@ -517,7 +517,7 @@ def demo_full_chf():
         for b in blist:
             for x in xlist:
                 print('<H3 Title="dist_kumaraswamy(a, b).chf(x); a=' + str(a) + ', b=' + str(b) + ', x=' + str(x) + '">')
-                for ctx in gui.ctxlist_boost2_real:
+                for ctx in gui.ctxlist_dist:
                     print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).chf(x)))
                 print('</H3>')
                 print()
@@ -534,7 +534,7 @@ def demo_full_qtf():
         for b in blist:
             for q in qlist:
                 print('<H3 Title="dist_kumaraswamy(a, b).qtf(x); a=' + str(a) + ', b=' + str(b) + ', q=' + str(q) + '">')
-                for ctx in gui.ctxlist_boost2_real:
+                for ctx in gui.ctxlist_dist:
                     print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).qtf(q)))
                 print('</H3>')
                 print()
@@ -551,7 +551,7 @@ def demo_full_isf():
         for b in blist:
             for q in qlist:
                 print('<H3 Title="dist_kumaraswamy(a, b).isf(x); a=' + str(a) + ', b=' + str(b) + ', q=' + str(q) + '">')
-                for ctx in gui.ctxlist_boost2_real:
+                for ctx in gui.ctxlist_dist:
                     print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).isf(q)))
                 print('</H3>')
                 print()
@@ -566,7 +566,7 @@ def demo_full_mode():
     for a in alist:
         for b in blist:
             print('<H3 Title="dist_kumaraswamy(a, b).mode(); a=' + str(a) + ', b=' + str(b) + '">')
-            for ctx in gui.ctxlist_boost2_real:
+            for ctx in gui.ctxlist_dist:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).mode()))
             print('</H3>')
             print()
@@ -581,7 +581,7 @@ def demo_full_median():
     for a in alist:
         for b in blist:
             print('<H3 Title="dist_kumaraswamy(a, b).median(); a=' + str(a) + ', b=' + str(b) + '">')
-            for ctx in gui.ctxlist_boost2_real:
+            for ctx in gui.ctxlist_dist:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).median()))
             print('</H3>')
             print()
@@ -596,7 +596,7 @@ def demo_full_mean():
     for a in alist:
         for b in blist:
             print('<H3 Title="dist_kumaraswamy(a, b).mean(); a=' + str(a) + ', b=' + str(b) + '">')
-            for ctx in gui.ctxlist_boost2_real:
+            for ctx in gui.ctxlist_dist:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).mean()))
             print('</H3>')
             print()
@@ -610,7 +610,7 @@ def demo_full_variance():
     for a in alist:
         for b in blist:
             print('<H3 Title="dist_kumaraswamy(a, b).variance(); a=' + str(a) + ', b=' + str(b) + '">')
-            for ctx in gui.ctxlist_boost2_real:
+            for ctx in gui.ctxlist_dist:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).variance()))
             print('</H3>')
             print()
@@ -625,7 +625,7 @@ def demo_full_stdev():
     for a in alist:
         for b in blist:
             print('<H3 Title="dist_kumaraswamy(a, b).stdev(); a=' + str(a) + ', b=' + str(b) + '">')
-            for ctx in gui.ctxlist_boost2_real:
+            for ctx in gui.ctxlist_dist:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).stdev()))
             print('</H3>')
             print()
@@ -640,7 +640,7 @@ def demo_full_skewness():
     for a in alist:
         for b in blist:
             print('<H3 Title="dist_kumaraswamy(a, b).skewness(); a=' + str(a) + ', b=' + str(b) + '">')
-            for ctx in gui.ctxlist_boost2_real:
+            for ctx in gui.ctxlist_dist:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).skewness()))
             print('</H3>')
             print()
@@ -655,7 +655,7 @@ def demo_full_kurtosis():
     for a in alist:
         for b in blist:
             print('<H3 Title="dist_kumaraswamy(a, b).kurtosis(); a=' + str(a) + ', b=' + str(b) + '">')
-            for ctx in gui.ctxlist_boost2_real:
+            for ctx in gui.ctxlist_dist:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).kurtosis()))
             print('</H3>')
             print()
@@ -670,7 +670,7 @@ def demo_full_kurtosis_excess():
     for a in alist:
         for b in blist:
             print('<H3 Title="dist_kumaraswamy(a, b).kurtosis_excess(); a=' + str(a) + ', b=' + str(b) + '">')
-            for ctx in gui.ctxlist_boost2_real:
+            for ctx in gui.ctxlist_dist:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kumaraswamy(a, b).kurtosis_excess()))
             print('</H3>')
             print()
