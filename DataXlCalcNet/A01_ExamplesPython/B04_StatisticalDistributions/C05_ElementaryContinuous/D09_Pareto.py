@@ -286,7 +286,7 @@ def demo_manual_c_x():
     print('<H2 Title="demo_manual_c_x">')
     #from xlcalcnet import *
     k = 2; a = 5; t = 0.9; gui.setdps(35)
-    for ctx in [fpm, mpm, dpm, gpm, apm]: print(ctx.fmtname + ': ' + ctx.cplxctx.fmt(ctx.dist_pareto(k, a).c_x(t)))
+    for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.cplxctx.fmt(ctx.dist_pareto(k, a).c_x(t)))
     print('</H2>')
 
 
@@ -294,7 +294,7 @@ def demo_manual_m_x():
     print('<H2 Title="demo_manual_m_x">')
     #from xlcalcnet import *
     k = 2; a = 5; t = 0.9; gui.setdps(80)
-    for ctx in [fpm, mpm, dpm, gpm, apm]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_pareto(k, a).m_x(t)))
+    for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_pareto(k, a).m_x(t)))
     print('</H2>')
 
 
@@ -302,7 +302,7 @@ def demo_manual_k_x():
     print('<H2 Title="demo_manual_k_x">')
     #from xlcalcnet import *
     k = 2; a = 5; t = 0.9; gui.setdps(90)
-    for ctx in [fpm, mpm, dpm, gpm, apm]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_pareto(k, a).k_x(t)))
+    for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_pareto(k, a).k_x(t)))
     print('</H2>')
 
 
@@ -311,7 +311,7 @@ def demo_manual_raw_moments():
     #from xlcalcnet import *
     k = 2; a = 5; k1=4; gui.setdps(70)
     for i in range(1, k1+1):
-        for ctx in [fpm, mpm, dpm, gpm, apm]:
+        for ctx in gui.ctxlist_pm:
             mu = ctx.dist_pareto(k, a).moments(i)
             print(ctx.fmtname + ', mu['+ str(i) + ']:', mu[i])
         print()
@@ -323,7 +323,7 @@ def demo_manual_cumulants():
     #from xlcalcnet import *
     k = 2; a = 5; k1=4; gui.setdps(70)
     for i in range(1, k1+1):
-        for ctx in [fpm, mpm, dpm, gpm, apm]:
+        for ctx in gui.ctxlist_pm:
             kappa = ctx.dist_pareto(k, a).cumulants(i)
             print(ctx.fmtname + ', kappa['+ str(i) + ']:', kappa[i])
         print()
@@ -674,7 +674,7 @@ def demo_full_c_x():
         for a in alist:
             for t in tlist:
                 print('<H3 Title="dist_pareto(k, a).c_x(t); k=' + str(k) + ', a=' + str(a) + ', t=' + str(t) + '">')
-                for ctx in [fpm, mpm, dpm, gpm, apm]:
+                for ctx in gui.ctxlist_pm:
                     print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_pareto(k, a).c_x(t)))
                 print('</H3>')
                 print()
@@ -691,7 +691,7 @@ def demo_full_m_x():
         for a in alist:
             for t in tlist:
                 print('<H3 Title="dist_pareto(k, a).m_x(t); k=' + str(k) + ', a=' + str(a) + ', t=' + str(t) + '">')
-                for ctx in [fpm, mpm, dpm, gpm, apm]:
+                for ctx in gui.ctxlist_pm:
                     print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_pareto(k, a).m_x(t)))
                 print('</H3>')
                 print()
@@ -708,7 +708,7 @@ def demo_full_k_x():
         for a in alist:
             for t in tlist:
                 print('<H3 Title="dist_pareto(k, a).k_x(t); k=' + str(k) + ', a=' + str(a) + ', t=' + str(t) + '">')
-                for ctx in [fpm, mpm, dpm, gpm, apm]:
+                for ctx in gui.ctxlist_pm:
                     print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_pareto(k, a).k_x(t)))
                 print('</H3>')
                 print()
@@ -725,7 +725,7 @@ def demo_full_raw_moments():
         for a in alist:
             print('<H3 Title="ctx.dist_pareto(k, a).moments(i); k=' + str(k) + '; a=' + str(a) + '; i=1,..,' + str(k) + '">')
             for i in range(1, k+1):
-                for ctx in [fpm, mpm, dpm, gpm, apm]:
+                for ctx in gui.ctxlist_pm:
                     mu = ctx.dist_pareto(k, a).moments(i)
                     print(ctx.fmtname + ', mu['+ str(i) + ']:', ctx.fmt(mu[i]))
                 print()
@@ -744,7 +744,7 @@ def demo_full_cumulants():
         for a in alist:
             print('<H3 Title="ctx.dist_pareto(k, a).cumulants(i); k=' + str(k) + '; a=' + str(a) + '; i=1,..,' + str(k) + '">')
             for i in range(1, k+1):
-                for ctx in [fpm, mpm, dpm, gpm, apm]:
+                for ctx in gui.ctxlist_pm:
                     kappa = ctx.dist_pareto(k, a).cumulants(i)
                     print(ctx.fmtname + ', mu['+ str(i) + ']:', ctx.fmt(kappa[i]))
                 print()

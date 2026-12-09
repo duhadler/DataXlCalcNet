@@ -292,7 +292,7 @@ def demo_manual_c_x():
     print('<H2 Title="demo_manual_c_x">')
     #from xlcalcnet import *
     lambda1 = 10; t = 0.9; gui.setdps(40)
-    for ctx in [fpm, mpm, dpm, gpm, apm]: print(ctx.fmtname + ': ' + ctx.cplxctx.fmt(ctx.dist_exponential(lambda1).c_x(t)))
+    for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.cplxctx.fmt(ctx.dist_exponential(lambda1).c_x(t)))
     print('</H2>')
 
 
@@ -300,7 +300,7 @@ def demo_manual_m_x():
     print('<H2 Title="demo_manual_m_x">')
     #from xlcalcnet import *
     lambda1 = 10; t = 0.9; gui.setdps(80)
-    for ctx in [fpm, mpm, dpm, gpm, apm]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).m_x(t)))
+    for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).m_x(t)))
     print('</H2>')
 
 
@@ -308,7 +308,7 @@ def demo_manual_k_x():
     print('<H2 Title="demo_manual_k_x">')
     #from xlcalcnet import *
     lambda1 = 10; t = -0.9; gui.setdps(80)
-    for ctx in [fpm, mpm, dpm, gpm, apm]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).k_x(t)))
+    for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).k_x(t)))
     print('</H2>')
 
 
@@ -317,7 +317,7 @@ def demo_manual_raw_moments():
     #from xlcalcnet import *
     lambda1 = 10; k=4; gui.setdps(80)
     for i in range(1, k+1):
-        for ctx in [fpm, mpm, dpm, gpm, apm]:
+        for ctx in gui.ctxlist_pm:
             mu = ctx.dist_exponential(lambda1).moments(i)
             print(ctx.fmtname + ', mu['+ str(i) + ']:', mu[i])
         print()
@@ -329,7 +329,7 @@ def demo_manual_cumulants():
     #from xlcalcnet import *
     lambda1 = 10; k=4; gui.setdps(80)
     for i in range(1, k+1):
-        for ctx in [fpm, mpm, dpm, gpm, apm]:
+        for ctx in gui.ctxlist_pm:
             kappa = ctx.dist_exponential(lambda1).cumulants(k)
             print(ctx.fmtname + ', kappa['+ str(i) + ']:', kappa[i])
         print()
@@ -672,7 +672,7 @@ def demo_full_c_x():
     for lambda1 in lambda1list:
         for t in tlist:
             print('<H3 Title="dist_exponential(lambda1).c_x(t); lambda1=' + str(lambda1) + ', t=' + str(t) + '">')
-            for ctx in [fpm, mpm, dpm, gpm, apm]:
+            for ctx in gui.ctxlist_pm:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).c_x(t)))
             print('</H3>')
             print()
@@ -687,7 +687,7 @@ def demo_full_m_x():
     for lambda1 in lambda1list:
         for t in tlist:
             print('<H3 Title="dist_exponential(lambda1).m_x(t); lambda1=' + str(lambda1) + ', t=' + str(t) + '">')
-            for ctx in [fpm, mpm, dpm, gpm, apm]:
+            for ctx in gui.ctxlist_pm:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).m_x(t)))
             print('</H3>')
             print()
@@ -702,7 +702,7 @@ def demo_full_k_x():
     for lambda1 in lambda1list:
         for t in tlist:
             print('<H3 Title="dist_exponential(lambda1).k_x(t); lambda1=' + str(lambda1) + ', t=' + str(t) + '">')
-            for ctx in [fpm, mpm, dpm, gpm, apm]:
+            for ctx in gui.ctxlist_pm:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_exponential(lambda1).k_x(t)))
             print('</H3>')
             print()
@@ -717,7 +717,7 @@ def demo_full_raw_moments():
     for lambda1 in lambda1list:
         print('<H3 Title="ctx.dist_exponential(lambda1).moments(i); lambda1=' + str(lambda1) +  '; i=1,..,' + str(k) + '">')
         for i in range(1, k+1):
-            #for ctx in [fpm, mpm, dpm, gpm, apm]:
+            #for ctx in gui.ctxlist_pm:
             for ctx in [mpm]:
                 mu = ctx.dist_exponential(lambda1).moments(i)
                 print(ctx.fmtname + ', mu['+ str(i) + ']:', ctx.fmt(mu[i]))
@@ -735,7 +735,7 @@ def demo_full_cumulants():
     for lambda1 in lambda1list:
         print('<H3 Title="ctx.dist_exponential(lambda1).cumulants(i); lambda1=' + str(lambda1) +  '; i=1,..,' + str(k) + '">')
         for i in range(1, k+1):
-            #for ctx in [fpm, mpm, dpm, gpm, apm]:
+            #for ctx in gui.ctxlist_pm:
             for ctx in [mpm]:
                 kappa = ctx.dist_exponential(lambda1).cumulants(i)
                 print(ctx.fmtname + ', mu['+ str(i) + ']:', ctx.fmt(kappa[i]))

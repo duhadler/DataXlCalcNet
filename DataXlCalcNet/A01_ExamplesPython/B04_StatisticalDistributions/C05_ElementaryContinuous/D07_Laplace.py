@@ -288,7 +288,7 @@ def demo_manual_c_x():
     print('<H2 Title="demo_manual_c_x">')
     #from xlcalcnet import *
     a = -2; b = 3; t = 0.9; gui.setdps(35)
-    for ctx in [fpm, mpm, dpm, gpm, apm]: print(ctx.fmtname + ': ' + ctx.cplxctx.fmt(ctx.dist_laplace(a, b).c_x(t)))
+    for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.cplxctx.fmt(ctx.dist_laplace(a, b).c_x(t)))
     print('</H2>')
 
 
@@ -296,7 +296,7 @@ def demo_manual_m_x():
     print('<H2 Title="demo_manual_m_x">')
     #from xlcalcnet import *
     a = -2; b = 3; t = 0.2; gui.setdps(80)
-    for ctx in [fpm, mpm, dpm, gpm, apm]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_laplace(a, b).m_x(t)))
+    for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_laplace(a, b).m_x(t)))
     print('</H2>')
 
 
@@ -304,7 +304,7 @@ def demo_manual_k_x():
     print('<H2 Title="demo_manual_k_x">')
     #from xlcalcnet import *
     a = -2; b = 3; t = 0.2; gui.setdps(90)
-    for ctx in [fpm, mpm, dpm, gpm, apm]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_laplace(a, b).k_x(t)))
+    for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_laplace(a, b).k_x(t)))
     print('</H2>')
 
 
@@ -313,7 +313,7 @@ def demo_manual_raw_moments():
     #from xlcalcnet import *
     a = -2; b = 3; k=4; gui.setdps(80)
     for i in range(1, k+1):
-        for ctx in [fpm, mpm, dpm, gpm, apm]:
+        for ctx in gui.ctxlist_pm:
             mu = ctx.dist_laplace(a, b).moments(i)
             print(ctx.fmtname + ', mu['+ str(i) + ']:', mu[i])
         print()
@@ -325,7 +325,7 @@ def demo_manual_cumulants():
     #from xlcalcnet import *
     a = -2; b = 3; k=4; gui.setdps(80)
     for i in range(1, k+1):
-        for ctx in [fpm, mpm, dpm, gpm, apm]:
+        for ctx in gui.ctxlist_pm:
             kappa = ctx.dist_laplace(a, b).cumulants(i)
             print(ctx.fmtname + ', kappa['+ str(i) + ']:', kappa[i])
         print()
@@ -688,7 +688,7 @@ def demo_full_c_x():
         for b in blist:
             for t in tlist:
                 print('<H3 Title="dist_laplace(a, b).c_x(t); a=' + str(a) + ', b=' + str(b) + ', t=' + str(t) + '">')
-                for ctx in [fpm, mpm, dpm, gpm, apm]:
+                for ctx in gui.ctxlist_pm:
                     print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_laplace(a, b).c_x(t)))
                 print('</H3>')
                 print()
@@ -705,7 +705,7 @@ def demo_full_m_x():
         for b in blist:
             for t in tlist:
                 print('<H3 Title="dist_laplace(a, b).m_x(t); a=' + str(a) + ', b=' + str(b) + ', t=' + str(t) + '">')
-                for ctx in [fpm, mpm, dpm, gpm, apm]:
+                for ctx in gui.ctxlist_pm:
                     print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_laplace(a, b).m_x(t)))
                 print('</H3>')
                 print()
@@ -722,7 +722,7 @@ def demo_full_k_x():
         for b in blist:
             for t in tlist:
                 print('<H3 Title="dist_laplace(a, b).k_x(t); a=' + str(a) + ', b=' + str(b) + ', t=' + str(t) + '">')
-                for ctx in [fpm, mpm, dpm, gpm, apm]:
+                for ctx in gui.ctxlist_pm:
                     print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_laplace(a, b).k_x(t)))
                 print('</H3>')
                 print()
@@ -739,7 +739,7 @@ def demo_full_raw_moments():
         for b in blist:
             print('<H3 Title="ctx.dist_laplace(a, b).moments(i); a=' + str(a) + '; b=' + str(b) + '; i=1,..,' + str(k) + '">')
             for i in range(1, k+1):
-                for ctx in [fpm, mpm, dpm, gpm, apm]:
+                for ctx in gui.ctxlist_pm:
                     mu = ctx.dist_laplace(a, b).moments(i)
                     print(ctx.fmtname + ', mu['+ str(i) + ']:', ctx.fmt(mu[i]))
                 print()
@@ -758,7 +758,7 @@ def demo_full_cumulants():
         for b in blist:
             print('<H3 Title="ctx.dist_laplace(a, b).cumulants(i); a=' + str(a) + '; b=' + str(b) + '; i=1,..,' + str(k) + '">')
             for i in range(1, k+1):
-                for ctx in [fpm, mpm, dpm, gpm, apm]:
+                for ctx in gui.ctxlist_pm:
                     kappa = ctx.dist_laplace(a, b).cumulants(i)
                     print(ctx.fmtname + ', mu['+ str(i) + ']:', ctx.fmt(kappa[i]))
                 print()
