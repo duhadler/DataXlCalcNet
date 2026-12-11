@@ -14,17 +14,17 @@ def main_tests():
 def main_manual_tests():
     print('<H1 Title="Manual Tests">')
 
-#    demo_manual_math53_pdf()
-#    demo_manual_math53_cdf()
-#    demo_manual_math53_qtf()
-#
-#    demo_manual_pdf()
-#    demo_manual_cdf()
-#    demo_manual_sf()
-#    demo_manual_hf()
-#    demo_manual_chf()
-#    demo_manual_qtf()
-#    demo_manual_isf()
+    demo_manual_math53_pdf()
+    demo_manual_math53_cdf()
+    demo_manual_math53_qtf()
+
+    demo_manual_pdf()
+    demo_manual_cdf()
+    demo_manual_sf()
+    demo_manual_hf()
+    demo_manual_chf()
+    demo_manual_qtf()
+    demo_manual_isf()
 
     demo_manual_mode()
     demo_manual_median()
@@ -40,13 +40,13 @@ def main_manual_tests():
     demo_manual_support_upper_endpoint()
     demo_manual_range_lower_endpoint()
     demo_manual_range_upper_endpoint()
-#
-#    demo_manual_c_x()
-#    demo_manual_m_x()
-#    demo_manual_k_x()
-#
-#    demo_manual_raw_moments()
-#    demo_manual_cumulants()
+
+    demo_manual_c_x()
+    demo_manual_m_x()
+    demo_manual_k_x()
+
+    demo_manual_raw_moments()
+    demo_manual_cumulants()
 
     print('</H1>')
 
