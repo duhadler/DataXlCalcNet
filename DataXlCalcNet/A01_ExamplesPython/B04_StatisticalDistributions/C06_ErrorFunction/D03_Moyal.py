@@ -101,7 +101,7 @@ def main_full_tests():
 def demo_manual_math53_pdf():
     print('<H2 Title="demo_manual_math53_pdf()">')
     #from xlcalcnet import *
-    a = 0; b = 1; x = 0.6
+    a = -1; b = 2; x = 0.6
     print('math53:', math53.moyal_pdf(a, b, x))
     print(' dreal:', dreal.dist_moyal(a, b).pdf(x))
     print('   fpm:', fpm.dist_moyal(a, b).pdf(x))
@@ -111,7 +111,7 @@ def demo_manual_math53_pdf():
 def demo_manual_math53_cdf():
     print('<H2 Title="demo_manual_math53_cdf()">')
     #from xlcalcnet import *
-    a = 0; b = 1; x = 0.6;
+    a = -1; b = 2; x = 0.6;
     print('math53:', math53.moyal_cdf(a, b, x))
     print(' dreal:', dreal.dist_moyal(a, b).cdf(x))
     print('   fpm:', fpm.dist_moyal(a, b).cdf(x))
@@ -121,7 +121,7 @@ def demo_manual_math53_cdf():
 def demo_manual_math53_qtf():
     print('<H2 Title="demo_manual_math53_qtf()">')
     #from xlcalcnet import *
-    a = 0; b = 1; q = 0.9;
+    a = -1; b = 2; q = 0.9;
     print('math53:', math53.moyal_qtf(a, b, q))
     print(' dreal:', dreal.dist_moyal(a, b).qtf(q))
     print('   fpm:', fpm.dist_moyal(a, b).qtf(q))
@@ -132,7 +132,7 @@ def demo_manual_math53_qtf():
 def demo_manual_pdf():
     print('<H2 Title="demo_manual_pdf">')
     #from xlcalcnet import *
-    a = 0; b = 1; x = 0.6; gui.setdps(80)
+    a = -1; b = 2; x = 0.6; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_moyal(a, b).pdf(x)))
     print('</H2>')
 
@@ -140,7 +140,7 @@ def demo_manual_pdf():
 def demo_manual_cdf():
     print('<H2 Title="demo_manual_cdf">')
     #from xlcalcnet import *
-    a = 0; b = 1; x = 0.6; gui.setdps(80)
+    a = -1; b = 2; x = 0.6; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_moyal(a, b).cdf(x)))
     print('</H2>')
 
@@ -148,7 +148,7 @@ def demo_manual_cdf():
 def demo_manual_sf():
     print('<H2 Title="demo_manual_sf">')
     #from xlcalcnet import *
-    a = 0; b = 1; x = 0.6; gui.setdps(80)
+    a = -1; b = 2; x = 0.6; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_moyal(a, b).sf(x)))
     print('</H2>')
 
@@ -156,7 +156,7 @@ def demo_manual_sf():
 def demo_manual_hf():
     print('<H2 Title="demo_manual_hf">')
     #from xlcalcnet import *
-    a = 0; b = 1; x = 0.6; gui.setdps(80)
+    a = -1; b = 2; x = 0.6; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_moyal(a, b).hf(x)))
     print('</H2>')
 
@@ -164,7 +164,7 @@ def demo_manual_hf():
 def demo_manual_chf():
     print('<H2 Title="demo_manual_chf">')
     #from xlcalcnet import *
-    a = 0; b = 1; x = 0.6; gui.setdps(80)
+    a = -1; b = 2; x = 0.6; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_moyal(a, b).chf(x)))
     print('</H2>')
 
@@ -172,7 +172,7 @@ def demo_manual_chf():
 def demo_manual_qtf():
     print('<H2 Title="demo_manual_qtf">')
     #from xlcalcnet import *
-    a = 0; b = 1; q = 0.9; gui.setdps(80)
+    a = -1; b = 2; q = 0.9; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_moyal(a, b).qtf(q)))
     print('</H2>')
 
@@ -180,7 +180,7 @@ def demo_manual_qtf():
 def demo_manual_isf():
     print('<H2 Title="demo_manual_isf">')
     #from xlcalcnet import *
-    a = 0; b = 1; q = 0.9; gui.setdps(80)
+    a = -1; b = 2; q = 0.9; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_moyal(a, b).isf(q)))
     print('</H2>')
 
@@ -189,7 +189,7 @@ def demo_manual_isf():
 def demo_manual_mode():
     print('<H2 Title="demo_manual_mode()">')
     #from xlcalcnet import *
-    a = 0; b = 1; gui.setdps(80)
+    a = -1; b = 2; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_moyal(a, b).mode()))
     print('</H2>')
 
@@ -197,7 +197,7 @@ def demo_manual_mode():
 def demo_manual_median():
     print('<H2 Title="demo_manual_median()">')
     #from xlcalcnet import *
-    a = 0; b = 1; gui.setdps(80)
+    a = -1; b = 2; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_moyal(a, b).median()))
     print('</H2>')
 
@@ -205,7 +205,7 @@ def demo_manual_median():
 def demo_manual_mean():
     print('<H2 Title="demo_manual_mean()">')
     #from xlcalcnet import *
-    a = 0; b = 1; gui.setdps(80)
+    a = -1; b = 2; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_moyal(a, b).mean()))
     print('</H2>')
 
@@ -213,7 +213,7 @@ def demo_manual_mean():
 def demo_manual_variance():
     print('<H2 Title="demo_manual_variance()">')
     #from xlcalcnet import *
-    a = 0; b = 1; gui.setdps(80)
+    a = -1; b = 2; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_moyal(a, b).variance()))
     print('</H2>')
 
@@ -221,7 +221,7 @@ def demo_manual_variance():
 def demo_manual_stdev():
     print('<H2 Title="demo_manual_stdev()">')
     #from xlcalcnet import *
-    a = 0; b = 1; gui.setdps(80)
+    a = -1; b = 2; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_moyal(a, b).stdev()))
     print('</H2>')
 
@@ -229,7 +229,7 @@ def demo_manual_stdev():
 def demo_manual_skewness():
     print('<H2 Title="demo_manual_skewness()">')
     #from xlcalcnet import *
-    a = 0; b = 1; gui.setdps(80)
+    a = -1; b = 2; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_moyal(a, b).skewness()))
     print('</H2>')
 
@@ -237,7 +237,7 @@ def demo_manual_skewness():
 def demo_manual_kurtosis():
     print('<H2 Title="demo_manual_kurtosis()">')
     #from xlcalcnet import *
-    a = 0; b = 1; gui.setdps(80)
+    a = -1; b = 2; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_moyal(a, b).kurtosis()))
     print('</H2>')
 
@@ -245,7 +245,7 @@ def demo_manual_kurtosis():
 def demo_manual_kurtosis_excess():
     print('<H2 Title="demo_manual_kurtosis_excess()">')
     #from xlcalcnet import *
-    a = 0; b = 1; gui.setdps(80)
+    a = -1; b = 2; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_moyal(a, b).kurtosis_excess()))
     print('</H2>')
 
@@ -253,7 +253,7 @@ def demo_manual_kurtosis_excess():
 def demo_manual_support_lower_endpoint():
     print('<H2 Title="demo_manual_support_lower_endpoint()">')
     #from xlcalcnet import *
-    a = 0; b = 1; gui.setdps(60)
+    a = -1; b = 2; gui.setdps(60)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_moyal(a, b).support_lower_endpoint()))
     print('</H2>')
 
@@ -261,7 +261,7 @@ def demo_manual_support_lower_endpoint():
 def demo_manual_support_upper_endpoint():
     print('<H2 Title="demo_manual_support_upper_endpoint()">')
     #from xlcalcnet import *
-    a = 0; b = 1; gui.setdps(60)
+    a = -1; b = 2; gui.setdps(60)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_moyal(a, b).support_upper_endpoint()))
     print('</H2>')
 
@@ -269,7 +269,7 @@ def demo_manual_support_upper_endpoint():
 def demo_manual_range_lower_endpoint():
     print('<H2 Title="demo_manual_range_lower_endpoint()">')
     #from xlcalcnet import *
-    a = 0; b = 1; gui.setdps(60)
+    a = -1; b = 2; gui.setdps(60)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_moyal(a, b).range_lower_endpoint()))
     print('</H2>')
 
@@ -277,7 +277,7 @@ def demo_manual_range_lower_endpoint():
 def demo_manual_range_upper_endpoint():
     print('<H2 Title="demo_manual_range_upper_endpoint()">')
     #from xlcalcnet import *
-    a = 0; b = 1; gui.setdps(60)
+    a = -1; b = 2; gui.setdps(60)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_moyal(a, b).range_upper_endpoint()))
     print('</H2>')
 
@@ -287,7 +287,7 @@ def demo_manual_range_upper_endpoint():
 def demo_manual_c_x():
     print('<H2 Title="demo_manual_c_x">')
     #from xlcalcnet import *
-    a = 0; b = 1; t = 0.9; gui.setdps(35)
+    a = -1; b = 2; t = 0.9; gui.setdps(30)
     for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.cplxctx.fmt(ctx.dist_moyal(a, b).c_x(t)))
     print('</H2>')
 
@@ -295,7 +295,7 @@ def demo_manual_c_x():
 def demo_manual_m_x():
     print('<H2 Title="demo_manual_m_x">')
     #from xlcalcnet import *
-    a = 0; b = 1; t = 0.1; gui.setdps(80)
+    a = -1; b = 2; t = 0.1; gui.setdps(70)
     for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_moyal(a, b).m_x(t)))
     print('</H2>')
 
@@ -303,7 +303,7 @@ def demo_manual_m_x():
 def demo_manual_k_x():
     print('<H2 Title="demo_manual_k_x">')
     #from xlcalcnet import *
-    a = 0; b = 1; t = 0.1; gui.setdps(90)
+    a = -1; b = 2; t = 0.1; gui.setdps(70)
     for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_moyal(a, b).k_x(t)))
     print('</H2>')
 
@@ -311,7 +311,7 @@ def demo_manual_k_x():
 def demo_manual_raw_moments():
     print('<H2 Title="demo_manual_raw_moments()">')
     #from xlcalcnet import *
-    a = 0; b = 1; k=4; gui.setdps(70)
+    a = -1; b = 2; k=4; gui.setdps(70)
     for i in range(1, k+1):
         for ctx in gui.ctxlist_pm:
             mu = ctx.dist_moyal(a, b).moments(i)
@@ -323,7 +323,7 @@ def demo_manual_raw_moments():
 def demo_manual_cumulants():
     print('<H2 Title="demo_manual_cumulants()">')
     #from xlcalcnet import *
-    a = 0; b = 1; k=4; gui.setdps(70)
+    a = -1; b = 2; k=4; gui.setdps(70)
     for i in range(1, k+1):
         for ctx in gui.ctxlist_pm:
             kappa = ctx.dist_moyal(a, b).cumulants(i)
@@ -339,32 +339,32 @@ def demo_manual_cumulants():
 ''' Start of distribution plots shown in manual '''
 def demo_manual_plot_pdf():
     print('<H2 Title="demo_manual_plot_pdf()">')
-    gui_plot(ctx = dreal, target = 'pdf', a = [1, 1.5, 3], b = [2, 3, 4],  xlim = [-5.0, 20])
+    gui_plot(ctx = dreal, target = 'pdf', a = [1, 1.5, 3], b = [2, 3, 4],  xlim = [-8.0, 20])
     print('</H2>')
 
 
 def demo_manual_plot_cdf():
     print('<H2 Title="demo_manual_plot_cdf()">')
-    gui_plot(ctx = dreal, target = 'cdf', a = [1, 1.5, 3], b = [2, 3, 4],  xlim = [-5.0, 20])
+    gui_plot(ctx = dreal, target = 'cdf', a = [1, 1.5, 3], b = [2, 3, 4],  xlim = [-8.0, 20])
     print('</H2>')
 
 
 def demo_manual_plot_sf():
     print('<H2 Title="demo_manual_plot_sf()">')
-    gui_plot(ctx = dreal, target = 'sf', a = [1, 1.5, 3], b = [2, 3, 4],  xlim = [-5.0, 20])
+    gui_plot(ctx = dreal, target = 'sf', a = [1, 1.5, 3], b = [2, 3, 4],  xlim = [-8.0, 20])
     print('</H2>')
 
 
 
 def demo_manual_plot_hf():
     print('<H2 Title="demo_manual_plot_hf()">')
-    gui_plot(ctx = dreal, target = 'hf', a = [1, 1.5, 3], b = [2, 3, 4],  xlim = [-5.0, 20])
+    gui_plot(ctx = dreal, target = 'hf', a = [1, 1.5, 3], b = [2, 3, 4],  xlim = [-8.0, 20])
     print('</H2>')
 
 
 def demo_manual_plot_chf():
     print('<H2 Title="demo_manual_plot_chf()">')
-    gui_plot(ctx = dreal, target = 'chf', a = [1, 1.5, 3], b = [2, 3, 4],  xlim = [-5.0, 20])
+    gui_plot(ctx = dreal, target = 'chf', a = [1, 1.5, 3], b = [2, 3, 4],  xlim = [-8.0, 20])
     print('</H2>')
 
 
@@ -383,19 +383,19 @@ def demo_manual_plot_isf():
 
 def demo_manual_plot_c_x():
     print('<H2 Title="demo_manual_plot_c_x()">')
-    gui_plot(ctx = fpm, target = 'c_x', a = [0.5], b = [2.0], tlim = [-4, 4])
+    gui_plot(ctx = fpm, target = 'c_x', a = [12.0], b = [2.0], tlim = [-1.5, 1.5])
     print('</H2>')
 
 
 def demo_manual_plot_m_x():
     print('<H2 Title="demo_manual_plot_m_x()">')
-    gui_plot(ctx = fpm, target = 'm_x', a = [0.5, 1.5, 3], b = [2, 3, 4], tlim = [-2, 0.24])
+    gui_plot(ctx = fpm, target = 'm_x', a = [1, 1.5, 3], b = [2, 3, 4], tlim = [-1.5, 0.12], ylim = [-0.1, 40])
     print('</H2>')
 
 
 def demo_manual_plot_k_x():
     print('<H2 Title="demo_manual_plot_k_x()">')
-    gui_plot(ctx = fpm, target = 'k_x', a = [0.5, 1.5, 3], b = [2, 3, 4], tlim = [-2, 0.24])
+    gui_plot(ctx = fpm, target = 'k_x', a = [1, 1.5, 3], b = [2, 3, 4], tlim = [-1.5, 0.12])
     print('</H2>')
 
 
@@ -404,7 +404,7 @@ def demo_manual_plot_k_x():
 def gui_plot(**kwargs):
     ctx = kwargs['ctx'] if 'ctx' in kwargs else fpm
     target = kwargs['target'] if 'target' in kwargs else 'pdf'
-    Title = kwargs['Title'] if 'Title' in kwargs else 'Gumbel distribution'
+    Title = kwargs['Title'] if 'Title' in kwargs else 'Moyal distribution'
     xlim = kwargs['xlim'] if 'xlim' in kwargs else [-2.0, 8.8]
     tlim = kwargs['tlim'] if 'tlim' in kwargs else [-1, 1]
     ylim = kwargs['ylim'] if 'ylim' in kwargs else None

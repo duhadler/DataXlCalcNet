@@ -339,32 +339,32 @@ def demo_manual_cumulants():
 ''' Start of distribution plots shown in manual '''
 def demo_manual_plot_pdf():
     print('<H2 Title="demo_manual_plot_pdf()">')
-    gui_plot(ctx = dreal, target = 'pdf', a = [1, 1.5, 3], b = [2, 3, 4],  xlim = [-5.0, 20])
+    gui_plot(ctx = dreal, target = 'pdf', a = [1, 1.5, 3], b = [2, 3, 4],  xlim = [0, 5])
     print('</H2>')
 
 
 def demo_manual_plot_cdf():
     print('<H2 Title="demo_manual_plot_cdf()">')
-    gui_plot(ctx = dreal, target = 'cdf', a = [1, 1.5, 3], b = [2, 3, 4],  xlim = [-5.0, 20])
+    gui_plot(ctx = dreal, target = 'cdf', a = [1, 1.5, 3], b = [2, 3, 4],  xlim = [0, 5])
     print('</H2>')
 
 
 def demo_manual_plot_sf():
     print('<H2 Title="demo_manual_plot_sf()">')
-    gui_plot(ctx = dreal, target = 'sf', a = [1, 1.5, 3], b = [2, 3, 4],  xlim = [-5.0, 20])
+    gui_plot(ctx = dreal, target = 'sf', a = [1, 1.5, 3], b = [2, 3, 4],  xlim = [0, 5])
     print('</H2>')
 
 
 
 def demo_manual_plot_hf():
     print('<H2 Title="demo_manual_plot_hf()">')
-    gui_plot(ctx = dreal, target = 'hf', a = [1, 1.5, 3], b = [2, 3, 4],  xlim = [-5.0, 20])
+    gui_plot(ctx = dreal, target = 'hf', a = [1, 1.5, 3], b = [2, 3, 4],  xlim = [0, 5])
     print('</H2>')
 
 
 def demo_manual_plot_chf():
     print('<H2 Title="demo_manual_plot_chf()">')
-    gui_plot(ctx = dreal, target = 'chf', a = [1, 1.5, 3], b = [2, 3, 4],  xlim = [-5.0, 20])
+    gui_plot(ctx = dreal, target = 'chf', a = [1, 1.5, 3], b = [2, 3, 4],  xlim = [0, 5])
     print('</H2>')
 
 
@@ -383,19 +383,19 @@ def demo_manual_plot_isf():
 
 def demo_manual_plot_c_x():
     print('<H2 Title="demo_manual_plot_c_x()">')
-    gui_plot(ctx = fpm, target = 'c_x', a = [0.5], b = [2.0], tlim = [-4, 4])
+    gui_plot(ctx = fpm, target = 'c_x', a = [6.0], b = [12.0], tlim = [-3, 3])
     print('</H2>')
 
 
 def demo_manual_plot_m_x():
     print('<H2 Title="demo_manual_plot_m_x()">')
-    gui_plot(ctx = fpm, target = 'm_x', a = [0.5, 1.5, 3], b = [2, 3, 4], tlim = [-2, 0.24])
+    gui_plot(ctx = fpm, target = 'm_x', a = [1, 1.5, 3], b = [2, 3, 4], tlim = [-2, 0.2])
     print('</H2>')
 
 
 def demo_manual_plot_k_x():
     print('<H2 Title="demo_manual_plot_k_x()">')
-    gui_plot(ctx = fpm, target = 'k_x', a = [0.5, 1.5, 3], b = [2, 3, 4], tlim = [-2, 0.24])
+    gui_plot(ctx = fpm, target = 'k_x', a = [1, 1.5, 3], b = [2, 3, 4], tlim = [-2, 0.2])
     print('</H2>')
 
 
@@ -404,7 +404,7 @@ def demo_manual_plot_k_x():
 def gui_plot(**kwargs):
     ctx = kwargs['ctx'] if 'ctx' in kwargs else fpm
     target = kwargs['target'] if 'target' in kwargs else 'pdf'
-    Title = kwargs['Title'] if 'Title' in kwargs else 'Gumbel distribution'
+    Title = kwargs['Title'] if 'Title' in kwargs else 'Wald distribution'
     xlim = kwargs['xlim'] if 'xlim' in kwargs else [-2.0, 8.8]
     tlim = kwargs['tlim'] if 'tlim' in kwargs else [-1, 1]
     ylim = kwargs['ylim'] if 'ylim' in kwargs else None
