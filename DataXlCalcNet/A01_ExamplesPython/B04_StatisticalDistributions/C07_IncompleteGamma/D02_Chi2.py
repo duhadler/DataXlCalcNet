@@ -14,36 +14,36 @@ def main_tests():
 def main_manual_tests():
     print('<H1 Title="Manual Tests">')
 
-#    demo_manual_math53_pdf()
-#    demo_manual_math53_cdf()
-#    demo_manual_math53_qtf()
-#
-#    demo_manual_pdf()
-#    demo_manual_cdf()
-#    demo_manual_sf()
-#    demo_manual_hf()
-#    demo_manual_chf()
-#    demo_manual_qtf()
-#    demo_manual_isf()
-#
-#    demo_manual_mode()
-#    demo_manual_median()
+    demo_manual_math53_pdf()
+    demo_manual_math53_cdf()
+    demo_manual_math53_qtf()
 
-#    demo_manual_mean()
-#    demo_manual_variance()
-#    demo_manual_stdev()
-#    demo_manual_skewness()
-#    demo_manual_kurtosis()
-#    demo_manual_kurtosis_excess()
-#
-#    demo_manual_support_lower_endpoint()
-#    demo_manual_support_upper_endpoint()
-#    demo_manual_range_lower_endpoint()
-#    demo_manual_range_upper_endpoint()
-#
-#    demo_manual_c_x()
-#    demo_manual_m_x()
-#    demo_manual_k_x()
+    demo_manual_pdf()
+    demo_manual_cdf()
+    demo_manual_sf()
+    demo_manual_hf()
+    demo_manual_chf()
+    demo_manual_qtf()
+    demo_manual_isf()
+
+    demo_manual_mode()
+    demo_manual_median()
+
+    demo_manual_mean()
+    demo_manual_variance()
+    demo_manual_stdev()
+    demo_manual_skewness()
+    demo_manual_kurtosis()
+    demo_manual_kurtosis_excess()
+
+    demo_manual_support_lower_endpoint()
+    demo_manual_support_upper_endpoint()
+    demo_manual_range_lower_endpoint()
+    demo_manual_range_upper_endpoint()
+
+    demo_manual_c_x()
+    demo_manual_m_x()
+    demo_manual_k_x()
 
     demo_manual_raw_moments()
     demo_manual_cumulants()
@@ -135,7 +135,7 @@ def demo_manual_pdf():
     print('<H2 Title="demo_manual_pdf">')
     #from xlcalcnet import *
     nu = 10; x = 0.6; gui.setdps(90)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).pdf(x)))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).pdf(x)))
     print('</H2>')
 
 
@@ -143,7 +143,7 @@ def demo_manual_cdf():
     print('<H2 Title="demo_manual_cdf">')
     #from xlcalcnet import *
     nu = 10; x = 0.6; gui.setdps(90)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).cdf(x)))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).cdf(x)))
     print('</H2>')
 
 
@@ -151,7 +151,7 @@ def demo_manual_sf():
     print('<H2 Title="demo_manual_sf">')
     #from xlcalcnet import *
     nu = 10; x = 0.6; gui.setdps(90)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).sf(x)))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).sf(x)))
     print('</H2>')
 
 
@@ -159,7 +159,7 @@ def demo_manual_hf():
     print('<H2 Title="demo_manual_hf">')
     #from xlcalcnet import *
     nu = 10; x = 0.6; gui.setdps(90)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).hf(x)))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).hf(x)))
     print('</H2>')
 
 
@@ -167,7 +167,7 @@ def demo_manual_chf():
     print('<H2 Title="demo_manual_chf">')
     #from xlcalcnet import *
     nu = 10; x = 0.6; gui.setdps(90)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).chf(x)))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).chf(x)))
     print('</H2>')
 
 
@@ -177,7 +177,7 @@ def demo_manual_qtf():
     print('<H2 Title="demo_manual_qtf">')
     #from xlcalcnet import *
     nu = 10; q = 0.9; gui.setdps(90)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).qtf(q)))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).qtf(q)))
     print('</H2>')
 
 
@@ -185,7 +185,7 @@ def demo_manual_isf():
     print('<H2 Title="demo_manual_isf">')
     #from xlcalcnet import *
     nu = 10; q = 0.9; gui.setdps(90)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).isf(q)))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).isf(q)))
     print('</H2>')
 
 
@@ -194,7 +194,7 @@ def demo_manual_mode():
     print('<H2 Title="demo_manual_mode()">')
     #from xlcalcnet import *
     nu = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).mode()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).mode()))
     print('</H2>')
 
 
@@ -202,7 +202,7 @@ def demo_manual_median():
     print('<H2 Title="demo_manual_median()">')
     #from xlcalcnet import *
     nu = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).median()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).median()))
     print('</H2>')
 
 
@@ -210,7 +210,7 @@ def demo_manual_mean():
     print('<H2 Title="demo_manual_mean()">')
     #from xlcalcnet import *
     nu = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).mean()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).mean()))
     print('</H2>')
 
 
@@ -218,7 +218,7 @@ def demo_manual_variance():
     print('<H2 Title="demo_manual_variance()">')
     #from xlcalcnet import *
     nu = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).variance()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).variance()))
     print('</H2>')
 
 
@@ -226,7 +226,7 @@ def demo_manual_stdev():
     print('<H2 Title="demo_manual_stdev()">')
     #from xlcalcnet import *
     nu = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).stdev()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).stdev()))
     print('</H2>')
 
 
@@ -234,7 +234,7 @@ def demo_manual_skewness():
     print('<H2 Title="demo_manual_skewness()">')
     #from xlcalcnet import *
     nu = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).skewness()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).skewness()))
     print('</H2>')
 
 
@@ -242,7 +242,7 @@ def demo_manual_kurtosis():
     print('<H2 Title="demo_manual_kurtosis()">')
     #from xlcalcnet import *
     nu = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).kurtosis()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).kurtosis()))
     print('</H2>')
 
 
@@ -250,7 +250,7 @@ def demo_manual_kurtosis_excess():
     print('<H2 Title="demo_manual_kurtosis_excess()">')
     #from xlcalcnet import *
     nu = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).kurtosis_excess()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).kurtosis_excess()))
     print('</H2>')
 
 
@@ -258,7 +258,7 @@ def demo_manual_support_lower_endpoint():
     print('<H2 Title="demo_manual_support_lower_endpoint()">')
     #from xlcalcnet import *
     nu = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).support_lower_endpoint()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).support_lower_endpoint()))
     print('</H2>')
 
 
@@ -266,7 +266,7 @@ def demo_manual_support_upper_endpoint():
     print('<H2 Title="demo_manual_support_upper_endpoint()">')
     #from xlcalcnet import *
     nu = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).support_upper_endpoint()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).support_upper_endpoint()))
     print('</H2>')
 
 
@@ -274,7 +274,7 @@ def demo_manual_range_lower_endpoint():
     print('<H2 Title="demo_manual_range_lower_endpoint()">')
     #from xlcalcnet import *
     nu = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).range_lower_endpoint()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).range_lower_endpoint()))
     print('</H2>')
 
 
@@ -282,7 +282,7 @@ def demo_manual_range_upper_endpoint():
     print('<H2 Title="demo_manual_range_upper_endpoint()">')
     #from xlcalcnet import *
     nu = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_boost2_real: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).range_upper_endpoint()))
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).range_upper_endpoint()))
     print('</H2>')
 
 
@@ -468,7 +468,7 @@ def demo_full_pdf():
     for nu in nulist:
         for x in xlist:
             print('<H3 Title="dist_chi2(nu).pdf(x); nu=' + str(nu) + ', x=' + str(x) + '">')
-            for ctx in gui.ctxlist_boost2_real:
+            for ctx in gui.ctxlist_dist:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).pdf(x)))
             print('</H3>')
             print()
@@ -483,7 +483,7 @@ def demo_full_cdf():
     for nu in nulist:
         for x in xlist:
             print('<H3 Title="dist_chi2(nu).cdf(x); nu=' + str(nu) + ', x=' + str(x) + '">')
-            for ctx in gui.ctxlist_boost2_real:
+            for ctx in gui.ctxlist_dist:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).cdf(x)))
             print('</H3>')
             print()
@@ -498,7 +498,7 @@ def demo_full_sf():
     for nu in nulist:
         for x in xlist:
             print('<H3 Title="dist_chi2(nu).sf(x); nu=' + str(nu) + ', x=' + str(x) + '">')
-            for ctx in gui.ctxlist_boost2_real:
+            for ctx in gui.ctxlist_dist:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).sf(x)))
             print('</H3>')
             print()
@@ -513,7 +513,7 @@ def demo_full_hf():
     for nu in nulist:
         for x in xlist:
             print('<H3 Title="dist_chi2(nu).hf(x); nu=' + str(nu) + ', x=' + str(x) + '">')
-            for ctx in gui.ctxlist_boost2_real:
+            for ctx in gui.ctxlist_dist:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).hf(x)))
             print('</H3>')
             print()
@@ -528,7 +528,7 @@ def demo_full_chf():
     for nu in nulist:
         for x in xlist:
             print('<H3 Title="dist_chi2(nu).chf(x); nu=' + str(nu) + ', x=' + str(x) + '">')
-            for ctx in gui.ctxlist_boost2_real:
+            for ctx in gui.ctxlist_dist:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).chf(x)))
             print('</H3>')
             print()
@@ -543,7 +543,7 @@ def demo_full_qtf():
     for nu in nulist:
         for q in qlist:
             print('<H3 Title="dist_chi2(nu).qtf(x); nu=' + str(nu) + ', q=' + str(q) + '">')
-            for ctx in gui.ctxlist_boost2_real:
+            for ctx in gui.ctxlist_dist:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).qtf(q)))
             print('</H3>')
             print()
@@ -558,7 +558,7 @@ def demo_full_isf():
     for nu in nulist:
         for q in qlist:
             print('<H3 Title="dist_chi2(nu).isf(x); nu=' + str(nu) + ', q=' + str(q) + '">')
-            for ctx in gui.ctxlist_boost2_real:
+            for ctx in gui.ctxlist_dist:
                 print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).isf(q)))
             print('</H3>')
             print()
@@ -571,7 +571,7 @@ def demo_full_mode():
     nulist = [3, 33]
     for nu in nulist:
         print('<H3 Title="dist_chi2(nu).mode(); nu=' + str(nu) +  '">')
-        for ctx in gui.ctxlist_boost2_real:
+        for ctx in gui.ctxlist_dist:
             print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).mode()))
         print('</H3>')
         print()
@@ -584,7 +584,7 @@ def demo_full_median():
     nulist = [3, 33]
     for nu in nulist:
         print('<H3 Title="dist_chi2(nu).median(); nu=' + str(nu) +  '">')
-        for ctx in gui.ctxlist_boost2_real:
+        for ctx in gui.ctxlist_dist:
             print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).median()))
         print('</H3>')
         print()
@@ -597,7 +597,7 @@ def demo_full_mean():
     nulist = [3, 33]
     for nu in nulist:
         print('<H3 Title="dist_chi2(nu).mean(); nu=' + str(nu) +  '">')
-        for ctx in gui.ctxlist_boost2_real:
+        for ctx in gui.ctxlist_dist:
             print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).mean()))
         print('</H3>')
         print()
@@ -610,7 +610,7 @@ def demo_full_variance():
     nulist = [3, 33]
     for nu in nulist:
         print('<H3 Title="dist_chi2(nu).variance(); nu=' + str(nu) +  '">')
-        for ctx in gui.ctxlist_boost2_real:
+        for ctx in gui.ctxlist_dist:
             print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).variance()))
         print('</H3>')
         print()
@@ -623,7 +623,7 @@ def demo_full_stdev():
     nulist = [3, 33]
     for nu in nulist:
         print('<H3 Title="dist_chi2(nu).stdev(); nu=' + str(nu) +  '">')
-        for ctx in gui.ctxlist_boost2_real:
+        for ctx in gui.ctxlist_dist:
             print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).stdev()))
         print('</H3>')
         print()
@@ -636,7 +636,7 @@ def demo_full_skewness():
     nulist = [3, 33]
     for nu in nulist:
         print('<H3 Title="dist_chi2(nu).skewness(); nu=' + str(nu) +  '">')
-        for ctx in gui.ctxlist_boost2_real:
+        for ctx in gui.ctxlist_dist:
             print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).skewness()))
         print('</H3>')
         print()
@@ -649,7 +649,7 @@ def demo_full_kurtosis():
     nulist = [3, 33]
     for nu in nulist:
         print('<H3 Title="dist_chi2(nu).kurtosis(); nu=' + str(nu) +  '">')
-        for ctx in gui.ctxlist_boost2_real:
+        for ctx in gui.ctxlist_dist:
             print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).kurtosis()))
         print('</H3>')
         print()
@@ -662,7 +662,7 @@ def demo_full_kurtosis_excess():
     nulist = [3, 33]
     for nu in nulist:
         print('<H3 Title="dist_chi2(nu).kurtosis_excess(); nu=' + str(nu) +  '">')
-        for ctx in gui.ctxlist_boost2_real:
+        for ctx in gui.ctxlist_dist:
             print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_chi2(nu).kurtosis_excess()))
         print('</H3>')
         print()

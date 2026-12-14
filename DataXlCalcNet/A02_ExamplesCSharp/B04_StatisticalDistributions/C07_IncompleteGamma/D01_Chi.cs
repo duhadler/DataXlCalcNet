@@ -22,25 +22,25 @@ public static void MainTests()
 /* No syntax highlighting if HasArbPrecNet is undefined */
     ArbPrec.SetDps(76);
 #endif
-    DemoDistChiPdf();
-    DemoDistChiCdf();
+//    DemoDistChiPdf();
+//    DemoDistChiCdf();
     DemoDistChiSurvivalFunction();
     DemoDistChiHazardFunction();
     DemoDistChiCumulativeHazardFunction();
-    DemoDistChiQuantileFunction();
-    DemoDistChiInverseSurvivalFunction();
-    DemoDistChiMode();
-    DemoDistChiMedian();
-    DemoDistChiMean();
-    DemoDistChiVariance();
-    DemoDistChiStDev();
-    DemoDistChiSkewness();
-    DemoDistChiKurtosis();
-    DemoDistChiKurtosisExcess();
-    DemoDistChiSupportLowerEndpoint();
-    DemoDistChiSupportUpperEndpoint();
-    DemoDistChiRangeLowerEndpoint();
-    DemoDistChiRangeUpperEndpoint();
+//    DemoDistChiQuantileFunction();
+//    DemoDistChiInverseSurvivalFunction();
+//    DemoDistChiMode();
+//    DemoDistChiMedian();
+//    DemoDistChiMean();
+//    DemoDistChiVariance();
+//    DemoDistChiStDev();
+//    DemoDistChiSkewness();
+//    DemoDistChiKurtosis();
+//    DemoDistChiKurtosisExcess();
+//    DemoDistChiSupportLowerEndpoint();
+//    DemoDistChiSupportUpperEndpoint();
+//    DemoDistChiRangeLowerEndpoint();
+//    DemoDistChiRangeUpperEndpoint();
 }
 
 
