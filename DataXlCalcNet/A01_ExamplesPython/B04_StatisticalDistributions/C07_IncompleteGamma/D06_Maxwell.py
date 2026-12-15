@@ -7,8 +7,8 @@ if gui.has_xlcalcnet2: from xlcalcnet import mreal
 from xlcalcnet import math53, sreal, dreal, ereal, qreal, oreal
 
 def main_tests():
-    #main_manual_tests()
-    main_manual_plots()
+    main_manual_tests()
+    #main_manual_plots()
     #main_full_tests()
 
 def main_manual_tests():
@@ -103,30 +103,30 @@ def main_full_tests():
 def demo_manual_math53_pdf():
     print('<H2 Title="demo_manual_math53_pdf()">')
     #from xlcalcnet import *
-    a = 10; x = 3.6
-    print('math53:', math53.maxwell_pdf(a, x))
-    print(' dreal:', dreal.dist_maxwell(a).pdf(x))
-    print('   fpm:', fpm.dist_maxwell(a).pdf(x))
+    b = 1.3; x = 3.6
+    print('math53:', math53.maxwell_pdf(b, x))
+    print(' dreal:', dreal.dist_maxwell(b).pdf(x))
+    print('   fpm:', fpm.dist_maxwell(b).pdf(x))
     print('</H2>')
 
 
 def demo_manual_math53_cdf():
     print('<H2 Title="demo_manual_math53_cdf()">')
     #from xlcalcnet import *
-    a = 10; x = 3.6
-    print('math53:', math53.maxwell_cdf(a, x))
-    print(' dreal:', dreal.dist_maxwell(a).cdf(x))
-    print('   fpm:', fpm.dist_maxwell(a).cdf(x))
+    b = 1.3; x = 3.6
+    print('math53:', math53.maxwell_cdf(b, x))
+    print(' dreal:', dreal.dist_maxwell(b).cdf(x))
+    print('   fpm:', fpm.dist_maxwell(b).cdf(x))
     print('</H2>')
 
 
 def demo_manual_math53_qtf():
     print('<H2 Title="demo_manual_math53_qtf()">')
     #from xlcalcnet import *
-    a = 10; q = 0.9;
-    print('math53:', math53.maxwell_qtf(a, q))
-    print(' dreal:', dreal.dist_maxwell(a).qtf(q))
-    print('   fpm:', fpm.dist_maxwell(a).qtf(q))
+    b = 1.3; q = 0.9;
+    print('math53:', math53.maxwell_qtf(b, q))
+    print(' dreal:', dreal.dist_maxwell(b).qtf(q))
+    print('   fpm:', fpm.dist_maxwell(b).qtf(q))
     print('</H2>')
 
 
@@ -134,40 +134,40 @@ def demo_manual_math53_qtf():
 def demo_manual_pdf():
     print('<H2 Title="demo_manual_pdf">')
     #from xlcalcnet import *
-    a = 10; x = 0.6; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).pdf(x)))
+    b = 1.3; x = 0.6; gui.setdps(80)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).pdf(x)))
     print('</H2>')
 
 
 def demo_manual_cdf():
     print('<H2 Title="demo_manual_cdf">')
     #from xlcalcnet import *
-    a = 10; x = 0.6; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).cdf(x)))
+    b = 1.3; x = 0.6; gui.setdps(80)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).cdf(x)))
     print('</H2>')
 
 
 def demo_manual_sf():
     print('<H2 Title="demo_manual_sf">')
     #from xlcalcnet import *
-    a = 10; x = 0.6; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).sf(x)))
+    b = 1.3; x = 0.6; gui.setdps(80)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).sf(x)))
     print('</H2>')
 
 
 def demo_manual_hf():
     print('<H2 Title="demo_manual_hf">')
     #from xlcalcnet import *
-    a = 10; x = 0.6; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).hf(x)))
+    b = 1.3; x = 0.6; gui.setdps(80)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).hf(x)))
     print('</H2>')
 
 
 def demo_manual_chf():
     print('<H2 Title="demo_manual_chf">')
     #from xlcalcnet import *
-    a = 10; x = 0.6; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).chf(x)))
+    b = 1.3; x = 0.6; gui.setdps(80)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).chf(x)))
     print('</H2>')
 
 
@@ -176,16 +176,16 @@ def demo_manual_chf():
 def demo_manual_qtf():
     print('<H2 Title="demo_manual_qtf">')
     #from xlcalcnet import *
-    a = 10; q = 0.9; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).qtf(q)))
+    b = 1.3; q = 0.9; gui.setdps(80)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).qtf(q)))
     print('</H2>')
 
 
 def demo_manual_isf():
     print('<H2 Title="demo_manual_isf">')
     #from xlcalcnet import *
-    a = 10; q = 0.9; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).isf(q)))
+    b = 1.3; q = 0.9; gui.setdps(80)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).isf(q)))
     print('</H2>')
 
 
@@ -193,96 +193,96 @@ def demo_manual_isf():
 def demo_manual_mode():
     print('<H2 Title="demo_manual_mode()">')
     #from xlcalcnet import *
-    a = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).mode()))
+    b = 1.3; gui.setdps(80)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).mode()))
     print('</H2>')
 
 
 def demo_manual_median():
     print('<H2 Title="demo_manual_median()">')
     #from xlcalcnet import *
-    a = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).median()))
+    b = 1.3; gui.setdps(80)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).median()))
     print('</H2>')
 
 
 def demo_manual_mean():
     print('<H2 Title="demo_manual_mean()">')
     #from xlcalcnet import *
-    a = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).mean()))
+    b = 1.3; gui.setdps(80)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).mean()))
     print('</H2>')
 
 
 def demo_manual_variance():
     print('<H2 Title="demo_manual_variance()">')
     #from xlcalcnet import *
-    a = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).variance()))
+    b = 1.3; gui.setdps(80)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).variance()))
     print('</H2>')
 
 
 def demo_manual_stdev():
     print('<H2 Title="demo_manual_stdev()">')
     #from xlcalcnet import *
-    a = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).stdev()))
+    b = 1.3; gui.setdps(80)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).stdev()))
     print('</H2>')
 
 
 def demo_manual_skewness():
     print('<H2 Title="demo_manual_skewness()">')
     #from xlcalcnet import *
-    a = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).skewness()))
+    b = 1.3; gui.setdps(80)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).skewness()))
     print('</H2>')
 
 
 def demo_manual_kurtosis():
     print('<H2 Title="demo_manual_kurtosis()">')
     #from xlcalcnet import *
-    a = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).kurtosis()))
+    b = 1.3; gui.setdps(80)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).kurtosis()))
     print('</H2>')
 
 
 def demo_manual_kurtosis_excess():
     print('<H2 Title="demo_manual_kurtosis_excess()">')
     #from xlcalcnet import *
-    a = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).kurtosis_excess()))
+    b = 1.3; gui.setdps(80)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).kurtosis_excess()))
     print('</H2>')
 
 
 def demo_manual_support_lower_endpoint():
     print('<H2 Title="demo_manual_support_lower_endpoint()">')
     #from xlcalcnet import *
-    a = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).support_lower_endpoint()))
+    b = 1.3; gui.setdps(80)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).support_lower_endpoint()))
     print('</H2>')
 
 
 def demo_manual_support_upper_endpoint():
     print('<H2 Title="demo_manual_support_upper_endpoint()">')
     #from xlcalcnet import *
-    a = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).support_upper_endpoint()))
+    b = 1.3; gui.setdps(80)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).support_upper_endpoint()))
     print('</H2>')
 
 
 def demo_manual_range_lower_endpoint():
     print('<H2 Title="demo_manual_range_lower_endpoint()">')
     #from xlcalcnet import *
-    a = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).range_lower_endpoint()))
+    b = 1.3; gui.setdps(80)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).range_lower_endpoint()))
     print('</H2>')
 
 
 def demo_manual_range_upper_endpoint():
     print('<H2 Title="demo_manual_range_upper_endpoint()">')
     #from xlcalcnet import *
-    a = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).range_upper_endpoint()))
+    b = 1.3; gui.setdps(80)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).range_upper_endpoint()))
     print('</H2>')
 
 
@@ -291,34 +291,34 @@ def demo_manual_range_upper_endpoint():
 def demo_manual_c_x():
     print('<H2 Title="demo_manual_c_x">')
     #from xlcalcnet import *
-    a = 10; t = 0.9; gui.setdps(40)
-    for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.cplxctx.fmt(ctx.dist_maxwell(a).c_x(t)))
+    b = 1.3; t = 0.9; gui.setdps(30)
+    for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.cplxctx.fmt(ctx.dist_maxwell(b).c_x(t)))
     print('</H2>')
 
 
 def demo_manual_m_x():
     print('<H2 Title="demo_manual_m_x">')
     #from xlcalcnet import *
-    a = 10; t = 0.9; gui.setdps(90)
-    for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).m_x(t)))
+    b = 1.3; t = 0.9; gui.setdps(80)
+    for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).m_x(t)))
     print('</H2>')
 
 
 def demo_manual_k_x():
     print('<H2 Title="demo_manual_k_x">')
     #from xlcalcnet import *
-    a = 10; t = -0.9; gui.setdps(90)
-    for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).k_x(t)))
+    b = 1.3; t = 0.9; gui.setdps(80)
+    for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).k_x(t)))
     print('</H2>')
 
 
 def demo_manual_raw_moments():
     print('<H2 Title="demo_manual_raw_moments()">')
     #from xlcalcnet import *
-    a = 10; k=4; gui.setdps(90)
+    b = 1.3; k=4; gui.setdps(80)
     for i in range(1, k+1):
         for ctx in gui.ctxlist_pm:
-            mu = ctx.dist_maxwell(a).moments(i)
+            mu = ctx.dist_maxwell(b).moments(i)
             print(ctx.fmtname + ', mu['+ str(i) + ']:', mu[i])
         print()
     print('</H2>')
@@ -327,10 +327,10 @@ def demo_manual_raw_moments():
 def demo_manual_cumulants():
     print('<H2 Title="demo_manual_cumulants()">')
     #from xlcalcnet import *
-    a = 10; k=4; gui.setdps(90)
+    b = 1.3; k=4; gui.setdps(80)
     for i in range(1, k+1):
         for ctx in gui.ctxlist_pm:
-            kappa = ctx.dist_maxwell(a).cumulants(k)
+            kappa = ctx.dist_maxwell(b).cumulants(k)
             print(ctx.fmtname + ', kappa['+ str(i) + ']:', kappa[i])
         print()
     print('</H2>')
@@ -347,21 +347,21 @@ def demo_manual_cumulants():
 def demo_manual_plot_pdf():
     print('<H2 Title="demo_manual_plot_pdf()">')
     #from xlcalcnet import *
-    gui_plot(ctx = dreal, target = 'pdf', a = [1, 2, 3], xlim = [0.0, 10])
+    gui_plot(ctx = dreal, target = 'pdf', b = [1, 2, 3], xlim = [0.0, 10])
     print('</H2>')
 
 
 def demo_manual_plot_cdf():
     print('<H2 Title="demo_manual_plot_cdf()">')
     #from xlcalcnet import *
-    gui_plot(ctx = dreal, target = 'cdf', a = [1, 2, 3], xlim = [0.0, 10])
+    gui_plot(ctx = dreal, target = 'cdf', b = [1, 2, 3], xlim = [0.0, 10])
     print('</H2>')
 
 
 def demo_manual_plot_sf():
     print('<H2 Title="demo_manual_plot_sf()">')
     #from xlcalcnet import *
-    gui_plot(ctx = dreal, target = 'sf', a = [1, 2, 3], xlim = [0.0, 10])
+    gui_plot(ctx = dreal, target = 'sf', b = [1, 2, 3], xlim = [0.0, 10])
     print('</H2>')
 
 
@@ -369,14 +369,14 @@ def demo_manual_plot_sf():
 def demo_manual_plot_hf():
     print('<H2 Title="demo_manual_plot_hf()">')
     #from xlcalcnet import *
-    gui_plot(ctx = dreal, target = 'hf', a = [1, 2, 3], xlim = [0.0, 10])
+    gui_plot(ctx = dreal, target = 'hf', b = [1, 2, 3], xlim = [0.0, 10])
     print('</H2>')
 
 
 def demo_manual_plot_chf():
     print('<H2 Title="demo_manual_plot_chf()">')
     #from xlcalcnet import *
-    gui_plot(ctx = dreal, target = 'chf', a = [1, 2, 3], xlim = [0.0, 10])
+    gui_plot(ctx = dreal, target = 'chf', b = [1, 2, 3], xlim = [0.0, 10])
     print('</H2>')
 
 
@@ -384,35 +384,35 @@ def demo_manual_plot_chf():
 def demo_manual_plot_qtf():
     print('<H2 Title="demo_manual_plot_qtf()">')
     #from xlcalcnet import *
-    gui_plot(ctx = dreal, target = 'qtf', a = [1, 2, 3], xlim = [0.0, 1])
+    gui_plot(ctx = dreal, target = 'qtf', b = [1, 2, 3], xlim = [0.0, 1])
     print('</H2>')
 
 
 def demo_manual_plot_isf():
     print('<H2 Title="demo_manual_plot_isf()">')
     #from xlcalcnet import *
-    gui_plot(ctx = dreal, target = 'isf', a = [1, 2, 3], xlim = [0.0, 1])
+    gui_plot(ctx = dreal, target = 'isf', b = [1, 2, 3], xlim = [0.0, 1])
     print('</H2>')
 
 
 def demo_manual_plot_c_x():
     print('<H2 Title="demo_manual_plot_c_x()">')
     #from xlcalcnet import *
-    gui_plot(ctx = fpm, target = 'c_x', a = [3], tlim = [-2, 2])
+    gui_plot(ctx = fpm, target = 'c_x', b = [3], tlim = [-2, 2])
     print('</H2>')
 
 
 def demo_manual_plot_m_x():
     print('<H2 Title="demo_manual_plot_m_x()">')
     #from xlcalcnet import *
-    gui_plot(ctx = fpm, target = 'm_x', a = [3, 5, 7], tlim = [-0.5, 0.1])
+    gui_plot(ctx = fpm, target = 'm_x', b = [3, 5, 7], tlim = [-0.5, 0.1])
     print('</H2>')
 
 
 def demo_manual_plot_k_x():
     print('<H2 Title="demo_manual_plot_k_x()">')
     #from xlcalcnet import *
-    gui_plot(ctx = fpm, target = 'k_x', a = [3, 5, 7], tlim = [-0.5, 0.1])
+    gui_plot(ctx = fpm, target = 'k_x', b = [3, 5, 7], tlim = [-0.5, 0.1])
     print('</H2>')
 
 
@@ -425,7 +425,7 @@ def gui_plot(**kwargs):
     xlim = kwargs['xlim'] if 'xlim' in kwargs else [-5, 5]
     tlim = kwargs['tlim'] if 'tlim' in kwargs else [-10, 0.5]
     ylim = kwargs['ylim'] if 'ylim' in kwargs else None
-    a = kwargs['a'] if 'a' in kwargs else [3, 7, 5]
+    b = kwargs['b'] if 'b' in kwargs else [3, 7, 5]
     funcname = 'dist_maxwell'
     FileName = ctx.name + '_' + funcname + '_' + target
     OutputMode = kwargs['OutputMode'] if 'OutputMode' in kwargs else 'pdf'
@@ -437,17 +437,17 @@ def gui_plot(**kwargs):
         DistPlot = D07_DistPlotContinuous.DistPlotContinuous
         dlist = []
         ltext = []
-        for j in range(len(a)):
-            dlist.append(ctx.dist_maxwell(a[j]))
-            ltext.append('a=' + str(a[j]) )
+        for j in range(len(b)):
+            dlist.append(ctx.dist_maxwell(b[j]))
+            ltext.append('b=' + str(b[j]) )
         DistPlot(Title=Title, dlist=dlist, xlim=xlim,  ylim=ylim, tlim=tlim,
             target=target, ltext=ltext, FileName=FileName, OutputMode=OutputMode)
     else:
         from A01_ExamplesPython.B18_FunctionsAndCurvesPlots.C01_Intro_Parametric2D \
             import D09_FuncPlot2d;
         DistPlot = D09_FuncPlot2d.FuncPlot2d
-        Title += ', characteristic function \n ' + ctx.name + '.' + funcname + '(a = ' + str(a[0]) + ')'
-        DistPlot(ctx = ctx, f = ctx.dist_maxwell(a[0]).c_x , Title = Title, xlim = tlim,  ylim = ylim,
+        Title += ', characteristic function \n ' + ctx.name + '.' + funcname + '(b = ' + str(b[0]) + ')'
+        DistPlot(ctx = ctx, f = ctx.dist_maxwell(b[0]).c_x , Title = Title, xlim = tlim,  ylim = ylim,
             target = target, ShiftZero=0.0001, IsCharfunc=True, FileName=FileName, OutputMode=OutputMode)
 
 
@@ -457,14 +457,14 @@ def gui_plot(**kwargs):
 ''' Start of full demos with parameter lists '''
 def demo_full_pdf():
     print('<H2 Title="demo_full_pdf">')
-    gui.setdps(90)
+    gui.setdps(80)
     alist = [3, 33]
     xlist = [2.0, 10.0, 20.0]
-    for a in alist:
+    for b in alist:
         for x in xlist:
-            print('<H3 Title="dist_maxwell(a).pdf(x); a=' + str(a) + ', x=' + str(x) + '">')
+            print('<H3 Title="dist_maxwell(b).pdf(x); b=' + str(b) + ', x=' + str(x) + '">')
             for ctx in gui.ctxlist_dist:
-                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).pdf(x)))
+                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).pdf(x)))
             print('</H3>')
             print()
     print('</H2>')
@@ -472,14 +472,14 @@ def demo_full_pdf():
 
 def demo_full_cdf():
     print('<H2 Title="demo_full_cdf">')
-    gui.setdps(90)
+    gui.setdps(80)
     alist = [3, 33]
     xlist = [2.0, 10.0, 20.0]
-    for a in alist:
+    for b in alist:
         for x in xlist:
-            print('<H3 Title="dist_maxwell(a).cdf(x); a=' + str(a) + ', x=' + str(x) + '">')
+            print('<H3 Title="dist_maxwell(b).cdf(x); b=' + str(b) + ', x=' + str(x) + '">')
             for ctx in gui.ctxlist_dist:
-                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).cdf(x)))
+                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).cdf(x)))
             print('</H3>')
             print()
     print('</H2>')
@@ -487,14 +487,14 @@ def demo_full_cdf():
 
 def demo_full_sf():
     print('<H2 Title="demo_full_sf">')
-    gui.setdps(90)
+    gui.setdps(80)
     alist = [3, 33]
     xlist = [2.0, 10.0, 20.0]
-    for a in alist:
+    for b in alist:
         for x in xlist:
-            print('<H3 Title="dist_maxwell(a).sf(x); a=' + str(a) + ', x=' + str(x) + '">')
+            print('<H3 Title="dist_maxwell(b).sf(x); b=' + str(b) + ', x=' + str(x) + '">')
             for ctx in gui.ctxlist_dist:
-                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).sf(x)))
+                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).sf(x)))
             print('</H3>')
             print()
     print('</H2>')
@@ -502,14 +502,14 @@ def demo_full_sf():
 
 def demo_full_hf():
     print('<H2 Title="demo_full_hf">')
-    gui.setdps(90)
+    gui.setdps(80)
     alist = [3, 33]
     xlist = [2.0, 10.0, 20.0]
-    for a in alist:
+    for b in alist:
         for x in xlist:
-            print('<H3 Title="dist_maxwell(a).hf(x); a=' + str(a) + ', x=' + str(x) + '">')
+            print('<H3 Title="dist_maxwell(b).hf(x); b=' + str(b) + ', x=' + str(x) + '">')
             for ctx in gui.ctxlist_dist:
-                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).hf(x)))
+                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).hf(x)))
             print('</H3>')
             print()
     print('</H2>')
@@ -517,14 +517,14 @@ def demo_full_hf():
 
 def demo_full_chf():
     print('<H2 Title="demo_full_chf">')
-    gui.setdps(90)
+    gui.setdps(80)
     alist = [3, 33]
     xlist = [2.0, 10.0, 20.0]
-    for a in alist:
+    for b in alist:
         for x in xlist:
-            print('<H3 Title="dist_maxwell(a).chf(x); a=' + str(a) + ', x=' + str(x) + '">')
+            print('<H3 Title="dist_maxwell(b).chf(x); b=' + str(b) + ', x=' + str(x) + '">')
             for ctx in gui.ctxlist_dist:
-                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).chf(x)))
+                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).chf(x)))
             print('</H3>')
             print()
     print('</H2>')
@@ -532,14 +532,14 @@ def demo_full_chf():
 
 def demo_full_qtf():
     print('<H2 Title="demo_full_qtf">')
-    gui.setdps(90)
+    gui.setdps(80)
     alist = [3, 33]
     qlist = [0.001, 0.5, 0.999]
-    for a in alist:
+    for b in alist:
         for q in qlist:
-            print('<H3 Title="dist_maxwell(a).qtf(x); a=' + str(a) + ', q=' + str(q) + '">')
+            print('<H3 Title="dist_maxwell(b).qtf(x); b=' + str(b) + ', q=' + str(q) + '">')
             for ctx in gui.ctxlist_dist:
-                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).qtf(q)))
+                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).qtf(q)))
             print('</H3>')
             print()
     print('</H2>')
@@ -547,14 +547,14 @@ def demo_full_qtf():
 
 def demo_full_isf():
     print('<H2 Title="demo_full_isf">')
-    gui.setdps(90)
+    gui.setdps(80)
     alist = [3, 33]
     qlist = [0.001, 0.5, 0.999]
-    for a in alist:
+    for b in alist:
         for q in qlist:
-            print('<H3 Title="dist_maxwell(a).isf(x); a=' + str(a) + ', q=' + str(q) + '">')
+            print('<H3 Title="dist_maxwell(b).isf(x); b=' + str(b) + ', q=' + str(q) + '">')
             for ctx in gui.ctxlist_dist:
-                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).isf(q)))
+                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).isf(q)))
             print('</H3>')
             print()
     print('</H2>')
@@ -562,12 +562,12 @@ def demo_full_isf():
 
 def demo_full_mode():
     print('<H2 Title="demo_full_mode">')
-    gui.setdps(90)
+    gui.setdps(80)
     alist = [3, 33]
-    for a in alist:
-        print('<H3 Title="dist_maxwell(a).mode(); a=' + str(a) +  '">')
+    for b in alist:
+        print('<H3 Title="dist_maxwell(b).mode(); b=' + str(b) +  '">')
         for ctx in gui.ctxlist_dist:
-            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).mode()))
+            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).mode()))
         print('</H3>')
         print()
     print('</H2>')
@@ -575,12 +575,12 @@ def demo_full_mode():
 
 def demo_full_median():
     print('<H2 Title="demo_full_median">')
-    gui.setdps(90)
+    gui.setdps(80)
     alist = [3, 33]
-    for a in alist:
-        print('<H3 Title="dist_maxwell(a).median(); a=' + str(a) +  '">')
+    for b in alist:
+        print('<H3 Title="dist_maxwell(b).median(); b=' + str(b) +  '">')
         for ctx in gui.ctxlist_dist:
-            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).median()))
+            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).median()))
         print('</H3>')
         print()
     print('</H2>')
@@ -588,12 +588,12 @@ def demo_full_median():
 
 def demo_full_mean():
     print('<H2 Title="demo_full_mean">')
-    gui.setdps(90)
+    gui.setdps(80)
     alist = [3, 33]
-    for a in alist:
-        print('<H3 Title="dist_maxwell(a).mean(); a=' + str(a) +  '">')
+    for b in alist:
+        print('<H3 Title="dist_maxwell(b).mean(); b=' + str(b) +  '">')
         for ctx in gui.ctxlist_dist:
-            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).mean()))
+            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).mean()))
         print('</H3>')
         print()
     print('</H2>')
@@ -601,12 +601,12 @@ def demo_full_mean():
 
 def demo_full_variance():
     print('<H2 Title="demo_full_variance">')
-    gui.setdps(90)
+    gui.setdps(80)
     alist = [3, 33]
-    for a in alist:
-        print('<H3 Title="dist_maxwell(a).variance(); a=' + str(a) +  '">')
+    for b in alist:
+        print('<H3 Title="dist_maxwell(b).variance(); b=' + str(b) +  '">')
         for ctx in gui.ctxlist_dist:
-            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).variance()))
+            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).variance()))
         print('</H3>')
         print()
     print('</H2>')
@@ -614,12 +614,12 @@ def demo_full_variance():
 
 def demo_full_stdev():
     print('<H2 Title="demo_full_stdev">')
-    gui.setdps(90)
+    gui.setdps(80)
     alist = [3, 33]
-    for a in alist:
-        print('<H3 Title="dist_maxwell(a).stdev(); a=' + str(a) +  '">')
+    for b in alist:
+        print('<H3 Title="dist_maxwell(b).stdev(); b=' + str(b) +  '">')
         for ctx in gui.ctxlist_dist:
-            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).stdev()))
+            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).stdev()))
         print('</H3>')
         print()
     print('</H2>')
@@ -627,12 +627,12 @@ def demo_full_stdev():
 
 def demo_full_skewness():
     print('<H2 Title="demo_full_skewness">')
-    gui.setdps(90)
+    gui.setdps(80)
     alist = [3, 33]
-    for a in alist:
-        print('<H3 Title="dist_maxwell(a).skewness(); a=' + str(a) +  '">')
+    for b in alist:
+        print('<H3 Title="dist_maxwell(b).skewness(); b=' + str(b) +  '">')
         for ctx in gui.ctxlist_dist:
-            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).skewness()))
+            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).skewness()))
         print('</H3>')
         print()
     print('</H2>')
@@ -640,12 +640,12 @@ def demo_full_skewness():
 
 def demo_full_kurtosis():
     print('<H2 Title="demo_full_kurtosis">')
-    gui.setdps(90)
+    gui.setdps(80)
     alist = [3, 33]
-    for a in alist:
-        print('<H3 Title="dist_maxwell(a).kurtosis(); a=' + str(a) +  '">')
+    for b in alist:
+        print('<H3 Title="dist_maxwell(b).kurtosis(); b=' + str(b) +  '">')
         for ctx in gui.ctxlist_dist:
-            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).kurtosis()))
+            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).kurtosis()))
         print('</H3>')
         print()
     print('</H2>')
@@ -653,12 +653,12 @@ def demo_full_kurtosis():
 
 def demo_full_kurtosis_excess():
     print('<H2 Title="demo_full_kurtosis_excess">')
-    gui.setdps(90)
+    gui.setdps(80)
     alist = [3, 33]
-    for a in alist:
-        print('<H3 Title="dist_maxwell(a).kurtosis_excess(); a=' + str(a) +  '">')
+    for b in alist:
+        print('<H3 Title="dist_maxwell(b).kurtosis_excess(); b=' + str(b) +  '">')
         for ctx in gui.ctxlist_dist:
-            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).kurtosis_excess()))
+            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).kurtosis_excess()))
         print('</H3>')
         print()
     print('</H2>')
@@ -670,11 +670,11 @@ def demo_full_c_x():
     gui.setdps(40)
     alist = [3, 33]
     tlist = [0.001, 0.5, 0.999]
-    for a in alist:
+    for b in alist:
         for t in tlist:
-            print('<H3 Title="dist_maxwell(a).c_x(t); a=' + str(a) + ', t=' + str(t) + '">')
+            print('<H3 Title="dist_maxwell(b).c_x(t); b=' + str(b) + ', t=' + str(t) + '">')
             for ctx in gui.ctxlist_pm:
-                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).c_x(t)))
+                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).c_x(t)))
             print('</H3>')
             print()
     print('</H2>')
@@ -682,14 +682,14 @@ def demo_full_c_x():
 
 def demo_full_m_x():
     print('<H2 Title="demo_full_m_x">')
-    gui.setdps(90)
+    gui.setdps(80)
     alist = [3, 33]
     tlist = [-10, -2.5, 0.1]
-    for a in alist:
+    for b in alist:
         for t in tlist:
-            print('<H3 Title="dist_maxwell(a).m_x(t); a=' + str(a) + ', t=' + str(t) + '">')
+            print('<H3 Title="dist_maxwell(b).m_x(t); b=' + str(b) + ', t=' + str(t) + '">')
             for ctx in gui.ctxlist_pm:
-                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).m_x(t)))
+                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).m_x(t)))
             print('</H3>')
             print()
     print('</H2>')
@@ -697,14 +697,14 @@ def demo_full_m_x():
 
 def demo_full_k_x():
     print('<H2 Title="demo_full_k_x">')
-    gui.setdps(90)
+    gui.setdps(80)
     alist = [3, 33]
     tlist = [-10, -2.5, 0.1]
-    for a in alist:
+    for b in alist:
         for t in tlist:
-            print('<H3 Title="dist_maxwell(a).k_x(t); a=' + str(a) + ', t=' + str(t) + '">')
+            print('<H3 Title="dist_maxwell(b).k_x(t); b=' + str(b) + ', t=' + str(t) + '">')
             for ctx in gui.ctxlist_pm:
-                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(a).k_x(t)))
+                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_maxwell(b).k_x(t)))
             print('</H3>')
             print()
     print('</H2>')
@@ -712,15 +712,15 @@ def demo_full_k_x():
 
 def demo_full_raw_moments():
     print('<H2 Title="demo_full_raw_moments()">')
-    gui.setdps(90)
+    gui.setdps(80)
     k = 4
     alist = [3, 33]
-    for a in alist:
-        print('<H3 Title="ctx.dist_maxwell(a).moments(i); a=' + str(a) +  '; i=1,..,' + str(k) + '">')
+    for b in alist:
+        print('<H3 Title="ctx.dist_maxwell(b).moments(i); b=' + str(b) +  '; i=1,..,' + str(k) + '">')
         for i in range(1, k+1):
             #for ctx in gui.ctxlist_pm:
             for ctx in [mpm]:
-                mu = ctx.dist_maxwell(a).moments(i)
+                mu = ctx.dist_maxwell(b).moments(i)
                 print(ctx.fmtname + ', mu['+ str(i) + ']:', ctx.fmt(mu[i]))
             print()
         print('</H3>')
@@ -730,15 +730,15 @@ def demo_full_raw_moments():
 
 def demo_full_cumulants():
     print('<H2 Title="demo_full_cumulants()">')
-    gui.setdps(90)
+    gui.setdps(80)
     k = 4
     alist = [3, 33]
-    for a in alist:
-        print('<H3 Title="ctx.dist_maxwell(a).cumulants(i); a=' + str(a) +  '; i=1,..,' + str(k) + '">')
+    for b in alist:
+        print('<H3 Title="ctx.dist_maxwell(b).cumulants(i); b=' + str(b) +  '; i=1,..,' + str(k) + '">')
         for i in range(1, k+1):
             #for ctx in gui.ctxlist_pm:
             for ctx in [mpm]:
-                kappa = ctx.dist_maxwell(a).cumulants(i)
+                kappa = ctx.dist_maxwell(b).cumulants(i)
                 print(ctx.fmtname + ', mu['+ str(i) + ']:', ctx.fmt(kappa[i]))
             print()
         print('</H3>')

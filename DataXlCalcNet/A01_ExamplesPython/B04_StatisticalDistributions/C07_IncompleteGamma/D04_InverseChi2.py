@@ -7,8 +7,8 @@ if gui.has_xlcalcnet2: from xlcalcnet import mreal
 from xlcalcnet import math53, sreal, dreal, ereal, qreal, oreal
 
 def main_tests():
-    #main_manual_tests()
-    main_plot_tests() # start the Output monitor before running this! 
+    main_manual_tests()
+    #main_plot_tests() # start the Output monitor before running this! 
     #main_full_tests()
 
 def main_manual_tests():
@@ -101,7 +101,7 @@ def main_full_tests():
 def demo_manual_math53_pdf():
     print('<H2 Title="demo_manual_math53_pdf()">')
     #from xlcalcnet import *
-    a = 10.3; b = 2.7; x = 0.6
+    a = 1.3; b = 2.7; x = 4.6
     print('math53:', math53.inverse_chi2_pdf(a, b, x))
     print(' dreal:', dreal.dist_inverse_chi2(a, b).pdf(x))
     print('   fpm:', fpm.dist_inverse_chi2(a, b).pdf(x))
@@ -111,7 +111,7 @@ def demo_manual_math53_pdf():
 def demo_manual_math53_cdf():
     print('<H2 Title="demo_manual_math53_cdf()">')
     #from xlcalcnet import *
-    a = 10.3; b = 2.7; x = 0.6;
+    a = 1.3; b = 2.7; x = 4.6;
     print('math53:', math53.inverse_chi2_cdf(a, b, x))
     print(' dreal:', dreal.dist_inverse_chi2(a, b).cdf(x))
     print('   fpm:', fpm.dist_inverse_chi2(a, b).cdf(x))
@@ -121,7 +121,7 @@ def demo_manual_math53_cdf():
 def demo_manual_math53_qtf():
     print('<H2 Title="demo_manual_math53_qtf()">')
     #from xlcalcnet import *
-    a = 10.3; b = 2.7; q = 0.9;
+    a = 1.3; b = 2.7; q = 0.9;
     print('math53:', math53.inverse_chi2_qtf(a, b, q))
     print(' dreal:', dreal.dist_inverse_chi2(a, b).qtf(q))
     print('   fpm:', fpm.dist_inverse_chi2(a, b).qtf(q))
@@ -132,7 +132,7 @@ def demo_manual_math53_qtf():
 def demo_manual_pdf():
     print('<H2 Title="demo_manual_pdf">')
     #from xlcalcnet import *
-    a = 10.3; b = 2.7; x = 0.6; gui.setdps(80)
+    a = 1.3; b = 2.7; x = 4.6; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_inverse_chi2(a, b).pdf(x)))
     print('</H2>')
 
@@ -140,7 +140,7 @@ def demo_manual_pdf():
 def demo_manual_cdf():
     print('<H2 Title="demo_manual_cdf">')
     #from xlcalcnet import *
-    a = 10.3; b = 2.7; x = 0.6; gui.setdps(80)
+    a = 1.3; b = 2.7; x = 4.6; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_inverse_chi2(a, b).cdf(x)))
     print('</H2>')
 
@@ -148,7 +148,7 @@ def demo_manual_cdf():
 def demo_manual_sf():
     print('<H2 Title="demo_manual_sf">')
     #from xlcalcnet import *
-    a = 10.3; b = 2.7; x = 0.6; gui.setdps(80)
+    a = 1.3; b = 2.7; x = 4.6; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_inverse_chi2(a, b).sf(x)))
     print('</H2>')
 
@@ -156,7 +156,7 @@ def demo_manual_sf():
 def demo_manual_hf():
     print('<H2 Title="demo_manual_hf">')
     #from xlcalcnet import *
-    a = 10.3; b = 2.7; x = 0.6; gui.setdps(80)
+    a = 1.3; b = 2.7; x = 4.6; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_inverse_chi2(a, b).hf(x)))
     print('</H2>')
 
@@ -164,7 +164,7 @@ def demo_manual_hf():
 def demo_manual_chf():
     print('<H2 Title="demo_manual_chf">')
     #from xlcalcnet import *
-    a = 10.3; b = 2.7; x = 0.6; gui.setdps(80)
+    a = 1.3; b = 2.7; x = 4.6; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_inverse_chi2(a, b).chf(x)))
     print('</H2>')
 
@@ -172,7 +172,7 @@ def demo_manual_chf():
 def demo_manual_qtf():
     print('<H2 Title="demo_manual_qtf">')
     #from xlcalcnet import *
-    a = 10.3; b = 2.7; q = 0.9; gui.setdps(80)
+    a = 1.3; b = 2.7; q = 0.9; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_inverse_chi2(a, b).qtf(q)))
     print('</H2>')
 
@@ -180,7 +180,7 @@ def demo_manual_qtf():
 def demo_manual_isf():
     print('<H2 Title="demo_manual_isf">')
     #from xlcalcnet import *
-    a = 10.3; b = 2.7; q = 0.9; gui.setdps(80)
+    a = 1.3; b = 2.7; q = 0.9; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_inverse_chi2(a, b).isf(q)))
     print('</H2>')
 
@@ -189,7 +189,7 @@ def demo_manual_isf():
 def demo_manual_mode():
     print('<H2 Title="demo_manual_mode()">')
     #from xlcalcnet import *
-    a = 10.3; b = 2.7; gui.setdps(80)
+    a = 1.3; b = 2.7; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_inverse_chi2(a, b).mode()))
     print('</H2>')
 
@@ -197,7 +197,7 @@ def demo_manual_mode():
 def demo_manual_median():
     print('<H2 Title="demo_manual_median()">')
     #from xlcalcnet import *
-    a = 10.3; b = 2.7; gui.setdps(80)
+    a = 1.3; b = 2.7; gui.setdps(80)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_inverse_chi2(a, b).median()))
     print('</H2>')
 
@@ -287,7 +287,7 @@ def demo_manual_range_upper_endpoint():
 def demo_manual_c_x():
     print('<H2 Title="demo_manual_c_x">')
     #from xlcalcnet import *
-    a = 10.3; b = 2.7; t = 0.9; gui.setdps(35)
+    a = 10.3; b = 2.7; t = 0.9; gui.setdps(30)
     for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.cplxctx.fmt(ctx.dist_inverse_chi2(a, b).c_x(t)))
     print('</H2>')
 

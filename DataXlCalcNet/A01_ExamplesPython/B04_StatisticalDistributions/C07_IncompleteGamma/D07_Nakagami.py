@@ -7,8 +7,8 @@ if gui.has_xlcalcnet2: from xlcalcnet import mreal
 from xlcalcnet import math53, sreal, dreal, ereal, qreal, oreal
 
 def main_tests():
-    #main_manual_tests()
-    main_plot_tests() # start the Output monitor before running this! 
+    main_manual_tests()
+    #main_plot_tests() # start the Output monitor before running this! 
     #main_full_tests()
 
 def main_manual_tests():
@@ -287,7 +287,7 @@ def demo_manual_range_upper_endpoint():
 def demo_manual_c_x():
     print('<H2 Title="demo_manual_c_x">')
     #from xlcalcnet import *
-    m = 1; w = 2; t = 0.9; gui.setdps(35)
+    m = 1; w = 2; t = 0.9; gui.setdps(30)
     for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.cplxctx.fmt(ctx.dist_nakagami(m, w).c_x(t)))
     print('</H2>')
 

@@ -7,8 +7,8 @@ if gui.has_xlcalcnet2: from xlcalcnet import mreal
 from xlcalcnet import math53, sreal, dreal, ereal, qreal, oreal
 
 def main_tests():
-    #main_manual_tests()
-    main_plot_tests() # start the Output monitor before running this! 
+    main_manual_tests()
+    #main_plot_tests() # start the Output monitor before running this! 
     #main_full_tests()
 
 def main_manual_tests():

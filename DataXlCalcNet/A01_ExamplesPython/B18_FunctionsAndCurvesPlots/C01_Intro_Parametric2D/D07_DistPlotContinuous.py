@@ -91,7 +91,7 @@ def DistPlotContinuous(**kwargs):
 #        ax.plot(x, flist[j], marker='o')
         ax.plot(x, flist[j], marker=marker, markersize=markersize)
     varxt = 'x'
-    if (target=='m_x') or (target=='m_x'): varxt = 't'
+    if (target=='m_x') or (target=='k_x'): varxt = 't'
     ax.set(xlabel=varxt, ylabel=target + '(' + varxt + ')', title=Title + ': ' + title2)
     plt.legend(ltext)
     if ylim:
