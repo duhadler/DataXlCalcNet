@@ -23,10 +23,12 @@ def DistPlotDiscrete(**kwargs):
     Title = kwargs['Title'] if 'Title' in kwargs else 'DistPlotDiscrete'
     PlotStyle = kwargs['PlotStyle'] if 'PlotStyle' in kwargs else 'default'
     OutputMode = kwargs['OutputMode'] if 'OutputMode' in kwargs else 'svg'
-    FigSizeX = float(kwargs['FigSizeX']) if 'FigSizeX' in kwargs else 4.5
+    FigSizeX = float(kwargs['FigSizeX']) if 'FigSizeX' in kwargs else 6
     FigSizeY = float(kwargs['FigSizeY']) if 'FigSizeY' in kwargs else 4
     Resolution = int(kwargs['Resolution']) if 'Resolution' in kwargs else 300
 # End of standard key word arguments
+    FileName = kwargs['FileName'] if 'FileName' in kwargs else 'Temp'
+
     dlist = kwargs['dlist'] if 'dlist' in kwargs else None
     xlim = kwargs['xlim'] if 'xlim' in kwargs else None
     ylim = kwargs['ylim'] if 'ylim' in kwargs else None
@@ -120,6 +122,21 @@ def DistPlotDiscrete(**kwargs):
     fig.tight_layout()
 
 
+## Start of output choices
+#    if (OutputMode == 'plt'):
+#        plt.show()
+#    elif (OutputMode == 'gui'):
+#        gui.plot(fig, __file__, Title)
+#    else:
+#        FName = 'Temp'
+#        if OutputDir != 'Temp': FName = (Path(__file__).stem)
+#        LocalDir = gui.get_local_appdata_xlcalcnet()
+#        FullPath = os.sep.join([LocalDir, OutputDir, FName + '.' + OutputMode])
+#        plt.savefig(FullPath,  bbox_inches='tight')
+#        if OutputDir != 'Temp': print('Graphics written to: ', FullPath)
+#    plt.close('all')
+
+
 # Start of output choices
     if (OutputMode == 'plt'):
         plt.show()
@@ -127,12 +144,16 @@ def DistPlotDiscrete(**kwargs):
         gui.plot(fig, __file__, Title)
     else:
         FName = 'Temp'
-        if OutputDir != 'Temp': FName = (Path(__file__).stem)
+        if OutputDir != 'Temp': 
+            if FileName == 'Temp': FName = (Path(__file__).stem)              
+            else: FName = FileName
         LocalDir = gui.get_local_appdata_xlcalcnet()
         FullPath = os.sep.join([LocalDir, OutputDir, FName + '.' + OutputMode])
         plt.savefig(FullPath,  bbox_inches='tight')
         if OutputDir != 'Temp': print('Graphics written to: ', FullPath)
     plt.close('all')
+
+
 
 
 def DistPlotPoisson(target, mu, **kwargs):
@@ -147,7 +168,7 @@ def DistPlotPoisson(target, mu, **kwargs):
         ltext.append('mu=' + str(mu[j]))
     DistPlotDiscrete(dlist=dlist, xlim = xlim,  ylim = ylim, 
         target = target, ltext = ltext, lattice=True, marker='o', 
-        markersize=3, vertical_lines=True, **kwargs)
+        markersize=2, vertical_lines=True, **kwargs)
 
 
 try:
@@ -155,7 +176,7 @@ try:
         start0 = time.time()
         target = 'pmf' # 'pmf', 'cdf', 'sf', 'hf', 'chf', 'qtf', 'isf'
         mu = [1, 4, 10]
-        DistPlotPoisson(target, mu, Title = 'Poisson distribution', OutputMode = 'gui')
+        DistPlotPoisson(target, mu, Title = 'Poisson distribution', OutputMode = 'svg')
         end0 = time.time()
         print('Elapsed time:', format(end0 - start0, '.4g'), 'seconds' )
 

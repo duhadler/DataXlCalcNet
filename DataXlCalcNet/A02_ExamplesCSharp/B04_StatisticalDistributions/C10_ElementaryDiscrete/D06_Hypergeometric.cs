@@ -46,38 +46,38 @@ public static void MainTests()
 
 #region Demo DistHypergeometric
 
- // r=defective/failures/success, n=trials/draws, N=total population.
+ // n=defective/failures/success, K=trials/draws, N=total population.
 
 #region Pmf
 public static void DemoDistHypergeometricPmf()
 {
     Console.WriteLine("Demo Hypergeometric Distribution: Pmf");
-    foreach (ulong r in new[] { 50, 100, 250 }) {
     foreach (ulong n in new[] { 50, 100, 250 }) {
+    foreach (ulong K in new[] { 70, 100, 250 }) {
     foreach (ulong N in new[] { 500 }) {
-    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(r, n, N); r={0}, n={1}, N={2}" 
-        + "\"" + ">", r, n, N);
+    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(n, K, N); n={0}, K={1}, N={2}" 
+        + "\"" + ">", n, K, N);
 
     foreach (var k in new[] { 20, 40, 60 }) {
-    Console.WriteLine("<H2 Title=" + "\"" + "dist_hypergeometric(r, n, N).pmf(k); " 
-        + "r={0}, n={1}, k={2}" + "\"" + ">", r, n, k);
+    Console.WriteLine("<H2 Title=" + "\"" + "dist_hypergeometric(n, K, N).pmf(k); " 
+        + "n={0}, K={1}, k={2}" + "\"" + ">", n, K, k);
 
-    Double Res00 = math53.hypergeometric_pmf(r, n, N, k);
+    Double Res00 = math53.hypergeometric_pmf(n, K, N, k);
     Console.WriteLine("math53: {0}", Res00);
 
-    Single Res01 = sreal.dist_hypergeometric(r, n, N).pmf(k);
+    Single Res01 = sreal.dist_hypergeometric(n, K, N).pmf(k);
     Console.WriteLine(" sreal: {0}", Res01);
-    Double Res02 = dreal.dist_hypergeometric(r, n, N).pmf(k);
+    Double Res02 = dreal.dist_hypergeometric(n, K, N).pmf(k);
     Console.WriteLine(" dreal: {0}", Res02);
-    Extended Res03 = ereal.dist_hypergeometric(r, n, N).pmf(k);
+    Extended Res03 = ereal.dist_hypergeometric(n, K, N).pmf(k);
     Console.WriteLine(" ereal: {0}", Res03);
-    Quadruple Res04 = qreal.dist_hypergeometric(r, n, N).pmf(k);
+    Quadruple Res04 = qreal.dist_hypergeometric(n, K, N).pmf(k);
     Console.WriteLine(" qreal: {0}", Res04);
-    Octuple Res05 = oreal.dist_hypergeometric(r, n, N).pmf(k);
+    Octuple Res05 = oreal.dist_hypergeometric(n, K, N).pmf(k);
     Console.WriteLine(" oreal: {0}", Res05);
 #if HasArbPrecNet
 /* No syntax highlighting if HasArbPrecNet is undefined */
-    Mpfr Res06 = mreal.dist_hypergeometric(r, n, N).pmf(k);
+    Mpfr Res06 = mreal.dist_hypergeometric(n, K, N).pmf(k);
     Console.WriteLine(" mreal: {0}", Res06);
 #endif
 
@@ -93,32 +93,32 @@ public static void DemoDistHypergeometricPmf()
 public static void DemoDistHypergeometricCdf()
 {
     Console.WriteLine("Demo Hypergeometric Distribution: Cdf");
-    foreach (ulong r in new[] { 50, 100, 250 }) {
     foreach (ulong n in new[] { 50, 100, 250 }) {
+    foreach (ulong K in new[] { 50, 100, 250 }) {
     foreach (ulong N in new[] { 500 }) {
-    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(r, n, N); r={0}, n={1}, N={2}" 
-        + "\"" + ">", r, n, N);
+    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(n, K, N); n={0}, K={1}, N={2}" 
+        + "\"" + ">", n, K, N);
 
     foreach (var k in new[] { 20, 40, 60 }) {
-    Console.WriteLine("<H2 Title=" + "\"" + "dist_hypergeometric(r, n, N).cdf(k); " 
-        + "r={0}, n={1}, k={2}" + "\"" + ">", r, n, k);
+    Console.WriteLine("<H2 Title=" + "\"" + "dist_hypergeometric(n, K, N).cdf(k); " 
+        + "n={0}, K={1}, k={2}" + "\"" + ">", n, K, k);
 
-    Double Res00 = math53.hypergeometric_cdf(r, n, N, k);
+    Double Res00 = math53.hypergeometric_cdf(n, K, N, k);
     Console.WriteLine("math53: {0}", Res00);
 
-    Single Res01 = sreal.dist_hypergeometric(r, n, N).cdf(k);
+    Single Res01 = sreal.dist_hypergeometric(n, K, N).cdf(k);
     Console.WriteLine(" sreal: {0}", Res01);
-    Double Res02 = dreal.dist_hypergeometric(r, n, N).cdf(k);
+    Double Res02 = dreal.dist_hypergeometric(n, K, N).cdf(k);
     Console.WriteLine(" dreal: {0}", Res02);
-    Extended Res03 = ereal.dist_hypergeometric(r, n, N).cdf(k);
+    Extended Res03 = ereal.dist_hypergeometric(n, K, N).cdf(k);
     Console.WriteLine(" ereal: {0}", Res03);
-    Quadruple Res04 = qreal.dist_hypergeometric(r, n, N).cdf(k);
+    Quadruple Res04 = qreal.dist_hypergeometric(n, K, N).cdf(k);
     Console.WriteLine(" qreal: {0}", Res04);
-    Octuple Res05 = oreal.dist_hypergeometric(r, n, N).cdf(k);
+    Octuple Res05 = oreal.dist_hypergeometric(n, K, N).cdf(k);
     Console.WriteLine(" oreal: {0}", Res05);
 #if HasArbPrecNet
 /* No syntax highlighting if HasArbPrecNet is undefined */
-    Mpfr Res06 = mreal.dist_hypergeometric(r, n, N).cdf(k);
+    Mpfr Res06 = mreal.dist_hypergeometric(n, K, N).cdf(k);
     Console.WriteLine(" mreal: {0}", Res06);
 #endif
 
@@ -126,7 +126,7 @@ public static void DemoDistHypergeometricCdf()
     Console.WriteLine("</H2>");
     } // k
     Console.WriteLine("</H1>");
-    }}} // n, r
+    }}} // K, n
 }
 #endregion
 
@@ -134,29 +134,29 @@ public static void DemoDistHypergeometricCdf()
 public static void DemoDistHypergeometricSurvivalFunction()
 {
     Console.WriteLine("Demo Hypergeometric Distribution: Survival Function");
-    foreach (ulong r in new[] { 50, 100, 250 }) {
     foreach (ulong n in new[] { 50, 100, 250 }) {
+    foreach (ulong K in new[] { 50, 100, 250 }) {
     foreach (ulong N in new[] { 500 }) {
-    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(r, n, N); r={0}, n={1}, N={2}" 
-        + "\"" + ">", r, n, N);
+    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(n, K, N); n={0}, K={1}, N={2}" 
+        + "\"" + ">", n, K, N);
 
     foreach (var k in new[] { 20, 40, 60 }) {
-    Console.WriteLine("<H2 Title=" + "\"" + "dist_hypergeometric(r, n, N).sf(k); " 
-        + "r={0}, n={1}, k={2}" + "\"" + ">", r, n, k);
+    Console.WriteLine("<H2 Title=" + "\"" + "dist_hypergeometric(n, K, N).sf(k); " 
+        + "n={0}, K={1}, k={2}" + "\"" + ">", n, K, k);
 
-    Single Res01 = sreal.dist_hypergeometric(r, n, N).sf(k);
+    Single Res01 = sreal.dist_hypergeometric(n, K, N).sf(k);
     Console.WriteLine("sreal: {0}", Res01);
-    Double Res02 = dreal.dist_hypergeometric(r, n, N).sf(k);
+    Double Res02 = dreal.dist_hypergeometric(n, K, N).sf(k);
     Console.WriteLine("dreal: {0}", Res02);
-    Extended Res03 = ereal.dist_hypergeometric(r, n, N).sf(k);
+    Extended Res03 = ereal.dist_hypergeometric(n, K, N).sf(k);
     Console.WriteLine("ereal: {0}", Res03);
-    Quadruple Res04 = qreal.dist_hypergeometric(r, n, N).sf(k);
+    Quadruple Res04 = qreal.dist_hypergeometric(n, K, N).sf(k);
     Console.WriteLine("qreal: {0}", Res04);
-    Octuple Res05 = oreal.dist_hypergeometric(r, n, N).sf(k);
+    Octuple Res05 = oreal.dist_hypergeometric(n, K, N).sf(k);
     Console.WriteLine("oreal: {0}", Res05);
 #if HasArbPrecNet
 /* No syntax highlighting if HasArbPrecNet is undefined */
-    Mpfr Res06 = mreal.dist_hypergeometric(r, n, N).sf(k);
+    Mpfr Res06 = mreal.dist_hypergeometric(n, K, N).sf(k);
     Console.WriteLine("mreal: {0}", Res06);
 #endif
 
@@ -164,7 +164,7 @@ public static void DemoDistHypergeometricSurvivalFunction()
     Console.WriteLine("</H2>");
     } // k
     Console.WriteLine("</H1>");
-    }}} // n, r
+    }}} // K, n
 }
 #endregion
 
@@ -173,29 +173,29 @@ public static void DemoDistHypergeometricSurvivalFunction()
 public static void DemoDistHypergeometricHazardFunction()
 {
     Console.WriteLine("Demo Hypergeometric Distribution: Hazard Function");
-    foreach (ulong r in new[] { 50, 100, 250 }) {
     foreach (ulong n in new[] { 50, 100, 250 }) {
+    foreach (ulong K in new[] { 50, 100, 250 }) {
     foreach (ulong N in new[] { 500 }) {
-    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(r, n, N); r={0}, n={1}, N={2}" 
-        + "\"" + ">", r, n, N);
+    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(n, K, N); n={0}, K={1}, N={2}" 
+        + "\"" + ">", n, K, N);
 
     foreach (var k in new[] { 20, 40, 60 }) {
-    Console.WriteLine("<H2 Title=" + "\"" + "dist_hypergeometric(r, n, N).hf(k); " 
-        + "r={0}, n={1}, k={2}" + "\"" + ">", r, n, k);
+    Console.WriteLine("<H2 Title=" + "\"" + "dist_hypergeometric(n, K, N).hf(k); " 
+        + "n={0}, K={1}, k={2}" + "\"" + ">", n, K, k);
 
-    Single Res01 = sreal.dist_hypergeometric(r, n, N).hf(k);
+    Single Res01 = sreal.dist_hypergeometric(n, K, N).hf(k);
     Console.WriteLine("sreal: {0}", Res01);
-    Double Res02 = dreal.dist_hypergeometric(r, n, N).hf(k);
+    Double Res02 = dreal.dist_hypergeometric(n, K, N).hf(k);
     Console.WriteLine("dreal: {0}", Res02);
-    Extended Res03 = ereal.dist_hypergeometric(r, n, N).hf(k);
+    Extended Res03 = ereal.dist_hypergeometric(n, K, N).hf(k);
     Console.WriteLine("ereal: {0}", Res03);
-    Quadruple Res04 = qreal.dist_hypergeometric(r, n, N).hf(k);
+    Quadruple Res04 = qreal.dist_hypergeometric(n, K, N).hf(k);
     Console.WriteLine("qreal: {0}", Res04);
-    Octuple Res05 = oreal.dist_hypergeometric(r, n, N).hf(k);
+    Octuple Res05 = oreal.dist_hypergeometric(n, K, N).hf(k);
     Console.WriteLine("oreal: {0}", Res05);
 #if HasArbPrecNet
 /* No syntax highlighting if HasArbPrecNet is undefined */
-    Mpfr Res06 = mreal.dist_hypergeometric(r, n, N).hf(k);
+    Mpfr Res06 = mreal.dist_hypergeometric(n, K, N).hf(k);
     Console.WriteLine("mreal: {0}", Res06);
 #endif
 
@@ -203,7 +203,7 @@ public static void DemoDistHypergeometricHazardFunction()
     Console.WriteLine("</H2>");
     } // k
     Console.WriteLine("</H1>");
-    }}} // n, r
+    }}} // K, n
 }
 
 #endregion
@@ -212,29 +212,29 @@ public static void DemoDistHypergeometricHazardFunction()
 public static void DemoDistHypergeometricCumulativeHazardFunction()
 {
     Console.WriteLine("Demo Hypergeometric Distribution: Cumulative Hazard Function");
-    foreach (ulong r in new[] { 50, 100, 250 }) {
     foreach (ulong n in new[] { 50, 100, 250 }) {
+    foreach (ulong K in new[] { 50, 100, 250 }) {
     foreach (ulong N in new[] { 500 }) {
-    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(r, n, N); r={0}, n={1}, N={2}" 
-        + "\"" + ">", r, n, N);
+    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(n, K, N); n={0}, K={1}, N={2}" 
+        + "\"" + ">", n, K, N);
 
     foreach (var k in new[] { 20, 40, 60 }) {
-    Console.WriteLine("<H2 Title=" + "\"" + "dist_hypergeometric(r, n, N).chf(k); " 
-        + "r={0}, n={1}, k={2}" + "\"" + ">", r, n, k);
+    Console.WriteLine("<H2 Title=" + "\"" + "dist_hypergeometric(n, K, N).chf(k); " 
+        + "n={0}, K={1}, k={2}" + "\"" + ">", n, K, k);
 
-    Single Res01 = sreal.dist_hypergeometric(r, n, N).chf(k);
+    Single Res01 = sreal.dist_hypergeometric(n, K, N).chf(k);
     Console.WriteLine("sreal: {0}", Res01);
-    Double Res02 = dreal.dist_hypergeometric(r, n, N).chf(k);
+    Double Res02 = dreal.dist_hypergeometric(n, K, N).chf(k);
     Console.WriteLine("dreal: {0}", Res02);
-    Extended Res03 = ereal.dist_hypergeometric(r, n, N).chf(k);
+    Extended Res03 = ereal.dist_hypergeometric(n, K, N).chf(k);
     Console.WriteLine("ereal: {0}", Res03);
-    Quadruple Res04 = qreal.dist_hypergeometric(r, n, N).chf(k);
+    Quadruple Res04 = qreal.dist_hypergeometric(n, K, N).chf(k);
     Console.WriteLine("qreal: {0}", Res04);
-    Octuple Res05 = oreal.dist_hypergeometric(r, n, N).chf(k);
+    Octuple Res05 = oreal.dist_hypergeometric(n, K, N).chf(k);
     Console.WriteLine("oreal: {0}", Res05);
 #if HasArbPrecNet
 /* No syntax highlighting if HasArbPrecNet is undefined */
-    Mpfr Res06 = mreal.dist_hypergeometric(r, n, N).chf(k);
+    Mpfr Res06 = mreal.dist_hypergeometric(n, K, N).chf(k);
     Console.WriteLine("mreal: {0}", Res06);
 #endif
 
@@ -242,7 +242,7 @@ public static void DemoDistHypergeometricCumulativeHazardFunction()
     Console.WriteLine("</H2>");
     } // k
     Console.WriteLine("</H1>");
-    }}} // n, r
+    }}} // K, n
 }
 #endregion
 
@@ -250,32 +250,32 @@ public static void DemoDistHypergeometricCumulativeHazardFunction()
 public static void DemoDistHypergeometricQuantileFunction()
 {
     Console.WriteLine("Demo Hypergeometric Distribution: Quantile Function");
-    foreach (ulong r in new[] { 50, 100, 250 }) {
     foreach (ulong n in new[] { 50, 100, 250 }) {
+    foreach (ulong K in new[] { 50, 100, 250 }) {
     foreach (ulong N in new[] { 500 }) {
-    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(r, n, N); r={0}, n={1}, N={2}" 
-        + "\"" + ">", r, n, N);
+    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(n, K, N); n={0}, K={1}, N={2}" 
+        + "\"" + ">", n, K, N);
 
     foreach (var q in new[] { 0.0001, 0.333, 0.75, 0.999 }) {
-    Console.WriteLine("<H2 Title=" + "\"" + "dist_hypergeometric(r, n, N).qtf(q); " + 
-        "r={0}, n={1}, q={2}" + "\"" + ">", r, n, q);
+    Console.WriteLine("<H2 Title=" + "\"" + "dist_hypergeometric(n, K, N).qtf(q); " + 
+        "n={0}, K={1}, q={2}" + "\"" + ">", n, K, q);
 
-    Double Res00 = math53.hypergeometric_qtf(r, n, N, q);
+    Double Res00 = math53.hypergeometric_qtf(n, K, N, q);
     Console.WriteLine("math53: {0}", Res00);
 
-    Single Res01 = sreal.dist_hypergeometric(r, n, N).qtf(q);
+    Single Res01 = sreal.dist_hypergeometric(n, K, N).qtf(q);
     Console.WriteLine(" sreal: {0}", Res01);
-    Double Res02 = dreal.dist_hypergeometric(r, n, N).qtf(q);
+    Double Res02 = dreal.dist_hypergeometric(n, K, N).qtf(q);
     Console.WriteLine(" dreal: {0}", Res02);
-    Extended Res03 = ereal.dist_hypergeometric(r, n, N).qtf(q);
+    Extended Res03 = ereal.dist_hypergeometric(n, K, N).qtf(q);
     Console.WriteLine(" ereal: {0}", Res03);
-    Quadruple Res04 = qreal.dist_hypergeometric(r, n, N).qtf(q);
+    Quadruple Res04 = qreal.dist_hypergeometric(n, K, N).qtf(q);
     Console.WriteLine(" qreal: {0}", Res04);
-    Octuple Res05 = oreal.dist_hypergeometric(r, n, N).qtf(q);
+    Octuple Res05 = oreal.dist_hypergeometric(n, K, N).qtf(q);
     Console.WriteLine(" oreal: {0}", Res05);
 #if HasArbPrecNet
 /* No syntax highlighting if HasArbPrecNet is undefined */
-    Mpfr Res06 = mreal.dist_hypergeometric(r, n, N).qtf(q);
+    Mpfr Res06 = mreal.dist_hypergeometric(n, K, N).qtf(q);
     Console.WriteLine(" mreal: {0}", Res06);
 #endif
 
@@ -283,7 +283,7 @@ public static void DemoDistHypergeometricQuantileFunction()
     Console.WriteLine("</H2>");
     } // k
     Console.WriteLine("</H1>");
-    }}} // n, r
+    }}} // K, n
 }
 #endregion
 
@@ -291,29 +291,29 @@ public static void DemoDistHypergeometricQuantileFunction()
 public static void DemoDistHypergeometricInverseSurvivalFunction()
 {
     Console.WriteLine("Demo Hypergeometric Distribution: Inverse Quantile Function");
-    foreach (ulong r in new[] { 50, 100, 250 }) {
     foreach (ulong n in new[] { 50, 100, 250 }) {
+    foreach (ulong K in new[] { 50, 100, 250 }) {
     foreach (ulong N in new[] { 500 }) {
-    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(r, n, N); r={0}, n={1}, N={2}" 
-        + "\"" + ">", r, n, N);
+    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(n, K, N); n={0}, K={1}, N={2}" 
+        + "\"" + ">", n, K, N);
 
     foreach (var q in new[] { 0.0001, 0.333, 0.75, 0.999 }) {
-    Console.WriteLine("<H2 Title=" + "\"" + "dist_hypergeometric(r, n, N).isf(q); " + 
-        "r={0}, n={1}, q={2}" + "\"" + ">", r, n, q);
+    Console.WriteLine("<H2 Title=" + "\"" + "dist_hypergeometric(n, K, N).isf(q); " + 
+        "n={0}, K={1}, q={2}" + "\"" + ">", n, K, q);
 
-    Single Res01 = sreal.dist_hypergeometric(r, n, N).isf(q);
+    Single Res01 = sreal.dist_hypergeometric(n, K, N).isf(q);
     Console.WriteLine("sreal: {0}", Res01);
-    Double Res02 = dreal.dist_hypergeometric(r, n, N).isf(q);
+    Double Res02 = dreal.dist_hypergeometric(n, K, N).isf(q);
     Console.WriteLine("dreal: {0}", Res02);
-    Extended Res03 = ereal.dist_hypergeometric(r, n, N).isf(q);
+    Extended Res03 = ereal.dist_hypergeometric(n, K, N).isf(q);
     Console.WriteLine("ereal: {0}", Res03);
-    Quadruple Res04 = qreal.dist_hypergeometric(r, n, N).isf(q);
+    Quadruple Res04 = qreal.dist_hypergeometric(n, K, N).isf(q);
     Console.WriteLine("qreal: {0}", Res04);
-    Octuple Res05 = oreal.dist_hypergeometric(r, n, N).isf(q);
+    Octuple Res05 = oreal.dist_hypergeometric(n, K, N).isf(q);
     Console.WriteLine("oreal: {0}", Res05);
 #if HasArbPrecNet
 /* No syntax highlighting if HasArbPrecNet is undefined */
-    Mpfr Res06 = mreal.dist_hypergeometric(r, n, N).isf(q);
+    Mpfr Res06 = mreal.dist_hypergeometric(n, K, N).isf(q);
     Console.WriteLine("mreal: {0}", Res06);
 #endif
 
@@ -321,7 +321,7 @@ public static void DemoDistHypergeometricInverseSurvivalFunction()
     Console.WriteLine("</H2>");
     } // k
     Console.WriteLine("</H1>");
-    }}} // n, r
+    }}} // K, n
 }
 #endregion
 
@@ -329,25 +329,25 @@ public static void DemoDistHypergeometricInverseSurvivalFunction()
 public static void DemoDistHypergeometricMode()
 {
     Console.WriteLine("Demo Hypergeometric Distribution: Mode");
-    foreach (ulong r in new[] { 50, 100, 250 }) {
     foreach (ulong n in new[] { 50, 100, 250 }) {
+    foreach (ulong K in new[] { 50, 100, 250 }) {
     foreach (ulong N in new[] { 500 }) {
-    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(r, n, N); r={0}, n={1}, N={2}" 
-        + "\"" + ">", r, n, N);
+    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(n, K, N); n={0}, K={1}, N={2}" 
+        + "\"" + ">", n, K, N);
 
-    Single Res01 = sreal.dist_hypergeometric(r, n, N).mode();
+    Single Res01 = sreal.dist_hypergeometric(n, K, N).mode();
     Console.WriteLine("sreal: {0}", Res01);
-    Double Res02 = dreal.dist_hypergeometric(r, n, N).mode();
+    Double Res02 = dreal.dist_hypergeometric(n, K, N).mode();
     Console.WriteLine("dreal: {0}", Res02);
-    Extended Res03 = ereal.dist_hypergeometric(r, n, N).mode();
+    Extended Res03 = ereal.dist_hypergeometric(n, K, N).mode();
     Console.WriteLine("ereal: {0}", Res03);
-    Quadruple Res04 = qreal.dist_hypergeometric(r, n, N).mode();
+    Quadruple Res04 = qreal.dist_hypergeometric(n, K, N).mode();
     Console.WriteLine("qreal: {0}", Res04);
-    Octuple Res05 = oreal.dist_hypergeometric(r, n, N).mode();
+    Octuple Res05 = oreal.dist_hypergeometric(n, K, N).mode();
     Console.WriteLine("oreal: {0}", Res05);
 #if HasArbPrecNet
 /* No syntax highlighting if HasArbPrecNet is undefined */
-    Mpfr Res06 = mreal.dist_hypergeometric(r, n, N).mode();
+    Mpfr Res06 = mreal.dist_hypergeometric(n, K, N).mode();
     Console.WriteLine("mreal: {0}", Res06);
 #endif
 
@@ -361,25 +361,25 @@ public static void DemoDistHypergeometricMode()
 public static void DemoDistHypergeometricMedian()
 {
     Console.WriteLine("Demo Hypergeometric Distribution: Median");
-    foreach (ulong r in new[] { 50, 100, 250 }) {
     foreach (ulong n in new[] { 50, 100, 250 }) {
+    foreach (ulong K in new[] { 50, 100, 250 }) {
     foreach (ulong N in new[] { 500 }) {
-    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(r, n, N); r={0}, n={1}, N={2}" 
-        + "\"" + ">", r, n, N);
+    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(n, K, N); n={0}, K={1}, N={2}" 
+        + "\"" + ">", n, K, N);
 
-    Single Res01 = sreal.dist_hypergeometric(r, n, N).median();
+    Single Res01 = sreal.dist_hypergeometric(n, K, N).median();
     Console.WriteLine("sreal: {0}", Res01);
-    Double Res02 = dreal.dist_hypergeometric(r, n, N).median();
+    Double Res02 = dreal.dist_hypergeometric(n, K, N).median();
     Console.WriteLine("dreal: {0}", Res02);
-    Extended Res03 = ereal.dist_hypergeometric(r, n, N).median();
+    Extended Res03 = ereal.dist_hypergeometric(n, K, N).median();
     Console.WriteLine("ereal: {0}", Res03);
-    Quadruple Res04 = qreal.dist_hypergeometric(r, n, N).median();
+    Quadruple Res04 = qreal.dist_hypergeometric(n, K, N).median();
     Console.WriteLine("qreal: {0}", Res04);
-    Octuple Res05 = oreal.dist_hypergeometric(r, n, N).median();
+    Octuple Res05 = oreal.dist_hypergeometric(n, K, N).median();
     Console.WriteLine("oreal: {0}", Res05);
 #if HasArbPrecNet
 /* No syntax highlighting if HasArbPrecNet is undefined */
-    Mpfr Res06 = mreal.dist_hypergeometric(r, n, N).median();
+    Mpfr Res06 = mreal.dist_hypergeometric(n, K, N).median();
     Console.WriteLine("mreal: {0}", Res06);
 #endif
 
@@ -393,25 +393,25 @@ public static void DemoDistHypergeometricMedian()
 public static void DemoDistHypergeometricMean()
 {
     Console.WriteLine("Demo Hypergeometric Distribution: Mean");
-    foreach (ulong r in new[] { 50, 100, 250 }) {
     foreach (ulong n in new[] { 50, 100, 250 }) {
+    foreach (ulong K in new[] { 50, 100, 250 }) {
     foreach (ulong N in new[] { 500 }) {
-    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(r, n, N); r={0}, n={1}, N={2}" 
-        + "\"" + ">", r, n, N);
+    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(n, K, N); n={0}, K={1}, N={2}" 
+        + "\"" + ">", n, K, N);
 
-    Single Res01 = sreal.dist_hypergeometric(r, n, N).mean();
+    Single Res01 = sreal.dist_hypergeometric(n, K, N).mean();
     Console.WriteLine("sreal: {0}", Res01);
-    Double Res02 = dreal.dist_hypergeometric(r, n, N).mean();
+    Double Res02 = dreal.dist_hypergeometric(n, K, N).mean();
     Console.WriteLine("dreal: {0}", Res02);
-    Extended Res03 = ereal.dist_hypergeometric(r, n, N).mean();
+    Extended Res03 = ereal.dist_hypergeometric(n, K, N).mean();
     Console.WriteLine("ereal: {0}", Res03);
-    Quadruple Res04 = qreal.dist_hypergeometric(r, n, N).mean();
+    Quadruple Res04 = qreal.dist_hypergeometric(n, K, N).mean();
     Console.WriteLine("qreal: {0}", Res04);
-    Octuple Res05 = oreal.dist_hypergeometric(r, n, N).mean();
+    Octuple Res05 = oreal.dist_hypergeometric(n, K, N).mean();
     Console.WriteLine("oreal: {0}", Res05);
 #if HasArbPrecNet
 /* No syntax highlighting if HasArbPrecNet is undefined */
-    Mpfr Res06 = mreal.dist_hypergeometric(r, n, N).mean();
+    Mpfr Res06 = mreal.dist_hypergeometric(n, K, N).mean();
     Console.WriteLine("mreal: {0}", Res06);
 #endif
 
@@ -425,25 +425,25 @@ public static void DemoDistHypergeometricMean()
 public static void DemoDistHypergeometricVariance()
 {
     Console.WriteLine("Demo Hypergeometric Distribution: Variance");
-    foreach (ulong r in new[] { 50, 100, 250 }) {
     foreach (ulong n in new[] { 50, 100, 250 }) {
+    foreach (ulong K in new[] { 50, 100, 250 }) {
     foreach (ulong N in new[] { 500 }) {
-    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(r, n, N); r={0}, n={1}, N={2}" 
-        + "\"" + ">", r, n, N);
+    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(n, K, N); n={0}, K={1}, N={2}" 
+        + "\"" + ">", n, K, N);
 
-    Single Res01 = sreal.dist_hypergeometric(r, n, N).variance();
+    Single Res01 = sreal.dist_hypergeometric(n, K, N).variance();
     Console.WriteLine("sreal: {0}", Res01);
-    Double Res02 = dreal.dist_hypergeometric(r, n, N).variance();
+    Double Res02 = dreal.dist_hypergeometric(n, K, N).variance();
     Console.WriteLine("dreal: {0}", Res02);
-    Extended Res03 = ereal.dist_hypergeometric(r, n, N).variance();
+    Extended Res03 = ereal.dist_hypergeometric(n, K, N).variance();
     Console.WriteLine("ereal: {0}", Res03);
-    Quadruple Res04 = qreal.dist_hypergeometric(r, n, N).variance();
+    Quadruple Res04 = qreal.dist_hypergeometric(n, K, N).variance();
     Console.WriteLine("qreal: {0}", Res04);
-    Octuple Res05 = oreal.dist_hypergeometric(r, n, N).variance();
+    Octuple Res05 = oreal.dist_hypergeometric(n, K, N).variance();
     Console.WriteLine("oreal: {0}", Res05);
 #if HasArbPrecNet
 /* No syntax highlighting if HasArbPrecNet is undefined */
-    Mpfr Res06 = mreal.dist_hypergeometric(r, n, N).variance();
+    Mpfr Res06 = mreal.dist_hypergeometric(n, K, N).variance();
     Console.WriteLine("mreal: {0}", Res06);
 #endif
 
@@ -457,25 +457,25 @@ public static void DemoDistHypergeometricVariance()
 public static void DemoDistHypergeometricStDev()
 {
     Console.WriteLine("Demo Hypergeometric Distribution: Standard Deviation");
-    foreach (ulong r in new[] { 50, 100, 250 }) {
     foreach (ulong n in new[] { 50, 100, 250 }) {
+    foreach (ulong K in new[] { 50, 100, 250 }) {
     foreach (ulong N in new[] { 500 }) {
-    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(r, n, N); r={0}, n={1}, N={2}" 
-        + "\"" + ">", r, n, N);
+    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(n, K, N); n={0}, K={1}, N={2}" 
+        + "\"" + ">", n, K, N);
 
-    Single Res01 = sreal.dist_hypergeometric(r, n, N).stdev();
+    Single Res01 = sreal.dist_hypergeometric(n, K, N).stdev();
     Console.WriteLine("sreal: {0}", Res01);
-    Double Res02 = dreal.dist_hypergeometric(r, n, N).stdev();
+    Double Res02 = dreal.dist_hypergeometric(n, K, N).stdev();
     Console.WriteLine("dreal: {0}", Res02);
-    Extended Res03 = ereal.dist_hypergeometric(r, n, N).stdev();
+    Extended Res03 = ereal.dist_hypergeometric(n, K, N).stdev();
     Console.WriteLine("ereal: {0}", Res03);
-    Quadruple Res04 = qreal.dist_hypergeometric(r, n, N).stdev();
+    Quadruple Res04 = qreal.dist_hypergeometric(n, K, N).stdev();
     Console.WriteLine("qreal: {0}", Res04);
-    Octuple Res05 = oreal.dist_hypergeometric(r, n, N).stdev();
+    Octuple Res05 = oreal.dist_hypergeometric(n, K, N).stdev();
     Console.WriteLine("oreal: {0}", Res05);
 #if HasArbPrecNet
 /* No syntax highlighting if HasArbPrecNet is undefined */
-    Mpfr Res06 = mreal.dist_hypergeometric(r, n, N).stdev();
+    Mpfr Res06 = mreal.dist_hypergeometric(n, K, N).stdev();
     Console.WriteLine("mreal: {0}", Res06);
 #endif
 
@@ -489,25 +489,25 @@ public static void DemoDistHypergeometricStDev()
 public static void DemoDistHypergeometricSkewness()
 {
     Console.WriteLine("Demo Hypergeometric Distribution: Skewness");
-    foreach (ulong r in new[] { 50, 100, 250 }) {
     foreach (ulong n in new[] { 50, 100, 250 }) {
+    foreach (ulong K in new[] { 50, 100, 250 }) {
     foreach (ulong N in new[] { 500 }) {
-    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(r, n, N); r={0}, n={1}, N={2}" 
-        + "\"" + ">", r, n, N);
+    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(n, K, N); n={0}, K={1}, N={2}" 
+        + "\"" + ">", n, K, N);
 
-    Single Res01 = sreal.dist_hypergeometric(r, n, N).skewness();
+    Single Res01 = sreal.dist_hypergeometric(n, K, N).skewness();
     Console.WriteLine("sreal: {0}", Res01);
-    Double Res02 = dreal.dist_hypergeometric(r, n, N).skewness();
+    Double Res02 = dreal.dist_hypergeometric(n, K, N).skewness();
     Console.WriteLine("dreal: {0}", Res02);
-    Extended Res03 = ereal.dist_hypergeometric(r, n, N).skewness();
+    Extended Res03 = ereal.dist_hypergeometric(n, K, N).skewness();
     Console.WriteLine("ereal: {0}", Res03);
-    Quadruple Res04 = qreal.dist_hypergeometric(r, n, N).skewness();
+    Quadruple Res04 = qreal.dist_hypergeometric(n, K, N).skewness();
     Console.WriteLine("qreal: {0}", Res04);
-    Octuple Res05 = oreal.dist_hypergeometric(r, n, N).skewness();
+    Octuple Res05 = oreal.dist_hypergeometric(n, K, N).skewness();
     Console.WriteLine("oreal: {0}", Res05);
 #if HasArbPrecNet
 /* No syntax highlighting if HasArbPrecNet is undefined */
-    Mpfr Res06 = mreal.dist_hypergeometric(r, n, N).skewness();
+    Mpfr Res06 = mreal.dist_hypergeometric(n, K, N).skewness();
     Console.WriteLine("mreal: {0}", Res06);
 #endif
 
@@ -521,24 +521,24 @@ public static void DemoDistHypergeometricSkewness()
 public static void DemoDistHypergeometricKurtosis()
 {
     Console.WriteLine("Demo Hypergeometric Distribution: Kurtosis");
-    foreach (ulong r in new[] { 50, 100, 250 }) {
     foreach (ulong n in new[] { 50, 100, 250 }) {
+    foreach (ulong K in new[] { 50, 100, 250 }) {
     foreach (ulong N in new[] { 500 }) {
-    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(r, n, N); r={0}, n={1}, N={2}" 
-        + "\"" + ">", r, n, N);
-    Single Res01 = sreal.dist_hypergeometric(r, n, N).kurtosis();
+    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(n, K, N); n={0}, K={1}, N={2}" 
+        + "\"" + ">", n, K, N);
+    Single Res01 = sreal.dist_hypergeometric(n, K, N).kurtosis();
     Console.WriteLine("sreal: {0}", Res01);
-    Double Res02 = dreal.dist_hypergeometric(r, n, N).kurtosis();
+    Double Res02 = dreal.dist_hypergeometric(n, K, N).kurtosis();
     Console.WriteLine("dreal: {0}", Res02);
-    Extended Res03 = ereal.dist_hypergeometric(r, n, N).kurtosis();
+    Extended Res03 = ereal.dist_hypergeometric(n, K, N).kurtosis();
     Console.WriteLine("ereal: {0}", Res03);
-    Quadruple Res04 = qreal.dist_hypergeometric(r, n, N).kurtosis();
+    Quadruple Res04 = qreal.dist_hypergeometric(n, K, N).kurtosis();
     Console.WriteLine("qreal: {0}", Res04);
-    Octuple Res05 = oreal.dist_hypergeometric(r, n, N).kurtosis();
+    Octuple Res05 = oreal.dist_hypergeometric(n, K, N).kurtosis();
     Console.WriteLine("oreal: {0}", Res05);
 #if HasArbPrecNet
 /* No syntax highlighting if HasArbPrecNet is undefined */
-    Mpfr Res06 = mreal.dist_hypergeometric(r, n, N).kurtosis();
+    Mpfr Res06 = mreal.dist_hypergeometric(n, K, N).kurtosis();
     Console.WriteLine("mreal: {0}", Res06);
 #endif
 
@@ -552,24 +552,24 @@ public static void DemoDistHypergeometricKurtosis()
 public static void DemoDistHypergeometricKurtosisExcess()
 {
     Console.WriteLine("Demo Hypergeometric Distribution: Kurtosis Excess");
-    foreach (ulong r in new[] { 50, 100, 250 }) {
     foreach (ulong n in new[] { 50, 100, 250 }) {
+    foreach (ulong K in new[] { 50, 100, 250 }) {
     foreach (ulong N in new[] { 500 }) {
-    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(r, n, N); r={0}, n={1}, N={2}" 
-        + "\"" + ">", r, n, N);
-    Single Res01 = sreal.dist_hypergeometric(r, n, N).kurtosis_excess();
+    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(n, K, N); n={0}, K={1}, N={2}" 
+        + "\"" + ">", n, K, N);
+    Single Res01 = sreal.dist_hypergeometric(n, K, N).kurtosis_excess();
     Console.WriteLine("sreal: {0}", Res01);
-    Double Res02 = dreal.dist_hypergeometric(r, n, N).kurtosis_excess();
+    Double Res02 = dreal.dist_hypergeometric(n, K, N).kurtosis_excess();
     Console.WriteLine("dreal: {0}", Res02);
-    Extended Res03 = ereal.dist_hypergeometric(r, n, N).kurtosis_excess();
+    Extended Res03 = ereal.dist_hypergeometric(n, K, N).kurtosis_excess();
     Console.WriteLine("ereal: {0}", Res03);
-    Quadruple Res04 = qreal.dist_hypergeometric(r, n, N).kurtosis_excess();
+    Quadruple Res04 = qreal.dist_hypergeometric(n, K, N).kurtosis_excess();
     Console.WriteLine("qreal: {0}", Res04);
-    Octuple Res05 = oreal.dist_hypergeometric(r, n, N).kurtosis_excess();
+    Octuple Res05 = oreal.dist_hypergeometric(n, K, N).kurtosis_excess();
     Console.WriteLine("oreal: {0}", Res05);
 #if HasArbPrecNet
 /* No syntax highlighting if HasArbPrecNet is undefined */
-    Mpfr Res06 = mreal.dist_hypergeometric(r, n, N).kurtosis_excess();
+    Mpfr Res06 = mreal.dist_hypergeometric(n, K, N).kurtosis_excess();
     Console.WriteLine("mreal: {0}", Res06);
 #endif
 
@@ -583,25 +583,25 @@ public static void DemoDistHypergeometricKurtosisExcess()
 public static void DemoDistHypergeometricSupportLowerEndpoint()
 {
     Console.WriteLine("Demo Hypergeometric Distribution: Support, Lower Endpoint");
-    foreach (ulong r in new[] { 50, 100, 250 }) {
     foreach (ulong n in new[] { 50, 100, 250 }) {
+    foreach (ulong K in new[] { 50, 100, 250 }) {
     foreach (ulong N in new[] { 500 }) {
 
-    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(r, n, N).support_lower_endpoint(); r={0}, n={1}, N={2}" 
-        + "\"" + ">", r, n, N);
-    Single Res01L = sreal.dist_hypergeometric(r, n, N).support_lower_endpoint();
+    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(n, K, N).support_lower_endpoint(); n={0}, K={1}, N={2}" 
+        + "\"" + ">", n, K, N);
+    Single Res01L = sreal.dist_hypergeometric(n, K, N).support_lower_endpoint();
     Console.WriteLine("sreal: {0}", Res01L);
-    Double Res02L = dreal.dist_hypergeometric(r, n, N).support_lower_endpoint();
+    Double Res02L = dreal.dist_hypergeometric(n, K, N).support_lower_endpoint();
     Console.WriteLine("dreal: {0}", Res02L);
-    Extended Res03L = ereal.dist_hypergeometric(r, n, N).support_lower_endpoint();
+    Extended Res03L = ereal.dist_hypergeometric(n, K, N).support_lower_endpoint();
     Console.WriteLine("ereal: {0}", Res03L);
-    Quadruple Res04L = qreal.dist_hypergeometric(r, n, N).support_lower_endpoint();
+    Quadruple Res04L = qreal.dist_hypergeometric(n, K, N).support_lower_endpoint();
     Console.WriteLine("qreal: {0}", Res04L);
-    Octuple Res05L = oreal.dist_hypergeometric(r, n, N).support_lower_endpoint();
+    Octuple Res05L = oreal.dist_hypergeometric(n, K, N).support_lower_endpoint();
     Console.WriteLine("oreal: {0}", Res05L);
 #if HasArbPrecNet
 /* No syntax highlighting if HasArbPrecNet is undefined */
-    Mpfr Res06L = mreal.dist_hypergeometric(r, n, N).support_lower_endpoint();
+    Mpfr Res06L = mreal.dist_hypergeometric(n, K, N).support_lower_endpoint();
     Console.WriteLine("mreal: {0}", Res06L);
 #endif
     Console.WriteLine();
@@ -614,25 +614,25 @@ public static void DemoDistHypergeometricSupportLowerEndpoint()
 public static void DemoDistHypergeometricSupportUpperEndpoint()
 {
     Console.WriteLine("Demo Hypergeometric Distribution: Support, Upper Endpoint");
-    foreach (ulong r in new[] { 50, 100, 250 }) {
     foreach (ulong n in new[] { 50, 100, 250 }) {
+    foreach (ulong K in new[] { 50, 100, 250 }) {
     foreach (ulong N in new[] { 500 }) {
 
-    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(r, n, N).support_upper_endpoint(); r={0}, n={1}, N={2}" 
-        + "\"" + ">", r, n, N);
-    Single Res01R = sreal.dist_hypergeometric(r, n, N).support_upper_endpoint();
+    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(n, K, N).support_upper_endpoint(); n={0}, K={1}, N={2}" 
+        + "\"" + ">", n, K, N);
+    Single Res01R = sreal.dist_hypergeometric(n, K, N).support_upper_endpoint();
     Console.WriteLine("sreal: {0}", Res01R);
-    Double Res02R = dreal.dist_hypergeometric(r, n, N).support_upper_endpoint();
+    Double Res02R = dreal.dist_hypergeometric(n, K, N).support_upper_endpoint();
     Console.WriteLine("dreal: {0}", Res02R);    
-    Extended Res03R = ereal.dist_hypergeometric(r, n, N).support_upper_endpoint();
+    Extended Res03R = ereal.dist_hypergeometric(n, K, N).support_upper_endpoint();
     Console.WriteLine("ereal: {0}", Res03R);
-    Quadruple Res04R = qreal.dist_hypergeometric(r, n, N).support_upper_endpoint();
+    Quadruple Res04R = qreal.dist_hypergeometric(n, K, N).support_upper_endpoint();
     Console.WriteLine("qreal: {0}", Res04R);
-    Octuple Res05R = oreal.dist_hypergeometric(r, n, N).support_upper_endpoint();
+    Octuple Res05R = oreal.dist_hypergeometric(n, K, N).support_upper_endpoint();
     Console.WriteLine("oreal: {0}", Res05R);
 #if HasArbPrecNet
 /* No syntax highlighting if HasArbPrecNet is undefined */
-    Mpfr Res06R = mreal.dist_hypergeometric(r, n, N).support_upper_endpoint();
+    Mpfr Res06R = mreal.dist_hypergeometric(n, K, N).support_upper_endpoint();
     Console.WriteLine("mreal: {0}", Res06R);
 #endif
     Console.WriteLine();
@@ -645,25 +645,25 @@ public static void DemoDistHypergeometricSupportUpperEndpoint()
 public static void DemoDistHypergeometricRangeLowerEndpoint()
 {
     Console.WriteLine("Demo Hypergeometric Distribution: Range, Lower Endpoint");
-    foreach (ulong r in new[] { 50, 100, 250 }) {
     foreach (ulong n in new[] { 50, 100, 250 }) {
+    foreach (ulong K in new[] { 50, 100, 250 }) {
     foreach (ulong N in new[] { 500 }) {
 
-    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(r, n, N).range_lower_endpoint(); r={0}, n={1}, N={2}" 
-        + "\"" + ">", r, n, N);
-    Single Res01L = sreal.dist_hypergeometric(r, n, N).range_lower_endpoint();
+    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(n, K, N).range_lower_endpoint(); n={0}, K={1}, N={2}" 
+        + "\"" + ">", n, K, N);
+    Single Res01L = sreal.dist_hypergeometric(n, K, N).range_lower_endpoint();
     Console.WriteLine("sreal: {0}", Res01L);
-    Double Res02L = dreal.dist_hypergeometric(r, n, N).range_lower_endpoint();
+    Double Res02L = dreal.dist_hypergeometric(n, K, N).range_lower_endpoint();
     Console.WriteLine("dreal: {0}", Res02L);
-    Extended Res03L = ereal.dist_hypergeometric(r, n, N).range_lower_endpoint();
+    Extended Res03L = ereal.dist_hypergeometric(n, K, N).range_lower_endpoint();
     Console.WriteLine("ereal: {0}", Res03L);
-    Quadruple Res04L = qreal.dist_hypergeometric(r, n, N).range_lower_endpoint();
+    Quadruple Res04L = qreal.dist_hypergeometric(n, K, N).range_lower_endpoint();
     Console.WriteLine("qreal: {0}", Res04L);
-    Octuple Res05L = oreal.dist_hypergeometric(r, n, N).range_lower_endpoint();
+    Octuple Res05L = oreal.dist_hypergeometric(n, K, N).range_lower_endpoint();
     Console.WriteLine("oreal: {0}", Res05L);
 #if HasArbPrecNet
 /* No syntax highlighting if HasArbPrecNet is undefined */
-    Mpfr Res06L = mreal.dist_hypergeometric(r, n, N).range_lower_endpoint();
+    Mpfr Res06L = mreal.dist_hypergeometric(n, K, N).range_lower_endpoint();
     Console.WriteLine("mreal: {0}", Res06L);
 #endif
     Console.WriteLine();
@@ -676,25 +676,25 @@ public static void DemoDistHypergeometricRangeLowerEndpoint()
 public static void DemoDistHypergeometricRangeUpperEndpoint()
 {
     Console.WriteLine("Demo Hypergeometric Distribution: Range, Upper Endpoint");
-    foreach (ulong r in new[] { 50, 100, 250 }) {
     foreach (ulong n in new[] { 50, 100, 250 }) {
+    foreach (ulong K in new[] { 50, 100, 250 }) {
     foreach (ulong N in new[] { 500 }) {
 
-    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(r, n, N).range_upper_endpoint(); r={0}, n={1}, N={2}" 
-        + "\"" + ">", r, n, N);
-    Single Res01R = sreal.dist_hypergeometric(r, n, N).range_upper_endpoint();
+    Console.WriteLine("<H1 Title=" + "\"" + "dist_hypergeometric(n, K, N).range_upper_endpoint(); n={0}, K={1}, N={2}" 
+        + "\"" + ">", n, K, N);
+    Single Res01R = sreal.dist_hypergeometric(n, K, N).range_upper_endpoint();
     Console.WriteLine("sreal: {0}", Res01R);
-    Double Res02R = dreal.dist_hypergeometric(r, n, N).range_upper_endpoint();
+    Double Res02R = dreal.dist_hypergeometric(n, K, N).range_upper_endpoint();
     Console.WriteLine("dreal: {0}", Res02R);    
-    Extended Res03R = ereal.dist_hypergeometric(r, n, N).range_upper_endpoint();
+    Extended Res03R = ereal.dist_hypergeometric(n, K, N).range_upper_endpoint();
     Console.WriteLine("ereal: {0}", Res03R);
-    Quadruple Res04R = qreal.dist_hypergeometric(r, n, N).range_upper_endpoint();
+    Quadruple Res04R = qreal.dist_hypergeometric(n, K, N).range_upper_endpoint();
     Console.WriteLine("qreal: {0}", Res04R);
-    Octuple Res05R = oreal.dist_hypergeometric(r, n, N).range_upper_endpoint();
+    Octuple Res05R = oreal.dist_hypergeometric(n, K, N).range_upper_endpoint();
     Console.WriteLine("oreal: {0}", Res05R);
 #if HasArbPrecNet
 /* No syntax highlighting if HasArbPrecNet is undefined */
-    Mpfr Res06R = mreal.dist_hypergeometric(r, n, N).range_upper_endpoint();
+    Mpfr Res06R = mreal.dist_hypergeometric(n, K, N).range_upper_endpoint();
     Console.WriteLine("mreal: {0}", Res06R);
 #endif
     Console.WriteLine();

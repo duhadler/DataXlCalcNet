@@ -1,16 +1,10 @@
 ﻿# -*- coding: utf-8 -*-
 
-from xlcalcnet import mpm
+from xlcalcnet import mpm, mp
 
 from xlcalcnet.ctx12Asymptotic import ctxAsymptotic
 
 
-def demo_rv_geometric_MISSING():
-    print("Test demo_rv_geometric_MISSING")
-
-
-def demo_rv_logseries_MISSING():
-    print("Test demo_rv_logseries_MISSING")
 
 
 def demo_rv_poisson():
@@ -18,9 +12,9 @@ def demo_rv_poisson():
     mpm.dps = 30
     count = 60
     lambda1 = 11.2
-    pv = mpm.poisson_pmf_vector(lambda1, count)
-    for k in range(pv.rows):
-        print("k:", k, "pv[k]:", pv[k])
+#    pv = mpm.poisson_pmf_vector(lambda1, count)
+#    for k in range(pv.rows):
+#        print("k:", k, "pv[k]:", pv[k])
 
     rv = mpm.dist_poisson(lambda1)
     pv = rv.pmf_vector(count)
@@ -29,6 +23,8 @@ def demo_rv_poisson():
 
     print()
     print("Test demo_rv_poisson, part2")
+
+
     def demo_poisson_cumulants(ctx):
         mpm.dps = 30
         mu = 100
@@ -60,19 +56,14 @@ def demo_rv_poisson():
     return
 
 
-
-def demo_rv_skellam_MISSING():
-    print("Test demo_rv_skellam_MISSING")
-
-
 def demo_rv_binomial():
     print("Test demo_rv_binomial, part1")
     count = 100
     n = 120
     p = 0.2
-    pv = mpm.binomial_pmf_vector(n, p)
-    for k in range(pv.rows):
-        print("k:", k, "pv[k]:", pv[k])
+#    pv = mpm.binomial_pmf_vector(n, p)
+#    for k in range(pv.rows):
+#        print("k:", k, "pv[k]:", pv[k])
 
     rv = mpm.dist_binomial(n, p)
     pv = rv.pmf_vector(count)
@@ -81,6 +72,8 @@ def demo_rv_binomial():
 
     print()
     print("Test demo_rv_binomial, part2")
+
+
     def demo_binomial_cumulants(ctx):
         n = 100
         p = 0.5
@@ -126,9 +119,9 @@ def demo_rv_negative_binomial():
     count = 160
     r = 15
     p = 0.2
-    pv = mpm.negbinom_pmf_vector(r, p, count)
-    for k in range(pv.rows):
-        print("k:", k, "pv[k]:", pv[k])
+#    pv = mpm.negbinom_pmf_vector(r, p, count)
+#    for k in range(pv.rows):
+#        print("k:", k, "pv[k]:", pv[k])
 
     rv = mpm.dist_negative_binomial(r, p)
     pv = rv.pmf_vector(count)
@@ -137,6 +130,8 @@ def demo_rv_negative_binomial():
 
     print()
     print("Test demo_rv_negative_binomial, part2")
+
+
     def demo_negbinom_cumulants(ctx):
         r = 10
         p = 0.5
@@ -150,6 +145,8 @@ def demo_rv_negative_binomial():
 
     print()
     print("Test demo_rv_negative_binomial, part3")
+
+
     def demo_negbinomial_kderiv(ctx):
         mpm.dps = 20
         r = 100
@@ -163,22 +160,6 @@ def demo_rv_negative_binomial():
 
     return
 
-
-
-def demo_rv_delaporte_MISSING():
-    print("Test demo_rv_delaporte_MISSING")
-
-
-def demo_rv_betapoisson_MISSING():
-    print("Test demo_rv_betapoisson_MISSING")
-
-
-def demo_rv_betabinomial_MISSING():
-    print("Test demo_rv_betabinomial_MISSING")
-
-
-def demo_rv_beta_negbinomial_MISSING():
-    print("Test demo_rv_beta_negbinomial_MISSING")
 
 
 def demo_rv_hypergeometric():
@@ -215,7 +196,7 @@ def demo_rv_hypergeometric():
 #        pdf2 = fpm.hypergeo_pmf(k+1, K, n, N)
 #        print("pdf2:", pdf2)
 
-    t4 = mpm.hyp3f2(1, k+1-K, k+1-n, k+2, N+k+2-K-n, 1)
+    t4 = mp.hyp3f2(1, k+1-K, k+1-n, k+2, N+k+2-K-n, 1)
     print("t4:", t4)
     cdf2 = 1-mpm2*t4
     print("cdf2:", cdf2)
@@ -312,46 +293,17 @@ def demo_rv_hypergeometric():
 
 
 
-def demo_rv_neghypergeo_MISSING():
-    print("Test demo_rv_neghypergeo_MISSING")
-
-
-def demo_rv_polya_MISSING():
-    print("Test demo_rv_polya_MISSING")
-
-
-def demo_rv_genhypergeo_MISSING():
-    print("Test demo_rv_genhypergeo_MISSING")
 
 
 
-def demo_rv_hypergeo_nc_fisher_MISSING():
-    print("Test demo_rv_hypergeo_nc_fisher_MISSING")
 
-
-def demo_rv_zeta_MISSING():
-    print("Test demo_rv_zeta_MISSING")
-
-
-#demo_rv_geometric_MISSING()
-#demo_rv_logseries_MISSING()
 #demo_rv_poisson()
-#demo_rv_skellam_MISSING()
 
 #demo_rv_binomial()
+
 #demo_rv_negative_binomial()
-#demo_rv_delaporte_MISSING()
-#demo_rv_betapoisson_MISSING()
 
-#demo_rv_betabinomial_MISSING()
-#demo_rv_beta_negbinomial_MISSING()
 demo_rv_hypergeometric()
-#demo_rv_neghypergeo_MISSING()
-
-#demo_rv_polya_MISSING()
-#demo_rv_genhypergeo_MISSING()
-#demo_rv_hypergeo_nc_fisher_MISSING()
-#demo_rv_zeta_MISSING()
 
 
 
