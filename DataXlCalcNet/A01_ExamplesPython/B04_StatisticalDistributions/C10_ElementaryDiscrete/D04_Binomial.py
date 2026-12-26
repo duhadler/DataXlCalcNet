@@ -7,8 +7,8 @@ if gui.has_xlcalcnet2: from xlcalcnet import mreal
 from xlcalcnet import math53, sreal, dreal, ereal, qreal, oreal
 
 def main_tests():
-    #main_manual_tests()
-    main_manual_plots()
+    main_manual_tests()
+    #main_manual_plots()
     #main_full_tests()
 
 def main_manual_tests():
@@ -318,8 +318,8 @@ def demo_manual_raw_moments():
     n = 10; p=0.75; k=4; gui.setdps(90)
     for i in range(1, k+1):
         for ctx in gui.ctxlist_pm:
-            n = ctx.dist_binomial(n, p).moments(i)
-            print(ctx.fmtname + ', n['+ str(i) + ']:', n[i])
+            mu = ctx.dist_binomial(n, p).moments(i)
+            print(ctx.fmtname + ', mu['+ str(i) + ']:', mu[i])
         print()
     print('</H2>')
 

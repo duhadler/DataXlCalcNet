@@ -4,8 +4,8 @@ from xlcalcnet import gui
 from xlcalcnet import math53, sreal, dreal, ereal, qreal
 
 def main_tests():
-#    main_manual_tests()
-    main_manual_plots()
+    main_manual_tests()
+#    main_manual_plots()
 #    main_full_tests()
 
 def main_manual_tests():

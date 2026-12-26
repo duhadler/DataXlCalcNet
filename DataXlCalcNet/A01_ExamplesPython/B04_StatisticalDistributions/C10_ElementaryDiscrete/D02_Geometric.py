@@ -7,8 +7,8 @@ if gui.has_xlcalcnet2: from xlcalcnet import mreal
 from xlcalcnet import math53, sreal, dreal, ereal, qreal, oreal
 
 def main_tests():
-    #main_manual_tests()
-    main_manual_plots()
+    main_manual_tests()
+    #main_manual_plots()
     #main_full_tests()
 
 def main_manual_tests():
@@ -103,7 +103,7 @@ def main_full_tests():
 def demo_manual_math53_pmf():
     print('<H2 Title="demo_manual_math53_pmf()">')
     #from xlcalcnet import *
-    p = 0.75; x = 8
+    p = 0.75; x = 1
     print('math53:', math53.geometric_pmf(p, x))
     print(' dreal:', dreal.dist_geometric(p).pmf(x))
     print('   fpm:', fpm.dist_geometric(p).pmf(x))
@@ -113,7 +113,7 @@ def demo_manual_math53_pmf():
 def demo_manual_math53_cdf():
     print('<H2 Title="demo_manual_math53_cdf()">')
     #from xlcalcnet import *
-    p = 0.75; x = 8
+    p = 0.75; x = 1
     print('math53:', math53.geometric_cdf(p, x))
     print(' dreal:', dreal.dist_geometric(p).cdf(x))
     print('   fpm:', fpm.dist_geometric(p).cdf(x))
@@ -134,7 +134,7 @@ def demo_manual_math53_qtf():
 def demo_manual_pmf():
     print('<H2 Title="demo_manual_pmf">')
     #from xlcalcnet import *
-    p = 0.75; x = 33; gui.setdps(90)
+    p = 0.75; x = 1; gui.setdps(90)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_geometric(p).pmf(x)))
     print('</H2>')
 
@@ -142,7 +142,7 @@ def demo_manual_pmf():
 def demo_manual_cdf():
     print('<H2 Title="demo_manual_cdf">')
     #from xlcalcnet import *
-    p = 0.75; x = 33; gui.setdps(90)
+    p = 0.75; x = 1; gui.setdps(90)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_geometric(p).cdf(x)))
     print('</H2>')
 
@@ -150,7 +150,7 @@ def demo_manual_cdf():
 def demo_manual_sf():
     print('<H2 Title="demo_manual_sf">')
     #from xlcalcnet import *
-    p = 0.75; x = 33; gui.setdps(90)
+    p = 0.75; x = 1; gui.setdps(90)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_geometric(p).sf(x)))
     print('</H2>')
 
@@ -158,7 +158,7 @@ def demo_manual_sf():
 def demo_manual_hf():
     print('<H2 Title="demo_manual_hf">')
     #from xlcalcnet import *
-    p = 0.75; x = 33; gui.setdps(90)
+    p = 0.75; x = 1; gui.setdps(90)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_geometric(p).hf(x)))
     print('</H2>')
 
@@ -166,7 +166,7 @@ def demo_manual_hf():
 def demo_manual_chf():
     print('<H2 Title="demo_manual_chf">')
     #from xlcalcnet import *
-    p = 0.75; x = 33; gui.setdps(90)
+    p = 0.75; x = 1; gui.setdps(90)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_geometric(p).chf(x)))
     print('</H2>')
 
@@ -318,8 +318,8 @@ def demo_manual_raw_moments():
     p = 0.75; k=4; gui.setdps(90)
     for i in range(1, k+1):
         for ctx in gui.ctxlist_pm:
-            p = ctx.dist_geometric(p).moments(i)
-            print(ctx.fmtname + ', p['+ str(i) + ']:', p[i])
+            mu = ctx.dist_geometric(p).moments(i)
+            print(ctx.fmtname + ', mu['+ str(i) + ']:', mu[i])
         print()
     print('</H2>')
 

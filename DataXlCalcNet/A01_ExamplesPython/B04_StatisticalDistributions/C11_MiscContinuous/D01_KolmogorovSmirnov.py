@@ -5,8 +5,8 @@ from xlcalcnet import math53, sreal, dreal, ereal, qreal
 
 
 def main_tests():
-#    main_manual_tests()
-    main_manual_plots()
+    main_manual_tests()
+#    main_manual_plots()
 #    main_full_tests()
 
 def main_manual_tests():
@@ -112,7 +112,7 @@ def demo_manual_math53_qtf():
 def demo_manual_pdf():
     print('<H2 Title="demo_manual_pdf">')
     #from xlcalcnet import *
-    n = 10; x = 0.6; gui.setdps(90)
+    n = 10; x = 0.6;
     for ctx in [sreal, dreal, ereal, qreal]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kolmogorov_smirnov(n).pdf(x)))
     print('</H2>')
 
@@ -120,7 +120,7 @@ def demo_manual_pdf():
 def demo_manual_cdf():
     print('<H2 Title="demo_manual_cdf">')
     #from xlcalcnet import *
-    n = 10; x = 0.6; gui.setdps(90)
+    n = 10; x = 0.6;
     for ctx in [sreal, dreal, ereal, qreal]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kolmogorov_smirnov(n).cdf(x)))
     print('</H2>')
 
@@ -128,7 +128,7 @@ def demo_manual_cdf():
 def demo_manual_sf():
     print('<H2 Title="demo_manual_sf">')
     #from xlcalcnet import *
-    n = 10; x = 0.6; gui.setdps(90)
+    n = 10; x = 0.6
     for ctx in [sreal, dreal, ereal, qreal]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kolmogorov_smirnov(n).sf(x)))
     print('</H2>')
 
@@ -136,7 +136,7 @@ def demo_manual_sf():
 def demo_manual_hf():
     print('<H2 Title="demo_manual_hf">')
     #from xlcalcnet import *
-    n = 10; x = 0.6; gui.setdps(90)
+    n = 10; x = 0.6;
     for ctx in [sreal, dreal, ereal, qreal]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kolmogorov_smirnov(n).hf(x)))
     print('</H2>')
 
@@ -144,7 +144,7 @@ def demo_manual_hf():
 def demo_manual_chf():
     print('<H2 Title="demo_manual_chf">')
     #from xlcalcnet import *
-    n = 10; x = 0.6; gui.setdps(90)
+    n = 10; x = 0.6;
     for ctx in [sreal, dreal, ereal, qreal]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kolmogorov_smirnov(n).chf(x)))
     print('</H2>')
 
@@ -154,7 +154,7 @@ def demo_manual_chf():
 def demo_manual_qtf():
     print('<H2 Title="demo_manual_qtf">')
     #from xlcalcnet import *
-    n = 10; q = 0.9; gui.setdps(90)
+    n = 10; q = 0.9;
     for ctx in [sreal, dreal, ereal, qreal]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kolmogorov_smirnov(n).qtf(q)))
     print('</H2>')
 
@@ -162,7 +162,7 @@ def demo_manual_qtf():
 def demo_manual_isf():
     print('<H2 Title="demo_manual_isf">')
     #from xlcalcnet import *
-    n = 10; q = 0.9; gui.setdps(90)
+    n = 10; q = 0.9;
     for ctx in [sreal, dreal, ereal, qreal]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kolmogorov_smirnov(n).isf(q)))
     print('</H2>')
 
@@ -171,7 +171,7 @@ def demo_manual_isf():
 def demo_manual_mode():
     print('<H2 Title="demo_manual_mode()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
+    n = 10
     for ctx in [sreal, dreal, ereal, qreal]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kolmogorov_smirnov(n).mode()))
     print('</H2>')
 
@@ -179,7 +179,7 @@ def demo_manual_mode():
 def demo_manual_median():
     print('<H2 Title="demo_manual_median()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
+    n = 10
     for ctx in [sreal, dreal, ereal, qreal]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kolmogorov_smirnov(n).median()))
     print('</H2>')
 
@@ -187,7 +187,7 @@ def demo_manual_median():
 def demo_manual_mean():
     print('<H2 Title="demo_manual_mean()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
+    n = 10
     for ctx in [sreal, dreal, ereal, qreal]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kolmogorov_smirnov(n).mean()))
     print('</H2>')
 
@@ -195,7 +195,7 @@ def demo_manual_mean():
 def demo_manual_variance():
     print('<H2 Title="demo_manual_variance()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
+    n = 10
     for ctx in [sreal, dreal, ereal, qreal]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kolmogorov_smirnov(n).variance()))
     print('</H2>')
 
@@ -203,7 +203,7 @@ def demo_manual_variance():
 def demo_manual_stdev():
     print('<H2 Title="demo_manual_stdev()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
+    n = 10
     for ctx in [sreal, dreal, ereal, qreal]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kolmogorov_smirnov(n).stdev()))
     print('</H2>')
 
@@ -211,7 +211,7 @@ def demo_manual_stdev():
 def demo_manual_skewness():
     print('<H2 Title="demo_manual_skewness()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
+    n = 10
     for ctx in [sreal, dreal, ereal, qreal]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kolmogorov_smirnov(n).skewness()))
     print('</H2>')
 
@@ -219,7 +219,7 @@ def demo_manual_skewness():
 def demo_manual_kurtosis():
     print('<H2 Title="demo_manual_kurtosis()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
+    n = 10
     for ctx in [sreal, dreal, ereal, qreal]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kolmogorov_smirnov(n).kurtosis()))
     print('</H2>')
 
@@ -227,7 +227,7 @@ def demo_manual_kurtosis():
 def demo_manual_kurtosis_excess():
     print('<H2 Title="demo_manual_kurtosis_excess()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
+    n = 10
     for ctx in [sreal, dreal, ereal, qreal]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kolmogorov_smirnov(n).kurtosis_excess()))
     print('</H2>')
 
@@ -235,7 +235,7 @@ def demo_manual_kurtosis_excess():
 def demo_manual_support_lower_endpoint():
     print('<H2 Title="demo_manual_support_lower_endpoint()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
+    n = 10
     for ctx in [sreal, dreal, ereal, qreal]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kolmogorov_smirnov(n).support_lower_endpoint()))
     print('</H2>')
 
@@ -243,7 +243,7 @@ def demo_manual_support_lower_endpoint():
 def demo_manual_support_upper_endpoint():
     print('<H2 Title="demo_manual_support_upper_endpoint()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
+    n = 10
     for ctx in [sreal, dreal, ereal, qreal]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kolmogorov_smirnov(n).support_upper_endpoint()))
     print('</H2>')
 
@@ -251,7 +251,7 @@ def demo_manual_support_upper_endpoint():
 def demo_manual_range_lower_endpoint():
     print('<H2 Title="demo_manual_range_lower_endpoint()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
+    n = 10
     for ctx in [sreal, dreal, ereal, qreal]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kolmogorov_smirnov(n).range_lower_endpoint()))
     print('</H2>')
 
@@ -259,7 +259,7 @@ def demo_manual_range_lower_endpoint():
 def demo_manual_range_upper_endpoint():
     print('<H2 Title="demo_manual_range_upper_endpoint()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
+    n = 10
     for ctx in [sreal, dreal, ereal, qreal]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_kolmogorov_smirnov(n).range_upper_endpoint()))
     print('</H2>')
 

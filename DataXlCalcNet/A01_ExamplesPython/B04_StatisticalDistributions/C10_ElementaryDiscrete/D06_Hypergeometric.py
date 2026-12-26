@@ -7,8 +7,8 @@ if gui.has_xlcalcnet2: from xlcalcnet import mreal
 from xlcalcnet import math53, sreal, dreal, ereal, qreal, oreal
 
 def main_tests():
-    #main_manual_tests()
-    main_manual_plots()
+    main_manual_tests()
+    #main_manual_plots()
     #main_full_tests()
 
 def main_manual_tests():
@@ -193,7 +193,7 @@ def demo_manual_isf():
 def demo_manual_mode():
     print('<H2 Title="demo_manual_mode()">')
     #from xlcalcnet import *
-    n = 50; K = 70; N = 500;  gui.setdps(90)
+    n = 300; K = 70; N = 500;  gui.setdps(90)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_hypergeometric(n, K, N).mode()))
     print('</H2>')
 
@@ -201,7 +201,7 @@ def demo_manual_mode():
 def demo_manual_median():
     print('<H2 Title="demo_manual_median()">')
     #from xlcalcnet import *
-    n = 50; K = 70; N = 500;  gui.setdps(90)
+    n = 300; K = 70; N = 500;  gui.setdps(90)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_hypergeometric(n, K, N).median()))
     print('</H2>')
 
@@ -209,7 +209,7 @@ def demo_manual_median():
 def demo_manual_mean():
     print('<H2 Title="demo_manual_mean()">')
     #from xlcalcnet import *
-    n = 50; K = 70; N = 500;  gui.setdps(90)
+    n = 300; K = 70; N = 500;  gui.setdps(90)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_hypergeometric(n, K, N).mean()))
     print('</H2>')
 
@@ -217,7 +217,7 @@ def demo_manual_mean():
 def demo_manual_variance():
     print('<H2 Title="demo_manual_variance()">')
     #from xlcalcnet import *
-    n = 50; K = 70; N = 500;  gui.setdps(90)
+    n = 300; K = 70; N = 500;  gui.setdps(90)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_hypergeometric(n, K, N).variance()))
     print('</H2>')
 
@@ -225,7 +225,7 @@ def demo_manual_variance():
 def demo_manual_stdev():
     print('<H2 Title="demo_manual_stdev()">')
     #from xlcalcnet import *
-    n = 50; K = 70; N = 500;  gui.setdps(90)
+    n = 300; K = 70; N = 500;  gui.setdps(90)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_hypergeometric(n, K, N).stdev()))
     print('</H2>')
 
@@ -233,7 +233,7 @@ def demo_manual_stdev():
 def demo_manual_skewness():
     print('<H2 Title="demo_manual_skewness()">')
     #from xlcalcnet import *
-    n = 50; K = 70; N = 500;  gui.setdps(90)
+    n = 300; K = 70; N = 500;  gui.setdps(90)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_hypergeometric(n, K, N).skewness()))
     print('</H2>')
 
@@ -241,7 +241,7 @@ def demo_manual_skewness():
 def demo_manual_kurtosis():
     print('<H2 Title="demo_manual_kurtosis()">')
     #from xlcalcnet import *
-    n = 50; K = 70; N = 500;  gui.setdps(90)
+    n = 300; K = 70; N = 500;  gui.setdps(90)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_hypergeometric(n, K, N).kurtosis()))
     print('</H2>')
 
@@ -249,9 +249,9 @@ def demo_manual_kurtosis():
 def demo_manual_kurtosis_excess():
     print('<H2 Title="demo_manual_kurtosis_excess()">')
     #from xlcalcnet import *
-    n = 50; K = 70; N = 500;  gui.setdps(90)
+    n = 300; K = 70; N = 500;  gui.setdps(90)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_hypergeometric(n, K, N).kurtosis_excess()))
-    print('</H2>')
+print('</H2>')
 
 
 def demo_manual_support_lower_endpoint():
@@ -315,7 +315,7 @@ def demo_manual_k_x():
 def demo_manual_raw_moments():
     print('<H2 Title="demo_manual_raw_moments()">')
     #from xlcalcnet import *
-    n = 50; K = 70; N = 500;  k=4; gui.setdps(90)
+    n = 300; K = 70; N = 500;  k=4; gui.setdps(90)
     for i in range(1, k+1):
         for ctx in gui.ctxlist_pm:
             mu = ctx.dist_hypergeometric(n, K, N).moments(i)
@@ -327,7 +327,7 @@ def demo_manual_raw_moments():
 def demo_manual_cumulants():
     print('<H2 Title="demo_manual_cumulants()">')
     #from xlcalcnet import *
-    n = 50; K = 70; N = 500;  k=4; gui.setdps(90)
+    n = 300; K = 70; N = 500;  k=4; gui.setdps(90)
     for i in range(1, k+1):
         for ctx in gui.ctxlist_pm:
             kappa = ctx.dist_hypergeometric(n, K, N).cumulants(k)

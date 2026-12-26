@@ -103,30 +103,30 @@ def main_full_tests():
 def demo_manual_math53_pmf():
     print('<H2 Title="demo_manual_math53_pmf()">')
     #from xlcalcnet import *
-    n = 10; x = 8
-    print('math53:', math53.poisson_pmf(n, x))
-    print(' dreal:', dreal.dist_poisson(n).pmf(x))
-    print('   fpm:', fpm.dist_poisson(n).pmf(x))
+    mu = 10; x = 8
+    print('math53:', math53.poisson_pmf(mu, x))
+    print(' dreal:', dreal.dist_poisson(mu).pmf(x))
+    print('   fpm:', fpm.dist_poisson(mu).pmf(x))
     print('</H2>')
 
 
 def demo_manual_math53_cdf():
     print('<H2 Title="demo_manual_math53_cdf()">')
     #from xlcalcnet import *
-    n = 10; x = 8
-    print('math53:', math53.poisson_cdf(n, x))
-    print(' dreal:', dreal.dist_poisson(n).cdf(x))
-    print('   fpm:', fpm.dist_poisson(n).cdf(x))
+    mu = 10; x = 8
+    print('math53:', math53.poisson_cdf(mu, x))
+    print(' dreal:', dreal.dist_poisson(mu).cdf(x))
+    print('   fpm:', fpm.dist_poisson(mu).cdf(x))
     print('</H2>')
 
 
 def demo_manual_math53_qtf():
     print('<H2 Title="demo_manual_math53_qtf()">')
     #from xlcalcnet import *
-    n = 10; q = 0.9;
-    print('math53:', math53.poisson_qtf(n, q))
-    print(' dreal:', dreal.dist_poisson(n).qtf(q))
-    print('   fpm:', fpm.dist_poisson(n).qtf(q))
+    mu = 10; q = 0.9;
+    print('math53:', math53.poisson_qtf(mu, q))
+    print(' dreal:', dreal.dist_poisson(mu).qtf(q))
+    print('   fpm:', fpm.dist_poisson(mu).qtf(q))
     print('</H2>')
 
 
@@ -134,40 +134,40 @@ def demo_manual_math53_qtf():
 def demo_manual_pmf():
     print('<H2 Title="demo_manual_pmf">')
     #from xlcalcnet import *
-    n = 10; x = 0.6; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).pmf(x)))
+    mu = 10; x = 0.6; gui.setdps(90)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).pmf(x)))
     print('</H2>')
 
 
 def demo_manual_cdf():
     print('<H2 Title="demo_manual_cdf">')
     #from xlcalcnet import *
-    n = 10; x = 0.6; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).cdf(x)))
+    mu = 10; x = 0.6; gui.setdps(90)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).cdf(x)))
     print('</H2>')
 
 
 def demo_manual_sf():
     print('<H2 Title="demo_manual_sf">')
     #from xlcalcnet import *
-    n = 10; x = 0.6; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).sf(x)))
+    mu = 10; x = 0.6; gui.setdps(90)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).sf(x)))
     print('</H2>')
 
 
 def demo_manual_hf():
     print('<H2 Title="demo_manual_hf">')
     #from xlcalcnet import *
-    n = 10; x = 0.6; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).hf(x)))
+    mu = 10; x = 0.6; gui.setdps(90)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).hf(x)))
     print('</H2>')
 
 
 def demo_manual_chf():
     print('<H2 Title="demo_manual_chf">')
     #from xlcalcnet import *
-    n = 10; x = 0.6; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).chf(x)))
+    mu = 10; x = 0.6; gui.setdps(90)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).chf(x)))
     print('</H2>')
 
 
@@ -176,16 +176,16 @@ def demo_manual_chf():
 def demo_manual_qtf():
     print('<H2 Title="demo_manual_qtf">')
     #from xlcalcnet import *
-    n = 10; q = 0.9; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).qtf(q)))
+    mu = 10; q = 0.9; gui.setdps(90)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).qtf(q)))
     print('</H2>')
 
 
 def demo_manual_isf():
     print('<H2 Title="demo_manual_isf">')
     #from xlcalcnet import *
-    n = 10; q = 0.9; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).isf(q)))
+    mu = 10; q = 0.9; gui.setdps(90)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).isf(q)))
     print('</H2>')
 
 
@@ -193,96 +193,96 @@ def demo_manual_isf():
 def demo_manual_mode():
     print('<H2 Title="demo_manual_mode()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).mode()))
+    mu = 10; gui.setdps(90)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).mode()))
     print('</H2>')
 
 
 def demo_manual_median():
     print('<H2 Title="demo_manual_median()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).median()))
+    mu = 10; gui.setdps(90)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).median()))
     print('</H2>')
 
 
 def demo_manual_mean():
     print('<H2 Title="demo_manual_mean()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).mean()))
+    mu = 10; gui.setdps(90)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).mean()))
     print('</H2>')
 
 
 def demo_manual_variance():
     print('<H2 Title="demo_manual_variance()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).variance()))
+    mu = 10; gui.setdps(90)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).variance()))
     print('</H2>')
 
 
 def demo_manual_stdev():
     print('<H2 Title="demo_manual_stdev()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).stdev()))
+    mu = 10; gui.setdps(90)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).stdev()))
     print('</H2>')
 
 
 def demo_manual_skewness():
     print('<H2 Title="demo_manual_skewness()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).skewness()))
+    mu = 10; gui.setdps(90)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).skewness()))
     print('</H2>')
 
 
 def demo_manual_kurtosis():
     print('<H2 Title="demo_manual_kurtosis()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).kurtosis()))
+    mu = 10; gui.setdps(90)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).kurtosis()))
     print('</H2>')
 
 
 def demo_manual_kurtosis_excess():
     print('<H2 Title="demo_manual_kurtosis_excess()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).kurtosis_excess()))
+    mu = 10; gui.setdps(90)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).kurtosis_excess()))
     print('</H2>')
 
 
 def demo_manual_support_lower_endpoint():
     print('<H2 Title="demo_manual_support_lower_endpoint()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).support_lower_endpoint()))
+    mu = 10; gui.setdps(90)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).support_lower_endpoint()))
     print('</H2>')
 
 
 def demo_manual_support_upper_endpoint():
     print('<H2 Title="demo_manual_support_upper_endpoint()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).support_upper_endpoint()))
+    mu = 10; gui.setdps(90)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).support_upper_endpoint()))
     print('</H2>')
 
 
 def demo_manual_range_lower_endpoint():
     print('<H2 Title="demo_manual_range_lower_endpoint()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).range_lower_endpoint()))
+    mu = 10; gui.setdps(90)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).range_lower_endpoint()))
     print('</H2>')
 
 
 def demo_manual_range_upper_endpoint():
     print('<H2 Title="demo_manual_range_upper_endpoint()">')
     #from xlcalcnet import *
-    n = 10; gui.setdps(90)
-    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).range_upper_endpoint()))
+    mu = 10; gui.setdps(90)
+    for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).range_upper_endpoint()))
     print('</H2>')
 
 
@@ -291,35 +291,35 @@ def demo_manual_range_upper_endpoint():
 def demo_manual_c_x():
     print('<H2 Title="demo_manual_c_x">')
     #from xlcalcnet import *
-    n = 10; t = 0.9; gui.setdps(40)
-    for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.cplxctx.fmt(ctx.dist_poisson(n).c_x(t)))
+    mu = 10; t = 0.9; gui.setdps(40)
+    for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.cplxctx.fmt(ctx.dist_poisson(mu).c_x(t)))
     print('</H2>')
 
 
 def demo_manual_m_x():
     print('<H2 Title="demo_manual_m_x">')
     #from xlcalcnet import *
-    n = 10; t = 0.9; gui.setdps(90)
-    for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).m_x(t)))
+    mu = 10; t = 0.9; gui.setdps(90)
+    for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).m_x(t)))
     print('</H2>')
 
 
 def demo_manual_k_x():
     print('<H2 Title="demo_manual_k_x">')
     #from xlcalcnet import *
-    n = 10; t = -0.9; gui.setdps(90)
-    for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).k_x(t)))
+    mu = 10; t = -0.9; gui.setdps(90)
+    for ctx in gui.ctxlist_pm: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).k_x(t)))
     print('</H2>')
 
 
 def demo_manual_raw_moments():
     print('<H2 Title="demo_manual_raw_moments()">')
     #from xlcalcnet import *
-    n = 10; k=4; gui.setdps(90)
+    mu = 10; k=4; gui.setdps(90)
     for i in range(1, k+1):
         for ctx in gui.ctxlist_pm:
-            mu = ctx.dist_poisson(n).moments(i)
-            print(ctx.fmtname + ', mu['+ str(i) + ']:', mu[i])
+            mraw = ctx.dist_poisson(mu).moments(i)
+            print(ctx.fmtname + ', mraw['+ str(i) + ']:', mraw[i])
         print()
     print('</H2>')
 
@@ -327,10 +327,10 @@ def demo_manual_raw_moments():
 def demo_manual_cumulants():
     print('<H2 Title="demo_manual_cumulants()">')
     #from xlcalcnet import *
-    n = 10; k=4; gui.setdps(90)
+    mu = 10; k=4; gui.setdps(90)
     for i in range(1, k+1):
         for ctx in gui.ctxlist_pm:
-            kappa = ctx.dist_poisson(n).cumulants(k)
+            kappa = ctx.dist_poisson(mu).cumulants(k)
             print(ctx.fmtname + ', kappa['+ str(i) + ']:', kappa[i])
         print()
     print('</H2>')
@@ -462,11 +462,11 @@ def demo_full_pmf():
     gui.setdps(90)
     nulist = [3, 33]
     xlist = [2.0, 10.0, 20.0]
-    for n in nulist:
+    for mu in nulist:
         for x in xlist:
-            print('<H3 Title="dist_poisson(n).pmf(x); n=' + str(n) + ', x=' + str(x) + '">')
+            print('<H3 Title="dist_poisson(mu).pmf(x); mu=' + str(mu) + ', x=' + str(x) + '">')
             for ctx in gui.ctxlist_dist:
-                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).pmf(x)))
+                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).pmf(x)))
             print('</H3>')
             print()
     print('</H2>')
@@ -477,11 +477,11 @@ def demo_full_cdf():
     gui.setdps(90)
     nulist = [3, 33]
     xlist = [2.0, 10.0, 20.0]
-    for n in nulist:
+    for mu in nulist:
         for x in xlist:
-            print('<H3 Title="dist_poisson(n).cdf(x); n=' + str(n) + ', x=' + str(x) + '">')
+            print('<H3 Title="dist_poisson(mu).cdf(x); mu=' + str(mu) + ', x=' + str(x) + '">')
             for ctx in gui.ctxlist_dist:
-                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).cdf(x)))
+                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).cdf(x)))
             print('</H3>')
             print()
     print('</H2>')
@@ -492,11 +492,11 @@ def demo_full_sf():
     gui.setdps(90)
     nulist = [3, 33]
     xlist = [2.0, 10.0, 20.0]
-    for n in nulist:
+    for mu in nulist:
         for x in xlist:
-            print('<H3 Title="dist_poisson(n).sf(x); n=' + str(n) + ', x=' + str(x) + '">')
+            print('<H3 Title="dist_poisson(mu).sf(x); mu=' + str(mu) + ', x=' + str(x) + '">')
             for ctx in gui.ctxlist_dist:
-                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).sf(x)))
+                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).sf(x)))
             print('</H3>')
             print()
     print('</H2>')
@@ -507,11 +507,11 @@ def demo_full_hf():
     gui.setdps(90)
     nulist = [3, 33]
     xlist = [2.0, 10.0, 20.0]
-    for n in nulist:
+    for mu in nulist:
         for x in xlist:
-            print('<H3 Title="dist_poisson(n).hf(x); n=' + str(n) + ', x=' + str(x) + '">')
+            print('<H3 Title="dist_poisson(mu).hf(x); mu=' + str(mu) + ', x=' + str(x) + '">')
             for ctx in gui.ctxlist_dist:
-                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).hf(x)))
+                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).hf(x)))
             print('</H3>')
             print()
     print('</H2>')
@@ -522,11 +522,11 @@ def demo_full_chf():
     gui.setdps(90)
     nulist = [3, 33]
     xlist = [2.0, 10.0, 20.0]
-    for n in nulist:
+    for mu in nulist:
         for x in xlist:
-            print('<H3 Title="dist_poisson(n).chf(x); n=' + str(n) + ', x=' + str(x) + '">')
+            print('<H3 Title="dist_poisson(mu).chf(x); mu=' + str(mu) + ', x=' + str(x) + '">')
             for ctx in gui.ctxlist_dist:
-                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).chf(x)))
+                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).chf(x)))
             print('</H3>')
             print()
     print('</H2>')
@@ -537,11 +537,11 @@ def demo_full_qtf():
     gui.setdps(90)
     nulist = [3, 33]
     qlist = [0.001, 0.5, 0.999]
-    for n in nulist:
+    for mu in nulist:
         for q in qlist:
-            print('<H3 Title="dist_poisson(n).qtf(x); n=' + str(n) + ', q=' + str(q) + '">')
+            print('<H3 Title="dist_poisson(mu).qtf(x); mu=' + str(mu) + ', q=' + str(q) + '">')
             for ctx in gui.ctxlist_dist:
-                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).qtf(q)))
+                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).qtf(q)))
             print('</H3>')
             print()
     print('</H2>')
@@ -552,11 +552,11 @@ def demo_full_isf():
     gui.setdps(90)
     nulist = [3, 33]
     qlist = [0.001, 0.5, 0.999]
-    for n in nulist:
+    for mu in nulist:
         for q in qlist:
-            print('<H3 Title="dist_poisson(n).isf(x); n=' + str(n) + ', q=' + str(q) + '">')
+            print('<H3 Title="dist_poisson(mu).isf(x); mu=' + str(mu) + ', q=' + str(q) + '">')
             for ctx in gui.ctxlist_dist:
-                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).isf(q)))
+                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).isf(q)))
             print('</H3>')
             print()
     print('</H2>')
@@ -566,10 +566,10 @@ def demo_full_mode():
     print('<H2 Title="demo_full_mode">')
     gui.setdps(90)
     nulist = [3, 33]
-    for n in nulist:
-        print('<H3 Title="dist_poisson(n).mode(); n=' + str(n) +  '">')
+    for mu in nulist:
+        print('<H3 Title="dist_poisson(mu).mode(); mu=' + str(mu) +  '">')
         for ctx in gui.ctxlist_dist:
-            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).mode()))
+            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).mode()))
         print('</H3>')
         print()
     print('</H2>')
@@ -579,10 +579,10 @@ def demo_full_median():
     print('<H2 Title="demo_full_median">')
     gui.setdps(90)
     nulist = [3, 33]
-    for n in nulist:
-        print('<H3 Title="dist_poisson(n).median(); n=' + str(n) +  '">')
+    for mu in nulist:
+        print('<H3 Title="dist_poisson(mu).median(); mu=' + str(mu) +  '">')
         for ctx in gui.ctxlist_dist:
-            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).median()))
+            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).median()))
         print('</H3>')
         print()
     print('</H2>')
@@ -592,10 +592,10 @@ def demo_full_mean():
     print('<H2 Title="demo_full_mean">')
     gui.setdps(90)
     nulist = [3, 33]
-    for n in nulist:
-        print('<H3 Title="dist_poisson(n).mean(); n=' + str(n) +  '">')
+    for mu in nulist:
+        print('<H3 Title="dist_poisson(mu).mean(); mu=' + str(mu) +  '">')
         for ctx in gui.ctxlist_dist:
-            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).mean()))
+            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).mean()))
         print('</H3>')
         print()
     print('</H2>')
@@ -605,10 +605,10 @@ def demo_full_variance():
     print('<H2 Title="demo_full_variance">')
     gui.setdps(90)
     nulist = [3, 33]
-    for n in nulist:
-        print('<H3 Title="dist_poisson(n).variance(); n=' + str(n) +  '">')
+    for mu in nulist:
+        print('<H3 Title="dist_poisson(mu).variance(); mu=' + str(mu) +  '">')
         for ctx in gui.ctxlist_dist:
-            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).variance()))
+            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).variance()))
         print('</H3>')
         print()
     print('</H2>')
@@ -618,10 +618,10 @@ def demo_full_stdev():
     print('<H2 Title="demo_full_stdev">')
     gui.setdps(90)
     nulist = [3, 33]
-    for n in nulist:
-        print('<H3 Title="dist_poisson(n).stdev(); n=' + str(n) +  '">')
+    for mu in nulist:
+        print('<H3 Title="dist_poisson(mu).stdev(); mu=' + str(mu) +  '">')
         for ctx in gui.ctxlist_dist:
-            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).stdev()))
+            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).stdev()))
         print('</H3>')
         print()
     print('</H2>')
@@ -631,10 +631,10 @@ def demo_full_skewness():
     print('<H2 Title="demo_full_skewness">')
     gui.setdps(90)
     nulist = [3, 33]
-    for n in nulist:
-        print('<H3 Title="dist_poisson(n).skewness(); n=' + str(n) +  '">')
+    for mu in nulist:
+        print('<H3 Title="dist_poisson(mu).skewness(); mu=' + str(mu) +  '">')
         for ctx in gui.ctxlist_dist:
-            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).skewness()))
+            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).skewness()))
         print('</H3>')
         print()
     print('</H2>')
@@ -644,10 +644,10 @@ def demo_full_kurtosis():
     print('<H2 Title="demo_full_kurtosis">')
     gui.setdps(90)
     nulist = [3, 33]
-    for n in nulist:
-        print('<H3 Title="dist_poisson(n).kurtosis(); n=' + str(n) +  '">')
+    for mu in nulist:
+        print('<H3 Title="dist_poisson(mu).kurtosis(); mu=' + str(mu) +  '">')
         for ctx in gui.ctxlist_dist:
-            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).kurtosis()))
+            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).kurtosis()))
         print('</H3>')
         print()
     print('</H2>')
@@ -657,10 +657,10 @@ def demo_full_kurtosis_excess():
     print('<H2 Title="demo_full_kurtosis_excess">')
     gui.setdps(90)
     nulist = [3, 33]
-    for n in nulist:
-        print('<H3 Title="dist_poisson(n).kurtosis_excess(); n=' + str(n) +  '">')
+    for mu in nulist:
+        print('<H3 Title="dist_poisson(mu).kurtosis_excess(); mu=' + str(mu) +  '">')
         for ctx in gui.ctxlist_dist:
-            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).kurtosis_excess()))
+            print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).kurtosis_excess()))
         print('</H3>')
         print()
     print('</H2>')
@@ -672,11 +672,11 @@ def demo_full_c_x():
     gui.setdps(40)
     nulist = [3, 33]
     tlist = [0.001, 0.5, 0.999]
-    for n in nulist:
+    for mu in nulist:
         for t in tlist:
-            print('<H3 Title="dist_poisson(n).c_x(t); n=' + str(n) + ', t=' + str(t) + '">')
+            print('<H3 Title="dist_poisson(mu).c_x(t); mu=' + str(mu) + ', t=' + str(t) + '">')
             for ctx in gui.ctxlist_pm:
-                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).c_x(t)))
+                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).c_x(t)))
             print('</H3>')
             print()
     print('</H2>')
@@ -687,11 +687,11 @@ def demo_full_m_x():
     gui.setdps(90)
     nulist = [3, 33]
     tlist = [-10, -2.5, 0.1]
-    for n in nulist:
+    for mu in nulist:
         for t in tlist:
-            print('<H3 Title="dist_poisson(n).m_x(t); n=' + str(n) + ', t=' + str(t) + '">')
+            print('<H3 Title="dist_poisson(mu).m_x(t); mu=' + str(mu) + ', t=' + str(t) + '">')
             for ctx in gui.ctxlist_pm:
-                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).m_x(t)))
+                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).m_x(t)))
             print('</H3>')
             print()
     print('</H2>')
@@ -702,11 +702,11 @@ def demo_full_k_x():
     gui.setdps(90)
     nulist = [3, 33]
     tlist = [-10, -2.5, 0.1]
-    for n in nulist:
+    for mu in nulist:
         for t in tlist:
-            print('<H3 Title="dist_poisson(n).k_x(t); n=' + str(n) + ', t=' + str(t) + '">')
+            print('<H3 Title="dist_poisson(mu).k_x(t); mu=' + str(mu) + ', t=' + str(t) + '">')
             for ctx in gui.ctxlist_pm:
-                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(n).k_x(t)))
+                print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_poisson(mu).k_x(t)))
             print('</H3>')
             print()
     print('</H2>')
@@ -717,12 +717,12 @@ def demo_full_raw_moments():
     gui.setdps(90)
     k = 4
     nulist = [3, 33]
-    for n in nulist:
-        print('<H3 Title="ctx.dist_poisson(n).moments(i); n=' + str(n) +  '; i=1,..,' + str(k) + '">')
+    for mu in nulist:
+        print('<H3 Title="ctx.dist_poisson(mu).moments(i); mu=' + str(mu) +  '; i=1,..,' + str(k) + '">')
         for i in range(1, k+1):
             #for ctx in gui.ctxlist_pm:
             for ctx in [mpm]:
-                mu = ctx.dist_poisson(n).moments(i)
+                mu = ctx.dist_poisson(mu).moments(i)
                 print(ctx.fmtname + ', mu['+ str(i) + ']:', ctx.fmt(mu[i]))
             print()
         print('</H3>')
@@ -735,12 +735,12 @@ def demo_full_cumulants():
     gui.setdps(90)
     k = 4
     nulist = [3, 33]
-    for n in nulist:
-        print('<H3 Title="ctx.dist_poisson(n).cumulants(i); n=' + str(n) +  '; i=1,..,' + str(k) + '">')
+    for mu in nulist:
+        print('<H3 Title="ctx.dist_poisson(mu).cumulants(i); mu=' + str(mu) +  '; i=1,..,' + str(k) + '">')
         for i in range(1, k+1):
             #for ctx in gui.ctxlist_pm:
             for ctx in [mpm]:
-                kappa = ctx.dist_poisson(n).cumulants(i)
+                kappa = ctx.dist_poisson(mu).cumulants(i)
                 print(ctx.fmtname + ', mu['+ str(i) + ']:', ctx.fmt(kappa[i]))
             print()
         print('</H3>')

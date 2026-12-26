@@ -7,8 +7,8 @@ if gui.has_xlcalcnet2: from xlcalcnet import mreal
 from xlcalcnet import math53, sreal, dreal, ereal, qreal, oreal
 
 def main_tests():
-    #main_manual_tests()
-    main_manual_plots()
+    main_manual_tests()
+    #main_manual_plots()
     #main_full_tests()
 
 def main_manual_tests():
@@ -158,7 +158,7 @@ def demo_manual_sf():
 def demo_manual_hf():
     print('<H2 Title="demo_manual_hf">')
     #from xlcalcnet import *
-    p = 0.75; x = 1; gui.setdps(90)
+    p = 0.75; x = 0; gui.setdps(90)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_bernoulli(p).hf(x)))
     print('</H2>')
 
@@ -166,7 +166,7 @@ def demo_manual_hf():
 def demo_manual_chf():
     print('<H2 Title="demo_manual_chf">')
     #from xlcalcnet import *
-    p = 0.75; x = 1; gui.setdps(90)
+    p = 0.75; x = 0; gui.setdps(90)
     for ctx in gui.ctxlist_dist: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_bernoulli(p).chf(x)))
     print('</H2>')
 
@@ -318,8 +318,8 @@ def demo_manual_raw_moments():
     p = 0.75; k=4; gui.setdps(90)
     for i in range(1, k+1):
         for ctx in gui.ctxlist_pm:
-            p = ctx.dist_bernoulli(p).moments(i)
-            print(ctx.fmtname + ', p['+ str(i) + ']:', p[i])
+            mu = ctx.dist_bernoulli(p).moments(i)
+            print(ctx.fmtname + ', p['+ str(i) + ']:', mu[i])
         print()
     print('</H2>')
 

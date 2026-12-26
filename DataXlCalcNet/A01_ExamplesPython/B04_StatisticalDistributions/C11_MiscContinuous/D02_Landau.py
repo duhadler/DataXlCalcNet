@@ -234,7 +234,7 @@ def demo_manual_kurtosis_excess():
 def demo_manual_support_lower_endpoint():
     print('<H2 Title="demo_manual_support_lower_endpoint()">')
     #from xlcalcnet import *
-    mu = -1.5; c = 2.1; gui.setdps(90)
+    mu = -1.5; c = 2.1
     for ctx in [sreal, dreal, ereal, qreal]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_landau(mu, c).support_lower_endpoint()))
     print('</H2>')
 
@@ -242,7 +242,7 @@ def demo_manual_support_lower_endpoint():
 def demo_manual_support_upper_endpoint():
     print('<H2 Title="demo_manual_support_upper_endpoint()">')
     #from xlcalcnet import *
-    mu = -1.5; c = 2.1; gui.setdps(90)
+    mu = -1.5; c = 2.1
     for ctx in [sreal, dreal, ereal, qreal]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_landau(mu, c).support_upper_endpoint()))
     print('</H2>')
 
@@ -250,7 +250,7 @@ def demo_manual_support_upper_endpoint():
 def demo_manual_range_lower_endpoint():
     print('<H2 Title="demo_manual_range_lower_endpoint()">')
     #from xlcalcnet import *
-    mu = -1.5; c = 2.1; gui.setdps(90)
+    mu = -1.5; c = 2.1
     for ctx in [sreal, dreal, ereal, qreal]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_landau(mu, c).range_lower_endpoint()))
     print('</H2>')
 
@@ -258,7 +258,7 @@ def demo_manual_range_lower_endpoint():
 def demo_manual_range_upper_endpoint():
     print('<H2 Title="demo_manual_range_upper_endpoint()">')
     #from xlcalcnet import *
-    mu = -1.5; c = 2.1; gui.setdps(90)
+    mu = -1.5; c = 2.1
     for ctx in [sreal, dreal, ereal, qreal]: print(ctx.fmtname + ': ' + ctx.fmt(ctx.dist_landau(mu, c).range_upper_endpoint()))
     print('</H2>')
 
